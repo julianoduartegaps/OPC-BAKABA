@@ -255,12 +255,18 @@ footer{padding:44px 0 60px;color:var(--ink-dim);font-size:12px;font-family:'JetB
 <header class="hero">
   <div class="hero-top">
     <img class="brand-logo" id="brandLogo" alt="GAPS Agronegócios" style="visibility:hidden">
-    <div style="display:flex;align-items:center;gap:10px;margin-left:auto">
+    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:9px;margin-left:auto">
+      <span class="live"><span class="dot"></span> Ao vivo · OPC</span>
+      <!-- botão local (servidor de dev): puxa direto. Escondido no site publicado (sem servidor). -->
       <button id="btnRefresh" onclick="atualizarAgora()" title="Puxar dados novos do Operations Center agora"
-        style="display:inline-flex;align-items:center;gap:7px;background:rgba(127,199,122,.10);color:var(--ink);border:1px solid rgba(127,199,122,.35);border-radius:999px;padding:7px 14px;font:600 12px/1 'Archivo',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;transition:background .15s">
+        style="display:none;align-items:center;gap:7px;background:rgba(127,199,122,.10);color:var(--ink);border:1px solid rgba(127,199,122,.35);border-radius:999px;padding:7px 14px;font:600 12px/1 'Archivo',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;cursor:pointer">
         <span id="btnRefreshIcon">↻</span> <span id="btnRefreshTxt">Atualizar agora</span>
       </button>
-      <span class="live"><span class="dot"></span> Ao vivo · OPC</span>
+      <!-- botão do site publicado: abre o GitHub para disparar o robô (Run workflow) -->
+      <a id="btnAtualizar" href="https://github.com/ciagaps/OPC-BAKABA/actions/workflows/deploy.yml" target="_blank" rel="noopener"
+        title="Abre o GitHub para você disparar a atualização (Run workflow). Em ~1-2 min recarregue o painel."
+        style="display:inline-flex;align-items:center;gap:7px;background:var(--amber);color:#1a1206;border:1px solid var(--amber);border-radius:999px;padding:8px 16px;font:700 12px/1 'Archivo',system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:filter .15s"
+        onmouseover="this.style.filter='brightness(1.08)'" onmouseout="this.style.filter=''">↻ Atualizar</a>
     </div>
   </div>
   <div class="kicker">Gaps Agronegócios · Filial Bakaba · Tocantins</div>
