@@ -87,7 +87,7 @@ PULV_KW = [
     # inseticidas
     'imida', 'imunit', 'inseticida',
     # foliares / estimulantes / micronutrientes (Foliar = Pulverização, por decisão do Juliano)
-    'foliar', 'folia', 'f0lia', 'viance', 'cropvit', 'complex', 'nitro', 'boro', 'magnesio',
+    'foliar', 'folia', 'f0lia', 'viance', 'cropvit', 'complex', 'nitro', 'n30', 'boro', 'magnesio',
     'cab', 'organofol', 'orgonofol', 'orgamifol', 'biologico', 'evo', 'estimulo',
 ]
 

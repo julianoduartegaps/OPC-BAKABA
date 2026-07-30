@@ -903,8 +903,8 @@ function aplResumo(){ const r=ACTIVE.resumo, p=aplProdutos();
   return {n:p.reduce((s,x)=>s+x.n,0), area:p.reduce((s,x)=>s+x.area,0), nProd:p.length,
           l:p.reduce((s,x)=>s+(x.volumeL||0),0), kg:p.reduce((s,x)=>s+(x.volumeKg||0),0)}; }
 function renderTipoChips(){
-  const cats=['Pulverização','Adubação'].filter(c=>(ACTIVE.produtos||[]).some(p=>p.categoria===c));
-  const items=[{k:'all',l:'Todas'}].concat(cats.map(c=>({k:c,l:c})));
+  const cats=['Pulverização','Adubação','Outro'].filter(c=>(ACTIVE.produtos||[]).some(p=>p.categoria===c));
+  const items=[{k:'all',l:'Todas'}].concat(cats.map(c=>({k:c,l:c==='Outro'?'Outros':c})));
   const el=document.getElementById('tipoChips');
   el.innerHTML=items.map(c=>`<span class="crop-chip ${c.k===aplCat?'on':''}" data-tipo="${c.k}">${c.l}</span>`).join('');
   el.querySelectorAll('.crop-chip').forEach(ch=>ch.onclick=()=>setAplCat(ch.dataset.tipo));
