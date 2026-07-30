@@ -1,0 +1,2299 @@
+{
+ "nAplicacoes": 2413,
+ "areaTratada": 162305.3,
+ "volumeTotalL": 3460721.8,
+ "volumeTotalKg": 21180437.3,
+ "periodo": {
+  "ini": "2024-09-04",
+  "fim": "2026-04-13"
+ },
+ "culturas": {
+  "Soja": 145954.4,
+  "Milho Seco": 4008.4
+ },
+ "produtos": [
+  {
+   "nome": "KCl",
+   "area": 40802.5,
+   "volumeL": 0,
+   "volumeKg": 4489730.7,
+   "unidade": "kg",
+   "taxaMedia": 110.0,
+   "n": 590
+  },
+  {
+   "nome": "Plante Aplique",
+   "area": 24927.0,
+   "volumeL": 1091765.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 43.8,
+   "n": 359
+  },
+  {
+   "nome": "Pós-emergente",
+   "area": 23376.6,
+   "volumeL": 966092.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 41.3,
+   "n": 375
+  },
+  {
+   "nome": "Super Simples",
+   "area": 19781.9,
+   "volumeL": 6632.7,
+   "volumeKg": 15265291.7,
+   "unidade": "kg",
+   "taxaMedia": 772.0,
+   "n": 449
+  },
+  {
+   "nome": "Equilíbrio",
+   "area": 15129.3,
+   "volumeL": 0,
+   "volumeKg": 508544.0,
+   "unidade": "kg",
+   "taxaMedia": 33.6,
+   "n": 145
+  },
+  {
+   "nome": "Aplique Plante",
+   "area": 12039.6,
+   "volumeL": 489397.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 40.6,
+   "n": 188
+  },
+  {
+   "nome": "Foliar",
+   "area": 9750.0,
+   "volumeL": 395467.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 40.6,
+   "n": 115
+  },
+  {
+   "nome": "Glifosato",
+   "area": 7036.4,
+   "volumeL": 252979.6,
+   "volumeKg": 411477.9,
+   "unidade": "kg",
+   "taxaMedia": 94.4,
+   "n": 93
+  },
+  {
+   "nome": "Fungicida",
+   "area": 4312.5,
+   "volumeL": 169227.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 39.2,
+   "n": 40
+  },
+  {
+   "nome": "30-00-20",
+   "area": 2572.6,
+   "volumeL": 0,
+   "volumeKg": 477930.0,
+   "unidade": "kg",
+   "taxaMedia": 185.8,
+   "n": 26
+  },
+  {
+   "nome": "Inseticida",
+   "area": 1563.3,
+   "volumeL": 77178.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 49.4,
+   "n": 18
+  },
+  {
+   "nome": "Brachiária",
+   "area": 648.6,
+   "volumeL": 0,
+   "volumeKg": 6189.8,
+   "unidade": "kg",
+   "taxaMedia": 9.5,
+   "n": 9
+  },
+  {
+   "nome": "Dessecação",
+   "area": 262.8,
+   "volumeL": 11980.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 45.6,
+   "n": 3
+  },
+  {
+   "nome": "KCL~21",
+   "area": 88.4,
+   "volumeL": 0,
+   "volumeKg": 12558.0,
+   "unidade": "kg",
+   "taxaMedia": 142.1,
+   "n": 1
+  },
+  {
+   "nome": "CALCARIO DOLOMITICO",
+   "area": 11.5,
+   "volumeL": 0,
+   "volumeKg": 7816.4,
+   "unidade": "kg",
+   "taxaMedia": 680.3,
+   "n": 1
+  },
+  {
+   "nome": "Ureia",
+   "area": 2.3,
+   "volumeL": 0,
+   "volumeKg": 898.8,
+   "unidade": "kg",
+   "taxaMedia": 395.2,
+   "n": 1
+  }
+ ],
+ "talhoes": [
+  {
+   "talhao": "NSA19",
+   "nAplic": 49,
+   "area": 4565.5,
+   "volumeL": 89377.8,
+   "volumeKg": 547524.3,
+   "produtos": [
+    "30-00-20",
+    "Aplique Plante",
+    "Brachiária",
+    "Equilíbrio",
+    "Foliar",
+    "Fungicida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB051_052_053_054",
+   "nAplic": 47,
+   "area": 6235.4,
+   "volumeL": 141668.4,
+   "volumeKg": 879649.8,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB009_013_016_019_022_025",
+   "nAplic": 45,
+   "area": 6620.1,
+   "volumeL": 130407.5,
+   "volumeKg": 897309.6,
+   "produtos": [
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB104",
+   "nAplic": 39,
+   "area": 4091.7,
+   "volumeL": 85136.8,
+   "volumeKg": 477413.6,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB105",
+   "nAplic": 33,
+   "area": 3167.0,
+   "volumeL": 67219.3,
+   "volumeKg": 430514.6,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB125",
+   "nAplic": 33,
+   "area": 3159.9,
+   "volumeL": 69748.0,
+   "volumeKg": 514383.3,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB119",
+   "nAplic": 31,
+   "area": 2934.4,
+   "volumeL": 58626.4,
+   "volumeKg": 397762.1,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB102",
+   "nAplic": 30,
+   "area": 2688.8,
+   "volumeL": 53966.8,
+   "volumeKg": 312548.0,
+   "produtos": [
+    "Aplique Plante",
+    "CALCARIO DOLOMITICO",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB010_012_017",
+   "nAplic": 29,
+   "area": 2387.3,
+   "volumeL": 34183.9,
+   "volumeKg": 465672.0,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB043",
+   "nAplic": 29,
+   "area": 1723.9,
+   "volumeL": 62821.3,
+   "volumeKg": 257772.5,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB103",
+   "nAplic": 29,
+   "area": 3229.6,
+   "volumeL": 65231.0,
+   "volumeKg": 374495.1,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB120",
+   "nAplic": 29,
+   "area": 3257.5,
+   "volumeL": 73428.9,
+   "volumeKg": 406586.1,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA26",
+   "nAplic": 29,
+   "area": 1933.8,
+   "volumeL": 47033.1,
+   "volumeKg": 107042.0,
+   "produtos": [
+    "Aplique Plante",
+    "Brachiária",
+    "Equilíbrio",
+    "Fungicida",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA25",
+   "nAplic": 28,
+   "area": 1687.6,
+   "volumeL": 32683.5,
+   "volumeKg": 204268.1,
+   "produtos": [
+    "30-00-20",
+    "Aplique Plante",
+    "Equilíbrio",
+    "Fungicida",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB044",
+   "nAplic": 27,
+   "area": 1840.2,
+   "volumeL": 34313.8,
+   "volumeKg": 242818.3,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "SGD30",
+   "nAplic": 27,
+   "area": 1357.3,
+   "volumeL": 18300.7,
+   "volumeKg": 378426.4,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB020_021",
+   "nAplic": 26,
+   "area": 1761.0,
+   "volumeL": 37460.3,
+   "volumeKg": 209663.2,
+   "produtos": [
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB129",
+   "nAplic": 26,
+   "area": 1649.3,
+   "volumeL": 28572.4,
+   "volumeKg": 253244.8,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA13",
+   "nAplic": 26,
+   "area": 1273.3,
+   "volumeL": 18875.7,
+   "volumeKg": 135612.8,
+   "produtos": [
+    "30-00-20",
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB101",
+   "nAplic": 25,
+   "area": 1638.9,
+   "volumeL": 36648.7,
+   "volumeKg": 305664.5,
+   "produtos": [
+    "Aplique Plante",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB108",
+   "nAplic": 25,
+   "area": 992.0,
+   "volumeL": 16618.1,
+   "volumeKg": 197542.0,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB114",
+   "nAplic": 25,
+   "area": 1833.1,
+   "volumeL": 48962.9,
+   "volumeKg": 279294.1,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB118",
+   "nAplic": 25,
+   "area": 2629.8,
+   "volumeL": 52351.3,
+   "volumeKg": 395465.4,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB064",
+   "nAplic": 24,
+   "area": 1365.2,
+   "volumeL": 28381.8,
+   "volumeKg": 165919.4,
+   "produtos": [
+    "Equilíbrio",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB107",
+   "nAplic": 24,
+   "area": 1290.6,
+   "volumeL": 22397.7,
+   "volumeKg": 179484.2,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB115",
+   "nAplic": 24,
+   "area": 1790.1,
+   "volumeL": 42110.0,
+   "volumeKg": 253543.6,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB128",
+   "nAplic": 24,
+   "area": 1523.9,
+   "volumeL": 34648.9,
+   "volumeKg": 231155.7,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA05",
+   "nAplic": 24,
+   "area": 2301.9,
+   "volumeL": 45475.8,
+   "volumeKg": 354522.6,
+   "produtos": [
+    "30-00-20",
+    "Aplique Plante",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB006",
+   "nAplic": 23,
+   "area": 1141.9,
+   "volumeL": 25490.6,
+   "volumeKg": 153835.3,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB122",
+   "nAplic": 23,
+   "area": 1286.6,
+   "volumeL": 28309.6,
+   "volumeKg": 208768.3,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB040",
+   "nAplic": 22,
+   "area": 1162.8,
+   "volumeL": 23769.7,
+   "volumeKg": 124439.9,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB041",
+   "nAplic": 22,
+   "area": 1173.8,
+   "volumeL": 27075.7,
+   "volumeKg": 163491.6,
+   "produtos": [
+    "Aplique Plante",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB055",
+   "nAplic": 22,
+   "area": 1496.8,
+   "volumeL": 24961.0,
+   "volumeKg": 259827.0,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB100",
+   "nAplic": 22,
+   "area": 1587.1,
+   "volumeL": 35979.1,
+   "volumeKg": 199881.8,
+   "produtos": [
+    "Aplique Plante",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA23",
+   "nAplic": 22,
+   "area": 1708.8,
+   "volumeL": 32185.3,
+   "volumeKg": 226646.4,
+   "produtos": [
+    "30-00-20",
+    "Equilíbrio",
+    "Fungicida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA27",
+   "nAplic": 22,
+   "area": 1622.0,
+   "volumeL": 47501.2,
+   "volumeKg": 45417.3,
+   "produtos": [
+    "Aplique Plante",
+    "Brachiária",
+    "Fungicida",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB045",
+   "nAplic": 21,
+   "area": 1203.5,
+   "volumeL": 27585.9,
+   "volumeKg": 154248.7,
+   "produtos": [
+    "Aplique Plante",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB106",
+   "nAplic": 21,
+   "area": 1405.0,
+   "volumeL": 30519.7,
+   "volumeKg": 173653.0,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB111",
+   "nAplic": 21,
+   "area": 926.7,
+   "volumeL": 16927.6,
+   "volumeKg": 136915.8,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB116",
+   "nAplic": 21,
+   "area": 1879.6,
+   "volumeL": 41099.3,
+   "volumeKg": 267383.4,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA17",
+   "nAplic": 21,
+   "area": 1218.9,
+   "volumeL": 23053.5,
+   "volumeKg": 142250.1,
+   "produtos": [
+    "30-00-20",
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Fungicida",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA20",
+   "nAplic": 21,
+   "area": 1413.0,
+   "volumeL": 35304.0,
+   "volumeKg": 147481.2,
+   "produtos": [
+    "Aplique Plante",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA28",
+   "nAplic": 21,
+   "area": 1244.8,
+   "volumeL": 35317.5,
+   "volumeKg": 43443.1,
+   "produtos": [
+    "Aplique Plante",
+    "Dessecação",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "NSA29",
+   "nAplic": 21,
+   "area": 2096.2,
+   "volumeL": 37528.3,
+   "volumeKg": 131110.5,
+   "produtos": [
+    "30-00-20",
+    "Aplique Plante",
+    "Brachiária",
+    "Equilíbrio",
+    "Fungicida",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB047",
+   "nAplic": 20,
+   "area": 1306.6,
+   "volumeL": 26809.1,
+   "volumeKg": 202601.2,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB058",
+   "nAplic": 20,
+   "area": 1186.0,
+   "volumeL": 19349.7,
+   "volumeKg": 197047.6,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB066",
+   "nAplic": 20,
+   "area": 1346.2,
+   "volumeL": 22916.5,
+   "volumeKg": 187273.0,
+   "produtos": [
+    "Equilíbrio",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB067",
+   "nAplic": 20,
+   "area": 1207.2,
+   "volumeL": 20506.6,
+   "volumeKg": 188032.3,
+   "produtos": [
+    "Equilíbrio",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB113",
+   "nAplic": 20,
+   "area": 966.2,
+   "volumeL": 17618.3,
+   "volumeKg": 145200.0,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB121",
+   "nAplic": 20,
+   "area": 1317.3,
+   "volumeL": 32648.4,
+   "volumeKg": 201252.1,
+   "produtos": [
+    "Aplique Plante",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA18",
+   "nAplic": 20,
+   "area": 1016.3,
+   "volumeL": 26182.2,
+   "volumeKg": 100290.9,
+   "produtos": [
+    "Aplique Plante",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA24",
+   "nAplic": 20,
+   "area": 1136.9,
+   "volumeL": 27376.9,
+   "volumeKg": 147769.3,
+   "produtos": [
+    "30-00-20",
+    "Fungicida",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB026_027",
+   "nAplic": 19,
+   "area": 1490.9,
+   "volumeL": 24270.2,
+   "volumeKg": 286406.7,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB036",
+   "nAplic": 19,
+   "area": 1048.6,
+   "volumeL": 31541.8,
+   "volumeKg": 32769.3,
+   "produtos": [
+    "Aplique Plante",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB038",
+   "nAplic": 19,
+   "area": 1369.4,
+   "volumeL": 27805.1,
+   "volumeKg": 210054.4,
+   "produtos": [
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB061",
+   "nAplic": 19,
+   "area": 999.8,
+   "volumeL": 23529.5,
+   "volumeKg": 42231.7,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB070",
+   "nAplic": 19,
+   "area": 1350.0,
+   "volumeL": 23747.6,
+   "volumeKg": 245633.8,
+   "produtos": [
+    "Equilíbrio",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB123",
+   "nAplic": 19,
+   "area": 1545.1,
+   "volumeL": 39598.0,
+   "volumeKg": 253391.8,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB126",
+   "nAplic": 19,
+   "area": 1642.1,
+   "volumeL": 45927.3,
+   "volumeKg": 203250.3,
+   "produtos": [
+    "Aplique Plante",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB151",
+   "nAplic": 19,
+   "area": 725.7,
+   "volumeL": 15717.4,
+   "volumeKg": 24988.7,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique"
+   ]
+  },
+  {
+   "talhao": "SGD37",
+   "nAplic": 19,
+   "area": 1074.0,
+   "volumeL": 46626.0,
+   "volumeKg": 147611.5,
+   "produtos": [
+    "Fungicida",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB005_011",
+   "nAplic": 18,
+   "area": 1288.0,
+   "volumeL": 20714.3,
+   "volumeKg": 228082.8,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB056",
+   "nAplic": 18,
+   "area": 885.7,
+   "volumeL": 20081.2,
+   "volumeKg": 105045.3,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB057",
+   "nAplic": 18,
+   "area": 934.4,
+   "volumeL": 15408.7,
+   "volumeKg": 179113.1,
+   "produtos": [
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB065",
+   "nAplic": 18,
+   "area": 554.3,
+   "volumeL": 14385.5,
+   "volumeKg": 89765.2,
+   "produtos": [
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB069",
+   "nAplic": 18,
+   "area": 929.5,
+   "volumeL": 20816.6,
+   "volumeKg": 185899.6,
+   "produtos": [
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB109",
+   "nAplic": 18,
+   "area": 958.1,
+   "volumeL": 16722.4,
+   "volumeKg": 110673.0,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples",
+    "Ureia"
+   ]
+  },
+  {
+   "talhao": "NSA15",
+   "nAplic": 18,
+   "area": 362.7,
+   "volumeL": 9447.5,
+   "volumeKg": 42850.3,
+   "produtos": [
+    "Aplique Plante",
+    "Fungicida",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "SGD35",
+   "nAplic": 18,
+   "area": 1036.8,
+   "volumeL": 12994.6,
+   "volumeKg": 227536.1,
+   "produtos": [
+    "Brachiária",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB046",
+   "nAplic": 17,
+   "area": 816.9,
+   "volumeL": 14750.4,
+   "volumeKg": 123957.3,
+   "produtos": [
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB049",
+   "nAplic": 17,
+   "area": 1202.9,
+   "volumeL": 21441.9,
+   "volumeKg": 176156.5,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB062",
+   "nAplic": 17,
+   "area": 677.1,
+   "volumeL": 17839.9,
+   "volumeKg": 29933.9,
+   "produtos": [
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB063",
+   "nAplic": 17,
+   "area": 844.3,
+   "volumeL": 27641.7,
+   "volumeKg": 30312.6,
+   "produtos": [
+    "Aplique Plante",
+    "Dessecação",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB068",
+   "nAplic": 17,
+   "area": 575.1,
+   "volumeL": 13946.1,
+   "volumeKg": 121838.7,
+   "produtos": [
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB110",
+   "nAplic": 17,
+   "area": 794.8,
+   "volumeL": 14085.8,
+   "volumeKg": 126810.1,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB111A",
+   "nAplic": 17,
+   "area": 286.5,
+   "volumeL": 6212.2,
+   "volumeKg": 24023.7,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "NSA10",
+   "nAplic": 17,
+   "area": 758.8,
+   "volumeL": 23230.5,
+   "volumeKg": 27044.8,
+   "produtos": [
+    "30-00-20",
+    "Foliar",
+    "Fungicida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB002",
+   "nAplic": 16,
+   "area": 879.6,
+   "volumeL": 12630.2,
+   "volumeKg": 169486.5,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB003",
+   "nAplic": 16,
+   "area": 802.6,
+   "volumeL": 6795.5,
+   "volumeKg": 160120.8,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB030",
+   "nAplic": 16,
+   "area": 1241.4,
+   "volumeL": 18516.9,
+   "volumeKg": 193736.4,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB048",
+   "nAplic": 16,
+   "area": 854.9,
+   "volumeL": 15685.5,
+   "volumeKg": 114949.1,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA08",
+   "nAplic": 16,
+   "area": 1100.9,
+   "volumeL": 25778.1,
+   "volumeKg": 143104.3,
+   "produtos": [
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA11",
+   "nAplic": 16,
+   "area": 1057.8,
+   "volumeL": 30715.1,
+   "volumeKg": 18515.0,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Fungicida",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "SGD38",
+   "nAplic": 16,
+   "area": 848.1,
+   "volumeL": 14832.9,
+   "volumeKg": 176481.3,
+   "produtos": [
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "SGD40",
+   "nAplic": 16,
+   "area": 742.1,
+   "volumeL": 11825.3,
+   "volumeKg": 142790.9,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB033",
+   "nAplic": 15,
+   "area": 677.1,
+   "volumeL": 13941.7,
+   "volumeKg": 32263.3,
+   "produtos": [
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB034",
+   "nAplic": 15,
+   "area": 586.0,
+   "volumeL": 14304.1,
+   "volumeKg": 29301.2,
+   "produtos": [
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB059",
+   "nAplic": 15,
+   "area": 875.7,
+   "volumeL": 13120.5,
+   "volumeKg": 121549.8,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB127",
+   "nAplic": 15,
+   "area": 1087.5,
+   "volumeL": 32497.7,
+   "volumeKg": 66486.7,
+   "produtos": [
+    "Aplique Plante",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA14",
+   "nAplic": 15,
+   "area": 843.8,
+   "volumeL": 24094.6,
+   "volumeKg": 63587.2,
+   "produtos": [
+    "Aplique Plante",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "SGD31",
+   "nAplic": 15,
+   "area": 652.4,
+   "volumeL": 27625.2,
+   "volumeKg": 92662.7,
+   "produtos": [
+    "Brachiária",
+    "Fungicida",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "SGD39",
+   "nAplic": 15,
+   "area": 994.7,
+   "volumeL": 14474.7,
+   "volumeKg": 258695.4,
+   "produtos": [
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB001",
+   "nAplic": 14,
+   "area": 931.8,
+   "volumeL": 18919.1,
+   "volumeKg": 45285.9,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB037",
+   "nAplic": 14,
+   "area": 468.3,
+   "volumeL": 11456.4,
+   "volumeKg": 81390.3,
+   "produtos": [
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB112",
+   "nAplic": 14,
+   "area": 1144.2,
+   "volumeL": 26995.2,
+   "volumeKg": 37601.6,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB117",
+   "nAplic": 14,
+   "area": 949.3,
+   "volumeL": 23175.9,
+   "volumeKg": 33922.3,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB124",
+   "nAplic": 14,
+   "area": 991.8,
+   "volumeL": 21789.8,
+   "volumeKg": 177431.1,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "Glifosato",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA16",
+   "nAplic": 14,
+   "area": 709.8,
+   "volumeL": 18553.4,
+   "volumeKg": 15592.2,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Fungicida",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "SGD32",
+   "nAplic": 14,
+   "area": 731.4,
+   "volumeL": 6837.9,
+   "volumeKg": 233596.2,
+   "produtos": [
+    "Brachiária",
+    "KCl",
+    "Plante Aplique",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "SGD33",
+   "nAplic": 14,
+   "area": 521.7,
+   "volumeL": 10794.1,
+   "volumeKg": 195374.7,
+   "produtos": [
+    "KCl",
+    "Plante Aplique",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB008_014",
+   "nAplic": 13,
+   "area": 608.4,
+   "volumeL": 11157.1,
+   "volumeKg": 31060.7,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB018_023",
+   "nAplic": 13,
+   "area": 430.2,
+   "volumeL": 8375.4,
+   "volumeKg": 108291.0,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB024",
+   "nAplic": 13,
+   "area": 532.4,
+   "volumeL": 8878.8,
+   "volumeKg": 77298.4,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB029",
+   "nAplic": 13,
+   "area": 456.5,
+   "volumeL": 6465.9,
+   "volumeKg": 74034.9,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB035",
+   "nAplic": 13,
+   "area": 1042.0,
+   "volumeL": 22719.5,
+   "volumeKg": 44115.4,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCL~21",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB050A",
+   "nAplic": 13,
+   "area": 404.6,
+   "volumeL": 8199.2,
+   "volumeKg": 20239.3,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB071",
+   "nAplic": 13,
+   "area": 586.1,
+   "volumeL": 14199.7,
+   "volumeKg": 30867.2,
+   "produtos": [
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "NSA07",
+   "nAplic": 13,
+   "area": 555.1,
+   "volumeL": 7499.2,
+   "volumeKg": 103360.7,
+   "produtos": [
+    "30-00-20",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB015",
+   "nAplic": 12,
+   "area": 481.1,
+   "volumeL": 11577.2,
+   "volumeKg": 73737.3,
+   "produtos": [
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB028",
+   "nAplic": 12,
+   "area": 620.2,
+   "volumeL": 11734.5,
+   "volumeKg": 119829.2,
+   "produtos": [
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA01",
+   "nAplic": 12,
+   "area": 1420.1,
+   "volumeL": 26965.0,
+   "volumeKg": 95989.8,
+   "produtos": [
+    "30-00-20",
+    "Equilíbrio",
+    "Fungicida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "NSA09",
+   "nAplic": 12,
+   "area": 1276.5,
+   "volumeL": 36033.4,
+   "volumeKg": 23689.9,
+   "produtos": [
+    "Dessecação",
+    "Equilíbrio",
+    "Foliar",
+    "Fungicida",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "SGD36",
+   "nAplic": 12,
+   "area": 572.8,
+   "volumeL": 22227.4,
+   "volumeKg": 87313.3,
+   "produtos": [
+    "Brachiária",
+    "Glifosato",
+    "Inseticida",
+    "KCl",
+    "Plante Aplique",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB032",
+   "nAplic": 11,
+   "area": 404.0,
+   "volumeL": 8239.7,
+   "volumeKg": 19890.2,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB050",
+   "nAplic": 11,
+   "area": 613.1,
+   "volumeL": 12118.3,
+   "volumeKg": 25892.3,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB060",
+   "nAplic": 11,
+   "area": 684.7,
+   "volumeL": 9667.5,
+   "volumeKg": 111363.2,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "BKB061A",
+   "nAplic": 11,
+   "area": 673.0,
+   "volumeL": 15592.9,
+   "volumeKg": 25001.1,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB113A",
+   "nAplic": 11,
+   "area": 621.3,
+   "volumeL": 11026.2,
+   "volumeKg": 108055.9,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente",
+    "Super Simples"
+   ]
+  },
+  {
+   "talhao": "NSA12",
+   "nAplic": 11,
+   "area": 625.7,
+   "volumeL": 14213.8,
+   "volumeKg": 40956.2,
+   "produtos": [
+    "30-00-20",
+    "Aplique Plante",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB007",
+   "nAplic": 10,
+   "area": 630.7,
+   "volumeL": 10097.7,
+   "volumeKg": 26284.2,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB031",
+   "nAplic": 10,
+   "area": 601.7,
+   "volumeL": 14421.0,
+   "volumeKg": 20312.8,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB039",
+   "nAplic": 8,
+   "area": 309.1,
+   "volumeL": 6944.7,
+   "volumeKg": 14641.7,
+   "produtos": [
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB150",
+   "nAplic": 7,
+   "area": 361.0,
+   "volumeL": 8674.1,
+   "volumeKg": 10639.4,
+   "produtos": [
+    "Aplique Plante",
+    "Equilíbrio",
+    "Foliar",
+    "KCl",
+    "Plante Aplique"
+   ]
+  },
+  {
+   "talhao": "BKB062A",
+   "nAplic": 6,
+   "area": 253.1,
+   "volumeL": 6255.0,
+   "volumeKg": 13179.3,
+   "produtos": [
+    "KCl",
+    "Plante Aplique",
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "NSA03_04",
+   "nAplic": 4,
+   "area": 524.6,
+   "volumeL": 20930.4,
+   "volumeKg": 0.0,
+   "produtos": [
+    "Pós-emergente"
+   ]
+  },
+  {
+   "talhao": "BKB130",
+   "nAplic": 3,
+   "area": 151.8,
+   "volumeL": 0.0,
+   "volumeKg": 150675.9,
+   "produtos": [
+    "Super Simples"
+   ]
+  }
+ ],
+ "maquinas": [
+  {
+   "maq": "PV M4040 01",
+   "vin": "1NW4040MHPF240235",
+   "operador": "Pedro Paulo",
+   "operadores": [
+    "Pedro Paulo",
+    "Carlos Henrique R",
+    "@MATHEUS(;;)",
+    "CARLOS HENRIQUE",
+    "Raimundo vieira~4",
+    "Luccas",
+    "Sidiney_AGRO",
+    "Leomario rodrigues",
+    "Carlos",
+    "ALLEX ('-').......",
+    "Victor.Sousa",
+    "Lucas",
+    "JOÃO PAULO",
+    "MAURIFRAN Alves",
+    "Ingrid",
+    "Juscelino martins",
+    "Guilherme"
+   ],
+   "ops": 312,
+   "ha": 23557.9,
+   "haHr": 55.9,
+   "lha": 0.4,
+   "lh": 23.4,
+   "velocidade": 16.8
+  },
+  {
+   "maq": "DN M4040 01",
+   "vin": "1NW4040DPM0210124",
+   "operador": "Melciades Vanderley",
+   "operadores": [
+    "Melciades Vanderley",
+    "Melciades_wanderley",
+    "John Lenno Santos",
+    "Alander_Craveiro",
+    "Leandro Barbosa",
+    "Franklin Santos",
+    "Alander Craveiro",
+    "Leandro barbos",
+    "Carlosagro__",
+    "Carlos",
+    "Maurifran Alves"
+   ],
+   "ops": 290,
+   "ha": 20952.4,
+   "haHr": 70.0,
+   "lha": 0.4,
+   "lh": 30.6,
+   "velocidade": 19.4
+  },
+  {
+   "maq": "DN M4040 03",
+   "vin": "1NW4040DCN0210235",
+   "operador": "Alexandre",
+   "operadores": [
+    "Alexandre",
+    "Aexandre",
+    "ALEXANDRE ('-')",
+    "Rafael  matias",
+    "Alexandre Rodrigues",
+    "Juscelino-Martins",
+    "Cleomarques Ribeiro",
+    "SAVIO PARRIAO~1",
+    "Marcos asensio",
+    "Maurifran Alves",
+    "Ingrid",
+    "Guilherme",
+    "Juscellyno Martins",
+    "Leomario",
+    "Victor <3",
+    "Franklin Santos",
+    "Juscelino Martins",
+    "Raimundo Vieira",
+    "Weglason",
+    "CLeomarques ribeiro",
+    "Ingrid:|",
+    "Operador Desconhecido",
+    "Luccas"
+   ],
+   "ops": 321,
+   "ha": 20897.1,
+   "haHr": 67.3,
+   "lha": 0.4,
+   "lh": 28.6,
+   "velocidade": 19.0
+  },
+  {
+   "maq": "DN M4040 02",
+   "vin": "1NW4040DCN0210168",
+   "operador": "Allex......",
+   "operadores": [
+    "Allex......",
+    "MAURIFRAN  AGRO",
+    "Vitor",
+    "Maurifran   Alves",
+    "Maurifran Alves",
+    "Sidiney Batista",
+    "Allex",
+    "Paulo andre",
+    "Raimundo Vieira",
+    "Melciades_wanderley",
+    "ALLEX....",
+    "Cleomarques Ribeiro",
+    "Frankkin",
+    "Franklin",
+    "Cleomarques ribeiro",
+    "Franklin Santos",
+    "Carlos Monteiro",
+    "Alexandre Rodrigues",
+    "Robson",
+    "John_Lennon_Cowboy",
+    "Operador Desconhecido"
+   ],
+   "ops": 300,
+   "ha": 19093.7,
+   "haHr": 70.5,
+   "lha": 0.4,
+   "lh": 29.6,
+   "velocidade": 19.9
+  },
+  {
+   "maq": "PV M4040 04",
+   "vin": "1NW4040MKNF210530",
+   "operador": "Wanderson Ferreira",
+   "operadores": [
+    "Wanderson Ferreira",
+    "Leomario Rodrigues",
+    "Leomario",
+    "Pedro Paulo",
+    "MAURIFRAN alves",
+    "Melciades_wanderley"
+   ],
+   "ops": 252,
+   "ha": 15788.0,
+   "haHr": 68.6,
+   "lha": 0.4,
+   "lh": 29.1,
+   "velocidade": 20.5
+  },
+  {
+   "maq": "PV M4040 05",
+   "vin": "1NW4040MHNF210519",
+   "operador": "Alander Craveiro",
+   "operadores": [
+    "Alander Craveiro",
+    "Wanderson Fereira",
+    "MELCIADES VANDERLEY",
+    "pedro paulo",
+    "Leandro Barbosa",
+    "Melciades_wanderley",
+    "Melciades  Vanderley",
+    "Leomario Rodrigues",
+    "MAURIFRAN  Alves",
+    "Alex bezerra"
+   ],
+   "ops": 213,
+   "ha": 15131.7,
+   "haHr": 65.9,
+   "lha": 0.4,
+   "lh": 26.7,
+   "velocidade": 19.7
+  },
+  {
+   "maq": "PV M4040 02",
+   "vin": "1NW4040MCNF210532",
+   "operador": "Alex Bezerra",
+   "operadores": [
+    "Alex Bezerra",
+    "Leomario Rodrigues",
+    "ALLEX ('-')",
+    "ALEX BEZERRA",
+    "Maurifran Alves",
+    "ALLEX BEZRRA",
+    "Pedro Paulo",
+    "Rafael  matias",
+    "Melciades_wanderley",
+    "Alex Bezrra",
+    "Leomario"
+   ],
+   "ops": 207,
+   "ha": 14747.1,
+   "haHr": 67.3,
+   "lha": 0.4,
+   "lh": 27.3,
+   "velocidade": 19.9
+  },
+  {
+   "maq": "PV M4040 03",
+   "vin": "1NW4040MCNF210515",
+   "operador": "Ingrid Santos",
+   "operadores": [
+    "Ingrid Santos",
+    "Pedro Paulo",
+    "Leomario Rodrigues",
+    "Ingrid"
+   ],
+   "ops": 201,
+   "ha": 13629.3,
+   "haHr": 53.8,
+   "lha": 0.4,
+   "lh": 22.7,
+   "velocidade": 16.3
+  },
+  {
+   "maq": "DN M4040 04",
+   "vin": "1NW4040DEP0240269",
+   "operador": "Franklin",
+   "operadores": [
+    "Franklin",
+    "Raimundo vieira",
+    "Melciades_wanderley",
+    "MAURIFRAN  AGRO",
+    "RAFAEL MATIAS",
+    "Sidiney Batista",
+    "Melciades wanderley",
+    "Bagual"
+   ],
+   "ops": 95,
+   "ha": 5168.0,
+   "haHr": 52.1,
+   "lha": 0.5,
+   "lh": 26.9,
+   "velocidade": 17.9
+  },
+  {
+   "maq": "DN M4040 05",
+   "vin": "1NW4040DKP0240259",
+   "operador": "Sidiney Batista",
+   "operadores": [
+    "Sidiney Batista",
+    "Alander_Craveiro",
+    "CLeomarques ribeiro",
+    "Juscelino-Martins",
+    "Vitor",
+    "Carlos Monteiro",
+    "Juscellyno-Martins",
+    "Franklin",
+    "Marques yuri",
+    "Allex......"
+   ],
+   "ops": 37,
+   "ha": 1120.6,
+   "haHr": 49.1,
+   "lha": 0.5,
+   "lh": 26.9,
+   "velocidade": 16.9
+  }
+ ]
+}

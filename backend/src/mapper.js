@@ -480,6 +480,52 @@ function machineList(maqMap, crop) {
     .sort((a, b) => b.ha - a.ha);
 }
 
+// ─── Relatório de APLICAÇÃO (por ano; sem cultura — a API não marca) ─────
+// Vem 100% da exportação "Analisador de Trabalho > Aplicação" (parse_opc_aplicacao.py),
+// então NÃO custa chamadas de API. Reexportar do OPC para atualizar.
+const APLICACOES = { '2026': 'opc_aplicacao_2026.json', '2025': 'opc_aplicacao_2025.json' };
+function buildAplicacao() {
+  const ref = talhaoRefMap();
+  const anos = [], datasets = {};
+  for (const [ano, file] of Object.entries(APLICACOES)) {
+    const a = loadFechamento(file);
+    if (!a) continue;
+    // expande talhões mesclados (BKB009_013_016...) nos polígonos do shapefile p/ o mapa;
+    // nº de aplicações é o mesmo em cada componente, área/volume dividem por área do polígono.
+    const talhoesExp = (a.talhoes || []).flatMap(t => {
+      const nome = t.talhao;
+      let comps;
+      if (ref[nome]) comps = [nome];
+      else { const ex = expandFieldName(nome).filter(c => ref[c]); comps = ex.length ? ex : [nome]; }
+      const somaHa = comps.reduce((s, c) => s + (ref[c]?.ha || 0), 0) || 1;
+      const mesclado = comps.length > 1 ? nome : null;
+      return comps.map(c => {
+        const frac = mesclado ? ((ref[c]?.ha || 0) / somaHa) : 1;
+        return {
+          talhao: c, farm: ref[c]?.farm || 'Bakaba', nAplic: t.nAplic,
+          area: Number((t.area * frac).toFixed(1)),
+          volumeL: Number((t.volumeL * frac).toFixed(1)), volumeKg: Number((t.volumeKg * frac).toFixed(1)),
+          produtos: t.produtos, mesclado,
+        };
+      });
+    });
+    const fazendas = [...new Set(talhoesExp.map(t => t.farm).filter(f => f && f !== '—'))];
+    datasets[ano] = {
+      resumo: {
+        areaTratada: a.areaTratada, nAplicacoes: a.nAplicacoes,
+        nProdutos: (a.produtos || []).length, talhoesTotal: (a.talhoes || []).length,
+        volumeTotalL: a.volumeTotalL, volumeTotalKg: a.volumeTotalKg,
+        periodo: a.periodo, culturas: a.culturas, fazendas,
+        variedades: [], // não se aplica
+      },
+      produtos: a.produtos || [], talhoes: talhoesExp, maquinas: a.maquinas || [],
+    };
+    anos.push({ ano, culturas: [{ key: ano, label: 'Aplicações', talhoes: (a.talhoes || []).length, area: a.areaTratada }] });
+  }
+  anos.sort((x, y) => y.ano.localeCompare(x.ano));
+  return { anos, datasets };
+}
+
 // ─── Relatório de PLANTIO ───────────────────────────────────────────────
 // Estrutura paralela à da colheita (não mexe nela), keyed por SAFRA|cultura.
 function buildPlantio(perField, ref) {
@@ -746,6 +792,7 @@ export function buildSnapshotFromJD(perField, orgId) {
     atualizado: new Date().toLocaleDateString('pt-BR'),
     anos, datasets, operacoes,
     plantio: buildPlantio(perField, ref), // relatório de Plantio (por safra)
+    aplicacao: buildAplicacao(),          // relatório de Aplicação (por ano, da exportação)
     maquinas: machineList(maqMap, null),
   };
 }

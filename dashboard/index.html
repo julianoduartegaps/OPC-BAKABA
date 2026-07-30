@@ -41,14 +41,20 @@ body{background:
 .nav-foot{margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--ink-dim);padding:10px 8px;line-height:1.6;border-top:1px solid var(--line)}
 body.hasnav .wrap{margin-left:206px;max-width:1680px;padding-right:40px}
 /* No relatório de Plantio, esconde as seções que só fazem sentido na colheita */
-body[data-rel="plantio"] #sec-comparativo,
-body[data-rel="plantio"] #panel-varchart,
-body[data-rel="plantio"] .progress-wrap,
+/* comum a Plantio e Aplicação: esconde o que só faz sentido na Colheita */
+body:not([data-rel="colheita"]) #sec-comparativo,
+body:not([data-rel="colheita"]) #panel-varchart,
+body:not([data-rel="colheita"]) .progress-wrap,
+body:not([data-rel="colheita"]) #statusFilterGroup,
+body:not([data-rel="colheita"]) #statusLegend{display:none}
+body:not([data-rel="colheita"]) .grid2{grid-template-columns:1fr}
+/* Plantio: mapa por variedade (escala contínua fora, legenda de variedades) */
 body[data-rel="plantio"] .legbar,
-body[data-rel="plantio"] .legscale,
-body[data-rel="plantio"] #statusFilterGroup,
-body[data-rel="plantio"] #statusLegend{display:none}
-body[data-rel="plantio"] .grid2{grid-template-columns:1fr}
+body[data-rel="plantio"] .legscale{display:none}
+/* Aplicação: por ano (sem chip de cultura), mapa por nº de aplicações (usa a barra) */
+body[data-rel="aplicacao"] #cropRow,
+body[data-rel="aplicacao"] #varFilterGroup,
+body[data-rel="aplicacao"] #sec-graficos{display:none}
 /* legenda de variedades (só no plantio) */
 #varLegend{display:none;flex-direction:column;gap:7px;margin-top:4px}
 body[data-rel="plantio"] #varLegend{display:flex}
@@ -241,7 +247,7 @@ footer{padding:44px 0 60px;color:var(--ink-dim);font-size:12px;font-family:'JetB
   <div class="sidenav-lbl">Relatórios</div>
   <button class="nav-btn on" id="nav-colheita" onclick="setRelatorio('colheita')"><span class="ic">🌾</span> Colheita</button>
   <button class="nav-btn" id="nav-plantio" onclick="setRelatorio('plantio')"><span class="ic">🌱</span> Plantio</button>
-  <button class="nav-btn" id="nav-aplicacao" disabled title="Em breve"><span class="ic">💧</span> Aplicação</button>
+  <button class="nav-btn" id="nav-aplicacao" disabled onclick="setRelatorio('aplicacao')"><span class="ic">💧</span> Aplicação</button>
   <div class="nav-foot">
     FAZENDA BAKABA<br>Atualiza sozinho a cada 10 min<br>
     <span id="nav-upd" style="color:var(--lime)">—</span>
@@ -270,10 +276,10 @@ footer{padding:44px 0 60px;color:var(--ink-dim);font-size:12px;font-family:'JetB
     </div>
   </div>
   <div class="kicker">Gaps Agronegócios · Filial Bakaba · Tocantins</div>
-  <h1><span id="reportWord">Colheita</span> de <em id="cropTitle">—</em> <span id="yearTitle" style="color:var(--ink-dim);font-weight:400"></span></h1>
+  <h1><span id="reportWord">Colheita</span> <span id="deWord">de </span><em id="cropTitle">—</em> <span id="yearTitle" style="color:var(--ink-dim);font-weight:400"></span></h1>
   <p class="sub" id="heroSub">Painel alimentado pelo John Deere Operations Center: produtividade por talhão nas unidades BKB, NSA e SGD, por ano e cultura.</p>
   <div class="sel-row"><span class="sel-lbl">Ano</span><div class="crop-select" id="yearChips"></div></div>
-  <div class="sel-row"><span class="sel-lbl">Cultura</span><div class="crop-select" id="cropChips"></div></div>
+  <div class="sel-row" id="cropRow"><span class="sel-lbl">Cultura</span><div class="crop-select" id="cropChips"></div></div>
   <div class="hero-meta" id="heroMeta">
     <div>FAZENDAS <b id="hm-faz">—</b></div>
     <div>TALHÕES <b id="hm-talhoes">—</b></div>
@@ -313,7 +319,7 @@ footer{padding:44px 0 60px;color:var(--ink-dim);font-size:12px;font-family:'JetB
           <div class="map-filter-label">Fazenda</div>
           <div class="chip-row" id="farmChips"></div>
         </div>
-        <div class="map-filter-group">
+        <div class="map-filter-group" id="varFilterGroup">
           <div class="map-filter-label">Variedade</div>
           <div class="chip-row" id="varChips"></div>
         </div>
@@ -404,16 +410,16 @@ footer{padding:44px 0 60px;color:var(--ink-dim);font-size:12px;font-family:'JetB
 </section>
 
 <!-- GRÁFICOS -->
-<section>
+<section id="sec-graficos">
   <div class="grid2">
     <div class="panel chart-card reveal" id="panel-varchart"><h3>Produtividade por variedade</h3><div class="note">Média ponderada de sc/ha no ano selecionado.</div><div class="chart-box"><canvas id="varChart"></canvas></div></div>
-    <div class="panel chart-card reveal"><h3>Evolução diária</h3><div class="note">Hectares colhidos por dia · linha de meta.</div><div class="chart-box"><canvas id="evolChart"></canvas></div></div>
+    <div class="panel chart-card reveal" id="panel-evol"><h3>Evolução diária</h3><div class="note">Hectares colhidos por dia · linha de meta.</div><div class="chart-box"><canvas id="evolChart"></canvas></div></div>
   </div>
 </section>
 
 <!-- VARIEDADES -->
 <section>
-  <div class="sec-head reveal"><h2>Desempenho por <span>Variedade</span></h2></div>
+  <div class="sec-head reveal"><h2 id="h-vargrid">Desempenho por <span>Variedade</span></h2></div>
   <div class="var-grid reveal" id="varGrid"></div>
 </section>
 
@@ -491,12 +497,12 @@ const tooltip=document.getElementById('mapTooltip');
 let mapFilter={farm:'all',var:'all',status:'all'};
 function buildMap(){
   const svg=document.getElementById('mapSvg'); if(!GEO) return; svg.innerHTML='';
-  const P=isPlantio();
+  const P=isPlantio(), A=isAplicacao();
   GEO.forEach(feat=>{
     const t=byName[feat.name]||byName[normName(feat.name)];
     const status=t?(t.status||'plantado'):'nao_plantado', produtiv=t?t.produtiv:0;
     const farm=feat.farm||(t&&t.farm)||'Bakaba';
-    const fill = P ? (t?varColor(t.variedade):'#141d0c') : prodColor(produtiv,status);
+    const fill = A ? aplColor(t?t.nAplic:0) : (P ? (t?varColor(t.variedade):'#141d0c') : prodColor(produtiv,status));
     const path=document.createElementNS('http://www.w3.org/2000/svg','path');
     path.setAttribute('d',feat.d); path.setAttribute('fill',fill); path.setAttribute('class','poly');
     path.dataset.name=feat.name; path.dataset.farm=farm; path.dataset.var=t?t.variedade:''; path.dataset.status=status;
@@ -526,6 +532,19 @@ function applyMapFilter(){document.querySelectorAll('.poly').forEach(p=>{
   const sM=mapFilter.status==='all'||p.dataset.status===mapFilter.status;
   p.classList.toggle('dimmed',!(fM&&vM&&sM));});}
 function showTip(e,name,t,farm){
+  if(isAplicacao()){
+    if(!t){tooltip.innerHTML=`<div class="tt-name">${name}</div><div class="tt-farm">${farm||'—'}</div><div style="color:var(--ink-dim);font-size:12px;margin-top:8px">Sem aplicação registrada neste ano</div>`;}
+    else{const vol=(t.volumeL>0?fmt0(t.volumeL)+' l':'')+(t.volumeKg>0?(t.volumeL>0?' + ':'')+fmt0(t.volumeKg)+' kg':'');
+      tooltip.innerHTML=`<div class="tt-name">${t.talhao}</div><div class="tt-farm">${t.farm||farm||'—'}</div>
+        <div class="tt-prod">${t.nAplic}<small>aplicações</small></div>
+        <div style="margin-top:10px">
+          <div class="tt-row"><span>Área tratada</span><b>${fmt(t.area)} ha</b></div>
+          <div class="tt-row"><span>Volume</span><b>${vol||'—'}</b></div>
+          ${(t.produtos||[]).length?`<div class="tt-row" style="align-items:flex-start"><span>Produtos</span><b style="text-align:right;font-size:11px">${t.produtos.join(', ')}</b></div>`:''}
+          ${t.mesclado?`<div class="tt-row"><span>Campo OPC</span><b style="font-size:10px">${t.mesclado}</b></div>`:''}
+        </div>`;}
+    moveTip(e); tooltip.classList.add('show'); return;
+  }
   if(isPlantio()){
     if(!t){tooltip.innerHTML=`<div class="tt-name">${name}</div><div class="tt-farm">${farm||'—'}</div><div style="color:var(--ink-dim);font-size:12px;margin-top:8px">Sem plantio de ${cropLbl()} nesta safra</div>`;}
     else{const dCls=(t.desvioPct||0)>=0?'up':'dn';
@@ -576,7 +595,7 @@ function setLbl(id,txt){const e=document.getElementById(id);if(e)e.textContent=t
 function renderHero(){const r=ACTIVE.resumo;
   // restaura os KPIs/hero-meta da colheita (o plantio pode tê-los reescrito)
   if(!document.getElementById('k-prod')){document.getElementById('kpiRow').innerHTML=KPI_ROW_HTML;document.getElementById('heroMeta').innerHTML=HERO_META_HTML;}
-  setLbl('reportWord','Colheita');
+  setLbl('reportWord','Colheita'); document.getElementById('deWord').style.display='';
   setLbl('heroSub','Painel alimentado pelo John Deere Operations Center: produtividade por talhão nas unidades BKB, NSA e SGD, por ano e cultura.');
   document.getElementById('cropTitle').textContent=cropLbl();
   setLbl('yearTitle', activeYear&&activeYear!=='—'?activeYear:'');
@@ -730,6 +749,15 @@ function renderVarGrid(){const v=varAgg();const max=Math.max(1,...v.map(x=>x.pro
 
 // ---- TABELA ----
 function renderTable(){
+  if(isAplicacao()){
+    document.getElementById('tHead').innerHTML='<tr><th>Talhão</th><th>Nº aplic.</th><th>Área tratada</th><th>Volume (l)</th><th>Sólidos (kg)</th><th>Produtos</th></tr>';
+    document.getElementById('tBody').innerHTML=[...ACTIVE.talhoes].sort((a,b)=>b.nAplic-a.nAplic).map(t=>
+      `<tr data-n="${t.talhao.toLowerCase()}"><td class="tname mono">${t.talhao}</td>
+        <td class="mono">${t.nAplic}</td><td class="mono">${fmt(t.area)}</td>
+        <td class="mono">${t.volumeL>0?fmt0(t.volumeL):'—'}</td><td class="mono">${t.volumeKg>0?fmt0(t.volumeKg):'—'}</td>
+        <td style="font-size:11px;color:var(--ink-dim)">${(t.produtos||[]).join(', ')||'—'}</td></tr>`).join('');
+    return;
+  }
   if(isPlantio()){
     document.getElementById('tHead').innerHTML='<tr><th>Talhão</th><th>Variedade</th><th>Área</th><th>Pop. real</th><th>Pop. alvo</th><th>Desvio</th><th>Veloc.</th><th>Plantio</th></tr>';
     document.getElementById('tBody').innerHTML=ACTIVE.talhoes.map(t=>{
@@ -758,15 +786,16 @@ function filterTable(){const q=document.getElementById('tSearch').value.toLowerC
   document.querySelectorAll('#tBody tr').forEach(tr=>tr.style.display=(!q||tr.dataset.n.includes(q))?'':'none');}
 
 // ---- FROTA ----
-function renderMaq(){const m=ACTIVE.maquinas||[];const P=isPlantio();
+function renderMaq(){const m=ACTIVE.maquinas||[];const P=isPlantio(),A=isAplicacao();
+  const areaLbl=A?'Área aplicada':(P?'Área plantada':'Área colhida');
   const linha=(rot,val)=>`<div class="maq-stat"><span>${rot}</span><b>${val}</b></div>`;
   document.getElementById('maqGrid').innerHTML=[...m].slice(0,32).map((d,i)=>`
     <div class="maq-card ${i===0?'gold':''}"><div class="maq-name">🚜 ${maqName(d)}${i===0?' 🏆':''}</div>
       <div class="maq-badge">${d.op||((d.operadores&&d.operadores.length>1)?d.operadores.length+' operadores':'—')}</div>
       ${linha('Operador', d.op||'—')}
-      ${linha(P?'Área plantada':'Área colhida', fmt(d.ha)+' ha')}
+      ${linha(areaLbl, fmt(d.ha)+' ha')}
       ${linha('Rendimento', d.haHr!=null?fmt(d.haHr)+' ha/h':'—')}
-      ${P?'':linha('Umidade', d.umidade!=null?fmt(d.umidade)+' %':'—')}
+      ${(P||A)?'':linha('Umidade', d.umidade!=null?fmt(d.umidade)+' %':'—')}
       ${linha('Consumo', d.lha!=null?fmt(d.lha)+' l/ha':'—')}
       ${linha('Consumo', d.lh!=null?fmt(d.lh)+' l/h':'—')}
       ${linha('Velocidade', d.velocidade!=null?fmt(d.velocidade)+' km/h':'—')}
@@ -801,7 +830,9 @@ function reveal(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIn
 // ═══════════ NAVEGAÇÃO ENTRE RELATÓRIOS (Colheita / Plantio) ═══════════
 let RELATORIO='colheita';
 const isPlantio=()=>RELATORIO==='plantio';
-const curSnap=()=> isPlantio() ? ((SNAP&&SNAP.plantio)||{anos:[],datasets:{}}) : SNAP;
+const isAplicacao=()=>RELATORIO==='aplicacao';
+const curSnap=()=> isPlantio() ? ((SNAP&&SNAP.plantio)||{anos:[],datasets:{}})
+                 : isAplicacao() ? ((SNAP&&SNAP.aplicacao)||{anos:[],datasets:{}}) : SNAP;
 function setRelatorio(m){
   if(m===RELATORIO||!SNAP) return;
   RELATORIO=m; activeYear=null; activeCrop=null;
@@ -822,7 +853,7 @@ function varColor(nome){ if(!nome||nome==='—') return '#243018';
 
 // ── HERO do plantio (reescreve hero-meta + KPIs) ──
 function renderHeroPlantio(){const r=ACTIVE.resumo;
-  setLbl('reportWord','Plantio');
+  setLbl('reportWord','Plantio'); document.getElementById('deWord').style.display='';
   setLbl('heroSub','Semeadura pelo John Deere Operations Center: variedade, área e população (realizada vs alvo) por talhão. Agrupado por safra.');
   document.getElementById('cropTitle').textContent=cropLbl();
   setLbl('yearTitle', safraLabel(activeYear));
@@ -852,18 +883,53 @@ function renderVarGridPlantio(){const v=(ACTIVE.variedades||[]);const max=Math.m
 function renderVarLegend(){const v=(ACTIVE.variedades||[]).slice(0,14);
   document.getElementById('varLegend').innerHTML=v.map(x=>`<div class="vl"><span style="background:${varColor(x.nome)}"></span>${x.nome} <b style="color:var(--ink);margin-left:auto">${fmt(x.area)} ha</b></div>`).join('');}
 
+// ── APLICAÇÃO ──
+const fmtVol=p=>p.unidade==='kg'?(fmt0(p.volumeKg)+' kg'):(fmt0(p.volumeL)+' l');
+function lerpHex(a,b,t){const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));const A=p(a),B=p(b);
+  return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');}
+let aplMax=1;
+function aplColor(n){ if(!n||n<=0) return '#141d0c'; return lerpHex('#3a2a0a','#a8d05a',Math.min(1,n/(aplMax||1))); }
+function renderHeroAplicacao(){const r=ACTIVE.resumo;
+  setLbl('reportWord','Aplicações');
+  setLbl('heroSub','Pulverização e fertilização pelo John Deere Operations Center: produtos, área tratada, volume e taxa por talhão. Por ano.');
+  document.getElementById('deWord').style.display='none';
+  document.getElementById('cropTitle').textContent='';
+  setLbl('yearTitle', activeYear&&activeYear!=='—'?activeYear:'');
+  const per=r.periodo||{};
+  document.getElementById('heroMeta').innerHTML=
+    `<div>FAZENDAS <b>${(r.fazendas||[]).length}</b></div>`+
+    `<div>APLICAÇÕES <b>${fmt0(r.nAplicacoes)}</b></div>`+
+    `<div>ÁREA TRATADA <b>${fmt0(r.areaTratada)}</b> ha</div>`+
+    `<div>PRODUTOS <b>${r.nProdutos}</b></div>`+
+    `<div>PERÍODO <b>${per.ini||'—'} a ${per.fim||'—'}</b></div>`+
+    `<div>ATUALIZADO <b>${SNAP.atualizado||'—'}</b></div>`;
+  document.getElementById('kpiRow').innerHTML=
+    kpi(fmt0(r.nAplicacoes),'','Aplicações')+
+    kpi(fmt0(r.areaTratada),'ha','Área tratada (c/ repasses)')+
+    kpi(r.nProdutos,'','Produtos usados')+
+    kpi(fmt0(r.volumeTotalL),'litros','Defensivos/foliares')+
+    kpi(fmt0(r.volumeTotalKg),'kg','Sólidos (fertilizantes)');
+}
+function renderProdutosGrid(){const p=(ACTIVE.produtos||[]);const max=Math.max(1,...p.map(x=>x.area||0));
+  document.getElementById('varGrid').innerHTML=p.map(x=>`<div class="var-card"><div class="vn">${x.nome}</div>
+    <div class="vp" style="font-size:22px">${fmt0(x.area)}<small style="font-size:12px"> ha</small></div>
+    <div class="vmeta">${fmtVol(x)} · ${fmt(x.taxaMedia)} ${x.unidade}/ha · ${x.n} aplic.</div>
+    <div class="vbar"><i style="width:${((x.area||0)/max*100).toFixed(0)}%"></i></div></div>`).join('');}
+
 function renderAll(){
-  const P=isPlantio();
+  const P=isPlantio(), A=isAplicacao();
   _varColor={}; if(P)(ACTIVE.variedades||[]).forEach(x=>varColor(x.nome)); // fixa cores por área
-  const mx=scaleMax(); setLbl('leg-mid',Math.round(mx/2)); setLbl('leg-max',mx);
-  setLbl('h-mapa', P?'Mapa de Variedades':'Mapa de Produtividade');
-  setLbl('legTitle', P?'Variedade':'Produtividade · sc/ha');
-  setLbl('h-frota', P?'Plantadeiras':'Frota de Colheitadeiras');
-  P ? renderHeroPlantio() : renderHero();
+  if(A) aplMax=Math.max(1,...(ACTIVE.talhoes||[]).map(t=>t.nAplic||0));
+  const mx=scaleMax(); setLbl('leg-mid', A?Math.round(aplMax/2):Math.round(mx/2)); setLbl('leg-max', A?aplMax:mx);
+  setLbl('h-mapa', A?'Mapa de Aplicações':(P?'Mapa de Variedades':'Mapa de Produtividade'));
+  setLbl('legTitle', A?'Nº de aplicações':(P?'Variedade':'Produtividade · sc/ha'));
+  setLbl('h-frota', A?'Pulverizadores':(P?'Plantadeiras':'Frota de Colheitadeiras'));
+  setLbl('h-vargrid', A?'Produtos aplicados':(P?'Variedades plantadas':'Desempenho por Variedade'));
+  A ? renderHeroAplicacao() : (P ? renderHeroPlantio() : renderHero());
   buildMap();
-  if(!P){ initComparativo(); rebuildBar(); renderVarChart(); }
-  else { renderVarLegend(); }
-  renderEvol(); (P?renderVarGridPlantio():renderVarGrid()); renderTable(); renderMaq();
+  if(!P&&!A){ initComparativo(); rebuildBar(); renderVarChart(); renderEvol(); }
+  if(P){ renderVarLegend(); renderEvol(); }
+  (A?renderProdutosGrid():(P?renderVarGridPlantio():renderVarGrid())); renderTable(); renderMaq();
   renderOpTypeChips(); renderOperacoes();
   document.getElementById('ft-upd').textContent=new Date(SNAP.geradoEm).toLocaleString('pt-BR');
   document.getElementById('nav-upd').textContent=SNAP.atualizado||'—';
@@ -938,6 +1004,8 @@ async function carregar(forcar){
     // barra lateral só aparece quando há relatório de plantio nos dados
     const temPlantio=SNAP.plantio&&SNAP.plantio.anos&&SNAP.plantio.anos.length;
     document.getElementById('nav-plantio').disabled=!temPlantio;
+    const temApl=SNAP.aplicacao&&SNAP.aplicacao.anos&&SNAP.aplicacao.anos.length;
+    document.getElementById('nav-aplicacao').disabled=!temApl;
     normalizeSnap(); renderSelectors(); applyActive(false);
   }catch(e){console.error(e);const b=document.getElementById('banner');b.style.display='block';b.textContent='⏳ Aguardando dados do servidor...';}
 }
