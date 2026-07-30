@@ -62,6 +62,8 @@ CATEGORIA = {
     'dessecacao': 'Pulverização', 'pre-emergente': 'Pulverização', 'pos-emergente': 'Pulverização',
     'inseticida': 'Pulverização', 'cata de herbicida': 'Pulverização', 'foliar': 'Pulverização',
     'glifosato': 'Pulverização', 'fungicida': 'Pulverização',
+    'plante aplique': 'Pulverização', 'aplique plante': 'Pulverização',  # confirmado Juliano 30/07
+    # Brachiária = semente de capim (cobertura), NÃO é aplicação → fica 'Outro' (só em Todas)
     'ureia': 'Adubação', 'kcl': 'Adubação', 'super simples': 'Adubação',
     '30-00-20': 'Adubação', 'equilibrio': 'Adubação', 'calcario': 'Adubação',
 }
