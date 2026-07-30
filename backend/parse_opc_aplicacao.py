@@ -69,14 +69,45 @@ CATEGORIA = {
 }
 
 
+# Classificação por palavra-chave dos NOMES COMERCIAIS dos anos antigos (2021-2024).
+# Ordem: SEMENTE (fora) -> ADUBAÇÃO (fertilizante) -> PULVERIZAÇÃO (defensivo/foliar).
+SEMENTE_KW = ['brachiaria', 'gergilim', 'gergelim', 'milheto', 'inoculante']  # não é aplicação
+ADUB_KW = ['ureia', 'kcl', 'super simples', 'calcario', 'equilibrio', 'gesso',
+           'npk', 'produbor', 'map']  # fertilizantes/corretivos sólidos
+PULV_KW = [
+    # herbicidas
+    'glifosato', 'glyphosate', 'roundup', 'rondup', 'randup', 'gliphotal', 'gliph',
+    'atrazina', 'atrasina', 'reglone', 'diqua', 'cletodi', 'clorimurom', 'imazetapir',
+    'dual gold', 'glufosina', 'glufozina', 'karg', 'zeus', 'combate', 'herbicida',
+    'fusao', 'fusão', 'fusion', 'java', 'esperto', 'facero', 'farcero', 'egan',
+    'utilon', 'zettamax', 'maxizato', 'verdict', 'dessec',
+    # fungicidas
+    'fox', 'orkestra', 'okestra', 'orke', 'abacus', 'ativum', 'unizeb', 'priori',
+    'blindado', 'dorai', 'anpligo', 'cipress', 'cypress', 'cyppres', 'fungicida',
+    # inseticidas
+    'imida', 'imunit', 'inseticida',
+    # foliares / estimulantes / micronutrientes (Foliar = Pulverização, por decisão do Juliano)
+    'foliar', 'folia', 'f0lia', 'viance', 'cropvit', 'complex', 'nitro', 'boro', 'magnesio',
+    'cab', 'organofol', 'orgonofol', 'orgamifol', 'biologico', 'evo', 'estimulo',
+]
+
+
 def categoria(nome_canon):
     k = norm(nome_canon)
     if k in CATEGORIA:
         return CATEGORIA[k]
-    # famílias por prefixo (variantes: KCL~21, CALCARIO DOLOMITICO, Super Simples (1)...)
-    for pref in ('kcl', 'calcario', 'super simples', 'ureia', 'ss'):
-        if k.startswith(pref):
+    for kw in SEMENTE_KW:
+        if kw in k:
+            return 'Outro'
+    # fórmula NPK (05-35-00, 20-00-20, 30-00-20, 11-52-00, 22102101...) -> Adubação
+    if re.search(r'\d{1,2}[-_ ]?\d{2}[-_ ]?\d{2}', k) or k == '22102101':
+        return 'Adubação'
+    for kw in ADUB_KW:
+        if kw in k:
             return 'Adubação'
+    for kw in PULV_KW:
+        if kw in k:
+            return 'Pulverização'
     return 'Outro'
 
 

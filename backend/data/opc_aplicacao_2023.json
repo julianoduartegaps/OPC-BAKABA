@@ -1,0 +1,1154 @@
+{
+ "nAplicacoes": 304,
+ "areaTratada": 35588.6,
+ "volumeTotalL": 994769.6,
+ "volumeTotalKg": 4655478.8,
+ "periodo": {
+  "ini": "2023-01-24",
+  "fim": "2024-01-03"
+ },
+ "culturas": {
+  "Cultura não especificada": 7773.4,
+  "Soja": 4454.1
+ },
+ "produtos": [
+  {
+   "nome": "Glifosato",
+   "categoria": "Pulverização",
+   "area": 4224.6,
+   "volumeL": 163965.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 38.8,
+   "n": 36
+  },
+  {
+   "nome": "KCl",
+   "categoria": "Adubação",
+   "area": 3556.2,
+   "volumeL": 0,
+   "volumeKg": 670871.3,
+   "unidade": "kg",
+   "taxaMedia": 188.6,
+   "n": 22
+  },
+  {
+   "nome": "30-00-20",
+   "categoria": "Adubação",
+   "area": 2601.8,
+   "volumeL": 0,
+   "volumeKg": 595012.6,
+   "unidade": "kg",
+   "taxaMedia": 228.3,
+   "n": 22
+  },
+  {
+   "nome": "05_35_00",
+   "categoria": "Adubação",
+   "area": 2589.9,
+   "volumeL": 0,
+   "volumeKg": 1339653.3,
+   "unidade": "kg",
+   "taxaMedia": 517.3,
+   "n": 17
+  },
+  {
+   "nome": "MAP",
+   "categoria": "Adubação",
+   "area": 2502.2,
+   "volumeL": 86092.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.4,
+   "n": 22
+  },
+  {
+   "nome": "Fungicida",
+   "categoria": "Pulverização",
+   "area": 2436.9,
+   "volumeL": 107133.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 44.0,
+   "n": 18
+  },
+  {
+   "nome": "Ureia",
+   "categoria": "Adubação",
+   "area": 1862.7,
+   "volumeL": 0,
+   "volumeKg": 759176.4,
+   "unidade": "kg",
+   "taxaMedia": 406.9,
+   "n": 11
+  },
+  {
+   "nome": "ATRASINA",
+   "categoria": "Pulverização",
+   "area": 1833.4,
+   "volumeL": 81668.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 44.5,
+   "n": 18
+  },
+  {
+   "nome": "NITROMIX",
+   "categoria": "Pulverização",
+   "area": 1240.9,
+   "volumeL": 48550.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 39.1,
+   "n": 11
+  },
+  {
+   "nome": "PRIORI TOP",
+   "categoria": "Pulverização",
+   "area": 1137.3,
+   "volumeL": 42532.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 37.4,
+   "n": 11
+  },
+  {
+   "nome": "REGLONE",
+   "categoria": "Pulverização",
+   "area": 1120.4,
+   "volumeL": 52136.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 46.5,
+   "n": 12
+  },
+  {
+   "nome": "FOX  XPRO",
+   "categoria": "Pulverização",
+   "area": 1117.8,
+   "volumeL": 43664.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 39.1,
+   "n": 11
+  },
+  {
+   "nome": "Foliar",
+   "categoria": "Pulverização",
+   "area": 952.5,
+   "volumeL": 44996.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 47.2,
+   "n": 12
+  },
+  {
+   "nome": "ATIVUM",
+   "categoria": "Pulverização",
+   "area": 910.4,
+   "volumeL": 43090.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 47.3,
+   "n": 11
+  },
+  {
+   "nome": "RANDUP",
+   "categoria": "Pulverização",
+   "area": 856.7,
+   "volumeL": 43101.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 50.3,
+   "n": 12
+  },
+  {
+   "nome": "VIANCE",
+   "categoria": "Pulverização",
+   "area": 659.2,
+   "volumeL": 32449.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 49.2,
+   "n": 6
+  },
+  {
+   "nome": "atrazina",
+   "categoria": "Pulverização",
+   "area": 601.2,
+   "volumeL": 29190.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.6,
+   "n": 8
+  },
+  {
+   "nome": "COMBATE",
+   "categoria": "Pulverização",
+   "area": 587.7,
+   "volumeL": 20659.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 35.2,
+   "n": 5
+  },
+  {
+   "nome": "FOX xPRO",
+   "categoria": "Pulverização",
+   "area": 581.7,
+   "volumeL": 19985.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.4,
+   "n": 5
+  },
+  {
+   "nome": "ORGAMIFOL",
+   "categoria": "Pulverização",
+   "area": 569.5,
+   "volumeL": 19070.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 33.5,
+   "n": 3
+  },
+  {
+   "nome": "HERBICIDA",
+   "categoria": "Pulverização",
+   "area": 565.6,
+   "volumeL": 26163.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 46.3,
+   "n": 3
+  },
+  {
+   "nome": "PRODUBOR",
+   "categoria": "Adubação",
+   "area": 478.9,
+   "volumeL": 0,
+   "volumeKg": 10085.5,
+   "unidade": "kg",
+   "taxaMedia": 21.1,
+   "n": 3
+  },
+  {
+   "nome": "Calcário",
+   "categoria": "Adubação",
+   "area": 401.2,
+   "volumeL": 0,
+   "volumeKg": 1280679.7,
+   "unidade": "kg",
+   "taxaMedia": 3192.2,
+   "n": 2
+  },
+  {
+   "nome": "DIQUAT",
+   "categoria": "Pulverização",
+   "area": 384.7,
+   "volumeL": 18956.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 49.3,
+   "n": 3
+  },
+  {
+   "nome": "FUSÃO",
+   "categoria": "Pulverização",
+   "area": 319.9,
+   "volumeL": 11181.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 35.0,
+   "n": 3
+  },
+  {
+   "nome": "COMPLEX",
+   "categoria": "Pulverização",
+   "area": 313.1,
+   "volumeL": 10842.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.6,
+   "n": 3
+  },
+  {
+   "nome": "Super Simples",
+   "categoria": "Adubação",
+   "area": 266.0,
+   "volumeL": 9263.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.8,
+   "n": 2
+  },
+  {
+   "nome": "CLETODIN",
+   "categoria": "Pulverização",
+   "area": 200.5,
+   "volumeL": 9251.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 46.1,
+   "n": 2
+  },
+  {
+   "nome": "CIPRESS",
+   "categoria": "Pulverização",
+   "area": 198.9,
+   "volumeL": 9802.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 49.3,
+   "n": 3
+  },
+  {
+   "nome": "FUSAO",
+   "categoria": "Pulverização",
+   "area": 153.4,
+   "volumeL": 5096.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 33.2,
+   "n": 2
+  },
+  {
+   "nome": "INOCULANTE MISTO",
+   "categoria": "Outro",
+   "area": 136.0,
+   "volumeL": 5659.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 41.6,
+   "n": 1
+  },
+  {
+   "nome": "ABACUS",
+   "categoria": "Pulverização",
+   "area": 132.0,
+   "volumeL": 6448.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.8,
+   "n": 3
+  },
+  {
+   "nome": "VERDICT MAX",
+   "categoria": "Pulverização",
+   "area": 95.4,
+   "volumeL": 3815.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 40.0,
+   "n": 1
+  }
+ ],
+ "talhoes": [
+  {
+   "talhao": "NSA24",
+   "nAplic": 29,
+   "area": 1929.5,
+   "volumeL": 62016.3,
+   "volumeKg": 141459.3,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ABACUS",
+    "ATIVUM",
+    "ATRASINA",
+    "CIPRESS",
+    "COMBATE",
+    "DIQUAT",
+    "FOX xPRO",
+    "FUSAO",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "ORGAMIFOL",
+    "PRIORI TOP",
+    "RANDUP",
+    "REGLONE"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 23,
+     "area": 1319.7,
+     "volumeL": 57046.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 609.9,
+     "volumeL": 4969.4,
+     "volumeKg": 141459.3
+    }
+   }
+  },
+  {
+   "talhao": "NSA26",
+   "nAplic": 19,
+   "area": 2661.8,
+   "volumeL": 88252.5,
+   "volumeKg": 172682.2,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATIVUM",
+    "ATRASINA",
+    "CIPRESS",
+    "CLETODIN",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "INOCULANTE MISTO",
+    "KCl",
+    "MAP",
+    "PRIORI TOP",
+    "RANDUP"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 1695.2,
+     "volumeL": 75526.0,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 1,
+     "area": 136.0,
+     "volumeL": 5659.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 830.6,
+     "volumeL": 7066.6,
+     "volumeKg": 172682.2
+    }
+   }
+  },
+  {
+   "talhao": "NSA11",
+   "nAplic": 18,
+   "area": 1639.6,
+   "volumeL": 52755.6,
+   "volumeKg": 87621.9,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATIVUM",
+    "ATRASINA",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "PRIORI TOP",
+    "RANDUP",
+    "VERDICT MAX",
+    "VIANCE"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 991.7,
+     "volumeL": 42552.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 647.9,
+     "volumeL": 10203.2,
+     "volumeKg": 87621.9
+    }
+   }
+  },
+  {
+   "talhao": "NSA23",
+   "nAplic": 18,
+   "area": 2631.8,
+   "volumeL": 73999.5,
+   "volumeKg": 184922.3,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ABACUS",
+    "ATIVUM",
+    "ATRASINA",
+    "CIPRESS",
+    "COMBATE",
+    "DIQUAT",
+    "FUSÃO",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "ORGAMIFOL",
+    "PRIORI TOP",
+    "PRODUBOR",
+    "RANDUP",
+    "REGLONE"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 1716.6,
+     "volumeL": 68260.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 915.2,
+     "volumeL": 5739.1,
+     "volumeKg": 184922.3
+    }
+   }
+  },
+  {
+   "talhao": "NSA27",
+   "nAplic": 18,
+   "area": 2479.2,
+   "volumeL": 75389.7,
+   "volumeKg": 165265.4,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATIVUM",
+    "ATRASINA",
+    "CLETODIN",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "PRIORI TOP",
+    "RANDUP",
+    "REGLONE"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 1707.8,
+     "volumeL": 68933.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 771.3,
+     "volumeL": 6456.0,
+     "volumeKg": 165265.4
+    }
+   }
+  },
+  {
+   "talhao": "NSA25",
+   "nAplic": 17,
+   "area": 2068.1,
+   "volumeL": 58709.4,
+   "volumeKg": 155167.8,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ABACUS",
+    "ATRASINA",
+    "COMBATE",
+    "DIQUAT",
+    "FOX xPRO",
+    "FUSÃO",
+    "Glifosato",
+    "KCl",
+    "ORGAMIFOL",
+    "PRIORI TOP",
+    "PRODUBOR",
+    "REGLONE"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 1429.1,
+     "volumeL": 58709.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 639.0,
+     "volumeL": 0.0,
+     "volumeKg": 155167.8
+    }
+   }
+  },
+  {
+   "talhao": "NSA15",
+   "nAplic": 15,
+   "area": 598.6,
+   "volumeL": 20578.3,
+   "volumeKg": 40927.7,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATIVUM",
+    "FOX  XPRO",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "REGLONE",
+    "VIANCE",
+    "atrazina"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 391.6,
+     "volumeL": 17863.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 206.9,
+     "volumeL": 2714.7,
+     "volumeKg": 40927.7
+    }
+   }
+  },
+  {
+   "talhao": "NSA19",
+   "nAplic": 15,
+   "area": 4104.6,
+   "volumeL": 117745.2,
+   "volumeKg": 427988.8,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATRASINA",
+    "FOX  XPRO",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "RANDUP",
+    "REGLONE",
+    "VIANCE",
+    "atrazina"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 2792.8,
+     "volumeL": 117745.0,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 1311.9,
+     "volumeL": 0.2,
+     "volumeKg": 427988.8
+    }
+   }
+  },
+  {
+   "talhao": "NSA20",
+   "nAplic": 15,
+   "area": 1732.6,
+   "volumeL": 54054.4,
+   "volumeKg": 167318.3,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATIVUM",
+    "ATRASINA",
+    "FOX  XPRO",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "RANDUP",
+    "REGLONE",
+    "VIANCE",
+    "atrazina"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 1053.5,
+     "volumeL": 48499.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 679.1,
+     "volumeL": 5554.6,
+     "volumeKg": 167318.3
+    }
+   }
+  },
+  {
+   "talhao": "NSA29",
+   "nAplic": 15,
+   "area": 2212.5,
+   "volumeL": 63839.0,
+   "volumeKg": 222645.0,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATIVUM",
+    "ATRASINA",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "PRIORI TOP",
+    "REGLONE",
+    "VIANCE",
+    "atrazina"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 1295.2,
+     "volumeL": 56120.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 917.3,
+     "volumeL": 7718.6,
+     "volumeKg": 222645.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA09",
+   "nAplic": 14,
+   "area": 2503.9,
+   "volumeL": 69971.7,
+   "volumeKg": 245080.9,
+   "produtos": [
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "HERBICIDA",
+    "KCl",
+    "Super Simples",
+    "Ureia"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 1530.0,
+     "volumeL": 60708.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 973.9,
+     "volumeL": 9263.4,
+     "volumeKg": 245080.9
+    }
+   }
+  },
+  {
+   "talhao": "NSA13",
+   "nAplic": 14,
+   "area": 1701.5,
+   "volumeL": 55818.7,
+   "volumeKg": 123291.7,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATIVUM",
+    "ATRASINA",
+    "COMBATE",
+    "COMPLEX",
+    "FOX  XPRO",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "REGLONE"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 1078.4,
+     "volumeL": 47336.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 623.2,
+     "volumeL": 8481.8,
+     "volumeKg": 123291.7
+    }
+   }
+  },
+  {
+   "talhao": "NSA16",
+   "nAplic": 14,
+   "area": 1015.4,
+   "volumeL": 34374.2,
+   "volumeKg": 66868.3,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATIVUM",
+    "ATRASINA",
+    "FOX  XPRO",
+    "FOX xPRO",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "REGLONE",
+    "VIANCE"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 608.5,
+     "volumeL": 27449.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 406.9,
+     "volumeL": 6924.4,
+     "volumeKg": 66868.3
+    }
+   }
+  },
+  {
+   "talhao": "NSA17",
+   "nAplic": 14,
+   "area": 1274.1,
+   "volumeL": 31264.1,
+   "volumeKg": 127911.7,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATRASINA",
+    "FOX xPRO",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "PRODUBOR",
+    "REGLONE",
+    "atrazina"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 701.8,
+     "volumeL": 27943.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 572.3,
+     "volumeL": 3320.8,
+     "volumeKg": 127911.7
+    }
+   }
+  },
+  {
+   "talhao": "NSA28",
+   "nAplic": 14,
+   "area": 1314.4,
+   "volumeL": 39909.5,
+   "volumeKg": 112887.5,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATIVUM",
+    "ATRASINA",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "NITROMIX",
+    "PRIORI TOP",
+    "atrazina"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 806.7,
+     "volumeL": 35723.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 507.7,
+     "volumeL": 4186.2,
+     "volumeKg": 112887.5
+    }
+   }
+  },
+  {
+   "talhao": "NSA12",
+   "nAplic": 12,
+   "area": 1098.8,
+   "volumeL": 32117.8,
+   "volumeKg": 92563.3,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATRASINA",
+    "COMPLEX",
+    "FOX  XPRO",
+    "FOX xPRO",
+    "FUSAO",
+    "Glifosato",
+    "KCl",
+    "MAP",
+    "PRIORI TOP",
+    "REGLONE"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 723.0,
+     "volumeL": 28998.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 375.8,
+     "volumeL": 3118.9,
+     "volumeKg": 92563.3
+    }
+   }
+  },
+  {
+   "talhao": "NSA18",
+   "nAplic": 12,
+   "area": 1081.9,
+   "volumeL": 28941.3,
+   "volumeKg": 110188.7,
+   "produtos": [
+    "05_35_00",
+    "30-00-20",
+    "ATRASINA",
+    "FOX  XPRO",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "NITROMIX",
+    "atrazina"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 706.7,
+     "volumeL": 28941.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 375.3,
+     "volumeL": 0.0,
+     "volumeKg": 110188.7
+    }
+   }
+  },
+  {
+   "talhao": "NSA14",
+   "nAplic": 10,
+   "area": 766.6,
+   "volumeL": 25421.5,
+   "volumeKg": 25001.2,
+   "produtos": [
+    "30-00-20",
+    "COMBATE",
+    "COMPLEX",
+    "FOX  XPRO",
+    "Foliar",
+    "Glifosato",
+    "MAP",
+    "RANDUP",
+    "atrazina"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 391.4,
+     "volumeL": 15784.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 375.2,
+     "volumeL": 9637.4,
+     "volumeKg": 25001.2
+    }
+   }
+  },
+  {
+   "talhao": "NSA01",
+   "nAplic": 5,
+   "area": 803.0,
+   "volumeL": 0.0,
+   "volumeKg": 855881.3,
+   "produtos": [
+    "Calcário",
+    "KCl",
+    "Ureia"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 803.0,
+     "volumeL": 0.0,
+     "volumeKg": 855881.3
+    }
+   }
+  },
+  {
+   "talhao": "NSA10",
+   "nAplic": 5,
+   "area": 351.4,
+   "volumeL": 9611.1,
+   "volumeKg": 25306.4,
+   "produtos": [
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "Ureia"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 1,
+     "area": 97.3,
+     "volumeL": 0.0,
+     "volumeKg": 25306.4
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 254.1,
+     "volumeL": 9611.1,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA05",
+   "nAplic": 4,
+   "area": 942.7,
+   "volumeL": 0.0,
+   "volumeKg": 888050.8,
+   "produtos": [
+    "Calcário",
+    "KCl",
+    "Ureia"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 942.7,
+     "volumeL": 0.0,
+     "volumeKg": 888050.8
+    }
+   }
+  },
+  {
+   "talhao": "NSA07",
+   "nAplic": 3,
+   "area": 190.2,
+   "volumeL": 0.0,
+   "volumeKg": 46569.7,
+   "produtos": [
+    "30-00-20",
+    "KCl",
+    "Ureia"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 190.2,
+     "volumeL": 0.0,
+     "volumeKg": 46569.7
+    }
+   }
+  },
+  {
+   "talhao": "NSA08",
+   "nAplic": 3,
+   "area": 485.3,
+   "volumeL": 0.0,
+   "volumeKg": 169607.1,
+   "produtos": [
+    "KCl",
+    "Ureia"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 485.3,
+     "volumeL": 0.0,
+     "volumeKg": 169607.1
+    }
+   }
+  }
+ ],
+ "maquinas": [
+  {
+   "maq": "DN M4040 03",
+   "vin": "1NW4040DCN0210235",
+   "operador": "MACIEL P SALES",
+   "operadores": [
+    "MACIEL P SALES",
+    "RAIMUNDO VIEIRA~1",
+    "MACIEL PEREIRA"
+   ],
+   "ops": 75,
+   "ha": 11089.5,
+   "haHr": 55.4,
+   "lha": 0.5,
+   "lh": 28.4,
+   "velocidade": 16.5
+  },
+  {
+   "maq": "PV M4040 01",
+   "vin": "1NW4040MHPF240235",
+   "operador": "Erivaldo",
+   "operadores": [
+    "Erivaldo",
+    "Operador Desconhecido"
+   ],
+   "ops": 63,
+   "ha": 7879.4,
+   "haHr": 63.6,
+   "lha": 0.4,
+   "lh": 25.6,
+   "velocidade": 19.8
+  },
+  {
+   "maq": "DN/PV 4730 05",
+   "vin": "1NW4730XAJ0056484",
+   "operador": "Raimudo",
+   "operadores": [
+    "Raimudo"
+   ],
+   "ops": 34,
+   "ha": 3410.2,
+   "haHr": 51.8,
+   "lha": 0.5,
+   "lh": 26.1,
+   "velocidade": 19.1
+  }
+ ]
+}

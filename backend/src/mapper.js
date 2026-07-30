@@ -483,7 +483,12 @@ function machineList(maqMap, crop) {
 // ─── Relatório de APLICAÇÃO (por ano; sem cultura — a API não marca) ─────
 // Vem 100% da exportação "Analisador de Trabalho > Aplicação" (parse_opc_aplicacao.py),
 // então NÃO custa chamadas de API. Reexportar do OPC para atualizar.
-const APLICACOES = { '2026': 'opc_aplicacao_2026.json', '2025': 'opc_aplicacao_2025.json' };
+const APLICACOES = {
+  '2026': 'opc_aplicacao_2026.json', '2025': 'opc_aplicacao_2025.json',
+  '2024': 'opc_aplicacao_2024.json', '2023': 'opc_aplicacao_2023.json',
+  '2022': 'opc_aplicacao_2022.json', '2021': 'opc_aplicacao_2021.json',
+  '2020': 'opc_aplicacao_2020.json',
+};
 function buildAplicacao() {
   const ref = talhaoRefMap();
   const anos = [], datasets = {};

@@ -1,0 +1,134 @@
+{
+ "nAplicacoes": 7,
+ "areaTratada": 785.1,
+ "volumeTotalL": 40606.3,
+ "volumeTotalKg": 0,
+ "periodo": {
+  "ini": "2021-10-13",
+  "fim": "2021-10-19"
+ },
+ "culturas": {},
+ "produtos": [
+  {
+   "nome": "RoundUp",
+   "categoria": "Pulverização",
+   "area": 785.1,
+   "volumeL": 40606.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 51.7,
+   "n": 7
+  }
+ ],
+ "talhoes": [
+  {
+   "talhao": "NSA16",
+   "nAplic": 1,
+   "area": 61.5,
+   "volumeL": 3912.9,
+   "volumeKg": 0.0,
+   "produtos": [
+    "RoundUp"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 61.5,
+     "volumeL": 3912.9,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA17",
+   "nAplic": 1,
+   "area": 102.0,
+   "volumeL": 5155.4,
+   "volumeKg": 0.0,
+   "produtos": [
+    "RoundUp"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 102.0,
+     "volumeL": 5155.4,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA18",
+   "nAplic": 1,
+   "area": 62.4,
+   "volumeL": 3263.8,
+   "volumeKg": 0.0,
+   "produtos": [
+    "RoundUp"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 62.4,
+     "volumeL": 3263.8,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA19",
+   "nAplic": 1,
+   "area": 214.7,
+   "volumeL": 11175.2,
+   "volumeKg": 0.0,
+   "produtos": [
+    "RoundUp"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 214.7,
+     "volumeL": 11175.2,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA20",
+   "nAplic": 1,
+   "area": 57.6,
+   "volumeL": 2889.6,
+   "volumeKg": 0.0,
+   "produtos": [
+    "RoundUp"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 57.6,
+     "volumeL": 2889.6,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA24",
+   "nAplic": 1,
+   "area": 159.1,
+   "volumeL": 8168.3,
+   "volumeKg": 0.0,
+   "produtos": [
+    "RoundUp"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 159.1,
+     "volumeL": 8168.3,
+     "volumeKg": 0.0
+    }
+   }
+  }
+ ],
+ "maquinas": []
+}

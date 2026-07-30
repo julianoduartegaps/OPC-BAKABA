@@ -1,0 +1,1620 @@
+{
+ "nAplicacoes": 461,
+ "areaTratada": 54682.5,
+ "volumeTotalL": 1343387.6,
+ "volumeTotalKg": 3383149.6,
+ "periodo": {
+  "ini": "2024-01-03",
+  "fim": "2025-12-30"
+ },
+ "culturas": {
+  "Soja": 31794.1,
+  "Milho Seco": 5739.5,
+  "Cultura não especificada": 20.2
+ },
+ "produtos": [
+  {
+   "nome": "KCl",
+   "categoria": "Adubação",
+   "area": 6985.7,
+   "volumeL": 0,
+   "volumeKg": 762659.0,
+   "unidade": "kg",
+   "taxaMedia": 109.2,
+   "n": 54
+  },
+  {
+   "nome": "Equilíbrio",
+   "categoria": "Adubação",
+   "area": 3881.9,
+   "volumeL": 0,
+   "volumeKg": 207632.1,
+   "unidade": "kg",
+   "taxaMedia": 53.5,
+   "n": 24
+  },
+  {
+   "nome": "ativum",
+   "categoria": "Pulverização",
+   "area": 2916.9,
+   "volumeL": 101243.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.7,
+   "n": 22
+  },
+  {
+   "nome": "Fungicida",
+   "categoria": "Pulverização",
+   "area": 2505.8,
+   "volumeL": 94369.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 37.7,
+   "n": 19
+  },
+  {
+   "nome": "FOLIA",
+   "categoria": "Pulverização",
+   "area": 2490.6,
+   "volumeL": 93553.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 37.6,
+   "n": 23
+  },
+  {
+   "nome": "HERBICIDA",
+   "categoria": "Pulverização",
+   "area": 2380.8,
+   "volumeL": 92504.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 38.9,
+   "n": 17
+  },
+  {
+   "nome": "GLUFOSINATE",
+   "categoria": "Pulverização",
+   "area": 2309.6,
+   "volumeL": 99551.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 43.1,
+   "n": 16
+  },
+  {
+   "nome": "05-35-00",
+   "categoria": "Adubação",
+   "area": 2296.7,
+   "volumeL": 0,
+   "volumeKg": 984798.2,
+   "unidade": "kg",
+   "taxaMedia": 428.8,
+   "n": 23
+  },
+  {
+   "nome": "Ureia",
+   "categoria": "Adubação",
+   "area": 2195.0,
+   "volumeL": 0,
+   "volumeKg": 747347.5,
+   "unidade": "kg",
+   "taxaMedia": 340.5,
+   "n": 21
+  },
+  {
+   "nome": "COMPLEX",
+   "categoria": "Pulverização",
+   "area": 2118.2,
+   "volumeL": 72089.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.0,
+   "n": 11
+  },
+  {
+   "nome": "30-00-20",
+   "categoria": "Adubação",
+   "area": 1711.2,
+   "volumeL": 0,
+   "volumeKg": 460712.1,
+   "unidade": "kg",
+   "taxaMedia": 269.2,
+   "n": 12
+  },
+  {
+   "nome": "Clorimurom",
+   "categoria": "Pulverização",
+   "area": 1686.5,
+   "volumeL": 66681.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 39.5,
+   "n": 16
+  },
+  {
+   "nome": "ATRASINA",
+   "categoria": "Pulverização",
+   "area": 1679.0,
+   "volumeL": 66860.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 39.8,
+   "n": 15
+  },
+  {
+   "nome": "COMBATE",
+   "categoria": "Pulverização",
+   "area": 1364.3,
+   "volumeL": 46804.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.3,
+   "n": 9
+  },
+  {
+   "nome": "N30",
+   "categoria": "Outro",
+   "area": 1195.2,
+   "volumeL": 44585.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 37.3,
+   "n": 11
+  },
+  {
+   "nome": "IMAZETAPIR PLUS",
+   "categoria": "Pulverização",
+   "area": 1117.6,
+   "volumeL": 48055.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 43.0,
+   "n": 11
+  },
+  {
+   "nome": "FUSÃO",
+   "categoria": "Pulverização",
+   "area": 1095.7,
+   "volumeL": 38052.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.7,
+   "n": 6
+  },
+  {
+   "nome": "ORGONOFOL",
+   "categoria": "Pulverização",
+   "area": 933.8,
+   "volumeL": 37216.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 39.9,
+   "n": 6
+  },
+  {
+   "nome": "Abacus",
+   "categoria": "Pulverização",
+   "area": 931.4,
+   "volumeL": 32803.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 35.2,
+   "n": 6
+  },
+  {
+   "nome": "20-00-20",
+   "categoria": "Adubação",
+   "area": 925.4,
+   "volumeL": 0,
+   "volumeKg": 123785.9,
+   "unidade": "kg",
+   "taxaMedia": 133.8,
+   "n": 9
+  },
+  {
+   "nome": "CIPRESS",
+   "categoria": "Pulverização",
+   "area": 901.8,
+   "volumeL": 31206.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.6,
+   "n": 7
+  },
+  {
+   "nome": "Imazetapir",
+   "categoria": "Pulverização",
+   "area": 869.1,
+   "volumeL": 35983.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 41.4,
+   "n": 9
+  },
+  {
+   "nome": "CLETODIM",
+   "categoria": "Pulverização",
+   "area": 796.3,
+   "volumeL": 37650.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 47.3,
+   "n": 8
+  },
+  {
+   "nome": "java",
+   "categoria": "Pulverização",
+   "area": 788.7,
+   "volumeL": 27806.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 35.3,
+   "n": 7
+  },
+  {
+   "nome": "NPK",
+   "categoria": "Adubação",
+   "area": 631.1,
+   "volumeL": 0,
+   "volumeKg": 85736.9,
+   "unidade": "kg",
+   "taxaMedia": 135.9,
+   "n": 9
+  },
+  {
+   "nome": "FOX  XPRO",
+   "categoria": "Pulverização",
+   "area": 608.5,
+   "volumeL": 21937.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 36.1,
+   "n": 4
+  },
+  {
+   "nome": "Nitrozink",
+   "categoria": "Pulverização",
+   "area": 583.5,
+   "volumeL": 20393.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.9,
+   "n": 4
+  },
+  {
+   "nome": "BIOLOGICO",
+   "categoria": "Pulverização",
+   "area": 553.3,
+   "volumeL": 25352.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 45.8,
+   "n": 4
+  },
+  {
+   "nome": "Egan",
+   "categoria": "Pulverização",
+   "area": 536.6,
+   "volumeL": 19316.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 36.0,
+   "n": 5
+  },
+  {
+   "nome": "REGLONE",
+   "categoria": "Pulverização",
+   "area": 520.8,
+   "volumeL": 17729.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.0,
+   "n": 5
+  },
+  {
+   "nome": "FUSAO",
+   "categoria": "Pulverização",
+   "area": 368.6,
+   "volumeL": 13940.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 37.8,
+   "n": 4
+  },
+  {
+   "nome": "Nitrozim",
+   "categoria": "Pulverização",
+   "area": 366.2,
+   "volumeL": 12767.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.9,
+   "n": 3
+  },
+  {
+   "nome": "FOX PRO",
+   "categoria": "Pulverização",
+   "area": 352.7,
+   "volumeL": 12092.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.3,
+   "n": 3
+  },
+  {
+   "nome": "PRIORI",
+   "categoria": "Pulverização",
+   "area": 317.5,
+   "volumeL": 12799.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 40.3,
+   "n": 4
+  },
+  {
+   "nome": "Dorai MAX",
+   "categoria": "Pulverização",
+   "area": 312.2,
+   "volumeL": 10968.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 35.1,
+   "n": 5
+  },
+  {
+   "nome": "Super Simples",
+   "categoria": "Adubação",
+   "area": 307.6,
+   "volumeL": 7713.9,
+   "volumeKg": 4997.6,
+   "unidade": "l",
+   "taxaMedia": 41.3,
+   "n": 3
+  },
+  {
+   "nome": "orkestra bacf",
+   "categoria": "Pulverização",
+   "area": 297.8,
+   "volumeL": 10501.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 35.3,
+   "n": 4
+  },
+  {
+   "nome": "Anpligo",
+   "categoria": "Pulverização",
+   "area": 287.3,
+   "volumeL": 11682.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 40.7,
+   "n": 3
+  },
+  {
+   "nome": "GERGILIM",
+   "categoria": "Outro",
+   "area": 285.5,
+   "volumeL": 0,
+   "volumeKg": 2834.7,
+   "unidade": "kg",
+   "taxaMedia": 9.9,
+   "n": 4
+  },
+  {
+   "nome": "Brachiária",
+   "categoria": "Outro",
+   "area": 266.5,
+   "volumeL": 0,
+   "volumeKg": 2645.6,
+   "unidade": "kg",
+   "taxaMedia": 9.9,
+   "n": 6
+  },
+  {
+   "nome": "Foliar",
+   "categoria": "Pulverização",
+   "area": 256.2,
+   "volumeL": 9057.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 35.4,
+   "n": 3
+  },
+  {
+   "nome": "Prioritop",
+   "categoria": "Pulverização",
+   "area": 216.6,
+   "volumeL": 7717.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 35.6,
+   "n": 2
+  },
+  {
+   "nome": "ORGANOFOL",
+   "categoria": "Pulverização",
+   "area": 194.7,
+   "volumeL": 8612.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 44.2,
+   "n": 3
+  },
+  {
+   "nome": "UTILON",
+   "categoria": "Pulverização",
+   "area": 184.0,
+   "volumeL": 6138.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 33.4,
+   "n": 1
+  },
+  {
+   "nome": "CLETODIN",
+   "categoria": "Pulverização",
+   "area": 180.5,
+   "volumeL": 8215.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 45.5,
+   "n": 2
+  },
+  {
+   "nome": "NITRONIK",
+   "categoria": "Pulverização",
+   "area": 162.1,
+   "volumeL": 5599.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.5,
+   "n": 1
+  },
+  {
+   "nome": "VERDICT+Max",
+   "categoria": "Pulverização",
+   "area": 137.4,
+   "volumeL": 5472.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 39.8,
+   "n": 1
+  },
+  {
+   "nome": "Dessecação",
+   "categoria": "Pulverização",
+   "area": 135.9,
+   "volumeL": 4821.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 35.5,
+   "n": 2
+  },
+  {
+   "nome": "INOCULANTE",
+   "categoria": "Outro",
+   "area": 108.4,
+   "volumeL": 3713.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 34.3,
+   "n": 1
+  },
+  {
+   "nome": "ZEUS",
+   "categoria": "Pulverização",
+   "area": 105.6,
+   "volumeL": 3813.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 36.1,
+   "n": 3
+  },
+  {
+   "nome": "VIANCE",
+   "categoria": "Pulverização",
+   "area": 104.6,
+   "volumeL": 5174.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 49.5,
+   "n": 3
+  },
+  {
+   "nome": "GLUFOZINATO",
+   "categoria": "Pulverização",
+   "area": 101.0,
+   "volumeL": 5017.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 49.7,
+   "n": 1
+  },
+  {
+   "nome": "Glifosato",
+   "categoria": "Pulverização",
+   "area": 61.6,
+   "volumeL": 2930.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 47.6,
+   "n": 3
+  },
+  {
+   "nome": "GLUFOSINAT",
+   "categoria": "Pulverização",
+   "area": 49.2,
+   "volumeL": 2460.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 50.0,
+   "n": 1
+  },
+  {
+   "nome": "MAP",
+   "categoria": "Adubação",
+   "area": 11.8,
+   "volumeL": 432.8,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 36.7,
+   "n": 1
+  }
+ ],
+ "talhoes": [
+  {
+   "talhao": "NSA24",
+   "nAplic": 34,
+   "area": 2629.0,
+   "volumeL": 65482.3,
+   "volumeKg": 123989.0,
+   "produtos": [
+    "05-35-00",
+    "20-00-20",
+    "30-00-20",
+    "ATRASINA",
+    "Brachiária",
+    "CIPRESS",
+    "CLETODIM",
+    "COMPLEX",
+    "Clorimurom",
+    "Egan",
+    "Equilíbrio",
+    "FOLIA",
+    "FOX PRO",
+    "GERGILIM",
+    "GLUFOSINATE",
+    "IMAZETAPIR PLUS",
+    "Imazetapir",
+    "KCl",
+    "N30",
+    "REGLONE",
+    "ZEUS",
+    "ativum",
+    "java"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 22,
+     "area": 1654.7,
+     "volumeL": 62714.0,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 7,
+     "area": 738.5,
+     "volumeL": 0.0,
+     "volumeKg": 122423.5
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 235.9,
+     "volumeL": 2768.3,
+     "volumeKg": 1565.6
+    }
+   }
+  },
+  {
+   "talhao": "NSA19",
+   "nAplic": 33,
+   "area": 8193.6,
+   "volumeL": 212189.7,
+   "volumeKg": 470629.0,
+   "produtos": [
+    "05-35-00",
+    "30-00-20",
+    "ATRASINA",
+    "Abacus",
+    "CIPRESS",
+    "COMBATE",
+    "COMPLEX",
+    "Clorimurom",
+    "Egan",
+    "Equilíbrio",
+    "FOLIA",
+    "FUSÃO",
+    "GLUFOSINAT",
+    "GLUFOSINATE",
+    "Imazetapir",
+    "KCl",
+    "Nitrozink",
+    "ORGONOFOL",
+    "REGLONE",
+    "VIANCE",
+    "ativum",
+    "java"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 24,
+     "area": 5810.2,
+     "volumeL": 212189.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 9,
+     "area": 2383.4,
+     "volumeL": 0.0,
+     "volumeKg": 470629.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA27",
+   "nAplic": 31,
+   "area": 3619.9,
+   "volumeL": 107947.9,
+   "volumeKg": 126890.9,
+   "produtos": [
+    "05-35-00",
+    "20-00-20",
+    "ATRASINA",
+    "BIOLOGICO",
+    "CIPRESS",
+    "CLETODIN",
+    "COMPLEX",
+    "Clorimurom",
+    "Egan",
+    "Equilíbrio",
+    "FOLIA",
+    "FOX  XPRO",
+    "FOX PRO",
+    "GLUFOSINATE",
+    "IMAZETAPIR PLUS",
+    "INOCULANTE",
+    "Imazetapir",
+    "KCl",
+    "N30",
+    "ativum"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 21,
+     "area": 2356.1,
+     "volumeL": 97197.0,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 286.8,
+     "volumeL": 10750.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 8,
+     "area": 976.9,
+     "volumeL": 0.0,
+     "volumeKg": 126890.9
+    }
+   }
+  },
+  {
+   "talhao": "NSA25",
+   "nAplic": 27,
+   "area": 2829.5,
+   "volumeL": 69636.3,
+   "volumeKg": 197403.6,
+   "produtos": [
+    "05-35-00",
+    "30-00-20",
+    "ATRASINA",
+    "Anpligo",
+    "Brachiária",
+    "Clorimurom",
+    "Equilíbrio",
+    "FOLIA",
+    "GLUFOSINATE",
+    "Imazetapir",
+    "KCl",
+    "MAP",
+    "NPK",
+    "ORGONOFOL",
+    "REGLONE",
+    "ativum",
+    "java"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 15,
+     "area": 1783.7,
+     "volumeL": 68187.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 10,
+     "area": 1006.3,
+     "volumeL": 432.8,
+     "volumeKg": 197211.1
+    },
+    "Outro": {
+     "nAplic": 1,
+     "area": 19.3,
+     "volumeL": 0.0,
+     "volumeKg": 192.4
+    }
+   }
+  },
+  {
+   "talhao": "NSA29",
+   "nAplic": 26,
+   "area": 4287.5,
+   "volumeL": 111997.3,
+   "volumeKg": 228406.4,
+   "produtos": [
+    "05-35-00",
+    "30-00-20",
+    "ATRASINA",
+    "Abacus",
+    "BIOLOGICO",
+    "CIPRESS",
+    "COMBATE",
+    "COMPLEX",
+    "Clorimurom",
+    "Equilíbrio",
+    "FOLIA",
+    "FOX  XPRO",
+    "GLUFOSINATE",
+    "IMAZETAPIR PLUS",
+    "KCl",
+    "N30",
+    "Nitrozink",
+    "UTILON",
+    "ativum"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 18,
+     "area": 2859.0,
+     "volumeL": 104199.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 7,
+     "area": 1205.6,
+     "volumeL": 0.0,
+     "volumeKg": 228406.4
+    },
+    "Outro": {
+     "nAplic": 1,
+     "area": 222.9,
+     "volumeL": 7797.4,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA26",
+   "nAplic": 25,
+   "area": 4256.5,
+   "volumeL": 114072.8,
+   "volumeKg": 139963.7,
+   "produtos": [
+    "05-35-00",
+    "20-00-20",
+    "BIOLOGICO",
+    "CLETODIM",
+    "COMBATE",
+    "COMPLEX",
+    "Egan",
+    "Equilíbrio",
+    "FOLIA",
+    "FOX  XPRO",
+    "Fungicida",
+    "GERGILIM",
+    "GLUFOSINATE",
+    "IMAZETAPIR PLUS",
+    "KCl",
+    "N30",
+    "ativum"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 2734.8,
+     "volumeL": 107679.2,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 397.2,
+     "volumeL": 6393.7,
+     "volumeKg": 2029.3
+    },
+    "Adubação": {
+     "nAplic": 8,
+     "area": 1124.6,
+     "volumeL": 0.0,
+     "volumeKg": 137934.4
+    }
+   }
+  },
+  {
+   "talhao": "NSA23",
+   "nAplic": 24,
+   "area": 2463.6,
+   "volumeL": 58487.3,
+   "volumeKg": 200509.9,
+   "produtos": [
+    "05-35-00",
+    "20-00-20",
+    "30-00-20",
+    "ATRASINA",
+    "Abacus",
+    "Brachiária",
+    "CIPRESS",
+    "Clorimurom",
+    "Dorai MAX",
+    "Equilíbrio",
+    "FOLIA",
+    "GLUFOSINATE",
+    "Imazetapir",
+    "KCl",
+    "PRIORI",
+    "Prioritop",
+    "REGLONE",
+    "ZEUS",
+    "java"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 15,
+     "area": 1520.3,
+     "volumeL": 58487.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 8,
+     "area": 882.7,
+     "volumeL": 0.0,
+     "volumeKg": 199909.8
+    },
+    "Outro": {
+     "nAplic": 1,
+     "area": 60.6,
+     "volumeL": 0.0,
+     "volumeKg": 600.1
+    }
+   }
+  },
+  {
+   "talhao": "NSA15",
+   "nAplic": 23,
+   "area": 832.1,
+   "volumeL": 23898.3,
+   "volumeKg": 42113.7,
+   "produtos": [
+    "05-35-00",
+    "30-00-20",
+    "Abacus",
+    "Anpligo",
+    "Clorimurom",
+    "Dorai MAX",
+    "Equilíbrio",
+    "FOLIA",
+    "FUSÃO",
+    "GLUFOSINATE",
+    "IMAZETAPIR PLUS",
+    "Imazetapir",
+    "KCl",
+    "Nitrozink",
+    "ORGONOFOL",
+    "PRIORI",
+    "VIANCE",
+    "ZEUS",
+    "ativum",
+    "orkestra bacf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 17,
+     "area": 625.0,
+     "volumeL": 23898.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 207.2,
+     "volumeL": 0.0,
+     "volumeKg": 42113.7
+    }
+   }
+  },
+  {
+   "talhao": "NSA20",
+   "nAplic": 23,
+   "area": 2131.6,
+   "volumeL": 58829.1,
+   "volumeKg": 92363.3,
+   "produtos": [
+    "05-35-00",
+    "30-00-20",
+    "ATRASINA",
+    "Abacus",
+    "CIPRESS",
+    "CLETODIM",
+    "COMBATE",
+    "COMPLEX",
+    "Clorimurom",
+    "Equilíbrio",
+    "FOLIA",
+    "FUSAO",
+    "Fungicida",
+    "GLUFOSINATE",
+    "Glifosato",
+    "Imazetapir",
+    "KCl",
+    "NITRONIK",
+    "PRIORI",
+    "ativum"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 18,
+     "area": 1575.3,
+     "volumeL": 58829.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 556.3,
+     "volumeL": 0.0,
+     "volumeKg": 92363.3
+    }
+   }
+  },
+  {
+   "talhao": "NSA28",
+   "nAplic": 22,
+   "area": 2489.8,
+   "volumeL": 74473.9,
+   "volumeKg": 68010.8,
+   "produtos": [
+    "05-35-00",
+    "20-00-20",
+    "BIOLOGICO",
+    "CLETODIM",
+    "COMBATE",
+    "COMPLEX",
+    "Clorimurom",
+    "Equilíbrio",
+    "FOLIA",
+    "Fungicida",
+    "GLUFOSINATE",
+    "IMAZETAPIR PLUS",
+    "KCl",
+    "N30",
+    "NPK",
+    "ORGONOFOL",
+    "ativum",
+    "java"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 15,
+     "area": 1826.1,
+     "volumeL": 69934.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 542.2,
+     "volumeL": 0.0,
+     "volumeKg": 68010.8
+    },
+    "Outro": {
+     "nAplic": 1,
+     "area": 121.5,
+     "volumeL": 4539.7,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA09",
+   "nAplic": 21,
+   "area": 2954.9,
+   "volumeL": 65141.4,
+   "volumeKg": 252983.4,
+   "produtos": [
+    "Equilíbrio",
+    "Foliar",
+    "Fungicida",
+    "HERBICIDA",
+    "KCl",
+    "Nitrozim",
+    "Ureia"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 1752.2,
+     "volumeL": 65141.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 9,
+     "area": 1202.7,
+     "volumeL": 0.0,
+     "volumeKg": 252983.4
+    }
+   }
+  },
+  {
+   "talhao": "NSA18",
+   "nAplic": 21,
+   "area": 1851.6,
+   "volumeL": 51725.9,
+   "volumeKg": 76755.3,
+   "produtos": [
+    "05-35-00",
+    "20-00-20",
+    "ATRASINA",
+    "CIPRESS",
+    "CLETODIM",
+    "COMBATE",
+    "COMPLEX",
+    "Clorimurom",
+    "Dessecação",
+    "Dorai MAX",
+    "Equilíbrio",
+    "FUSÃO",
+    "GLUFOSINATE",
+    "IMAZETAPIR PLUS",
+    "KCl",
+    "N30",
+    "ORGANOFOL",
+    "ativum",
+    "java"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 15,
+     "area": 1241.3,
+     "volumeL": 47076.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 478.4,
+     "volumeL": 0.0,
+     "volumeKg": 76755.3
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 131.9,
+     "volumeL": 4649.4,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA11",
+   "nAplic": 18,
+   "area": 1759.4,
+   "volumeL": 44815.3,
+   "volumeKg": 83130.3,
+   "produtos": [
+    "COMBATE",
+    "COMPLEX",
+    "Equilíbrio",
+    "Foliar",
+    "Fungicida",
+    "Glifosato",
+    "HERBICIDA",
+    "KCl",
+    "Super Simples",
+    "Ureia"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 1047.7,
+     "volumeL": 40797.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 7,
+     "area": 711.7,
+     "volumeL": 4017.7,
+     "volumeKg": 83130.3
+    }
+   }
+  },
+  {
+   "talhao": "NSA12",
+   "nAplic": 18,
+   "area": 1559.7,
+   "volumeL": 36243.0,
+   "volumeKg": 104124.2,
+   "produtos": [
+    "30-00-20",
+    "ATRASINA",
+    "Equilíbrio",
+    "FUSAO",
+    "HERBICIDA",
+    "KCl",
+    "Nitrozim",
+    "Prioritop",
+    "REGLONE",
+    "Super Simples",
+    "Ureia",
+    "ativum",
+    "java",
+    "orkestra bacf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 900.2,
+     "volumeL": 32546.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 8,
+     "area": 659.5,
+     "volumeL": 3696.1,
+     "volumeKg": 104124.2
+    }
+   }
+  },
+  {
+   "talhao": "NSA14",
+   "nAplic": 18,
+   "area": 1757.3,
+   "volumeL": 69866.1,
+   "volumeKg": 14761.3,
+   "produtos": [
+    "20-00-20",
+    "ATRASINA",
+    "CLETODIM",
+    "Clorimurom",
+    "Egan",
+    "FOLIA",
+    "FUSAO",
+    "GLUFOSINATE",
+    "GLUFOZINATO",
+    "IMAZETAPIR PLUS",
+    "N30",
+    "ORGANOFOL",
+    "ORGONOFOL",
+    "VERDICT+Max",
+    "ativum",
+    "orkestra bacf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 15,
+     "area": 1451.2,
+     "volumeL": 60903.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 1,
+     "area": 105.8,
+     "volumeL": 0.0,
+     "volumeKg": 14761.3
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 200.2,
+     "volumeL": 8962.7,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA16",
+   "nAplic": 18,
+   "area": 1371.0,
+   "volumeL": 39719.5,
+   "volumeKg": 52098.0,
+   "produtos": [
+    "05-35-00",
+    "20-00-20",
+    "CLETODIM",
+    "Dessecação",
+    "Equilíbrio",
+    "FOLIA",
+    "FUSAO",
+    "GLUFOSINATE",
+    "Imazetapir",
+    "KCl",
+    "N30",
+    "ORGANOFOL",
+    "ORGONOFOL",
+    "VIANCE",
+    "ativum",
+    "orkestra bacf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 941.8,
+     "volumeL": 37283.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 360.0,
+     "volumeL": 0.0,
+     "volumeKg": 52098.0
+    },
+    "Outro": {
+     "nAplic": 1,
+     "area": 69.2,
+     "volumeL": 2436.2,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA17",
+   "nAplic": 16,
+   "area": 1488.5,
+   "volumeL": 35614.8,
+   "volumeKg": 119382.9,
+   "produtos": [
+    "05-35-00",
+    "30-00-20",
+    "Abacus",
+    "Anpligo",
+    "Clorimurom",
+    "Dorai MAX",
+    "Equilíbrio",
+    "FUSÃO",
+    "Fungicida",
+    "GLUFOSINATE",
+    "KCl",
+    "Nitrozink",
+    "PRIORI",
+    "ativum"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 981.3,
+     "volumeL": 35614.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 507.2,
+     "volumeL": 0.0,
+     "volumeKg": 119382.9
+    }
+   }
+  },
+  {
+   "talhao": "NSA08",
+   "nAplic": 12,
+   "area": 1847.8,
+   "volumeL": 31171.2,
+   "volumeKg": 192635.4,
+   "produtos": [
+    "Equilíbrio",
+    "Fungicida",
+    "HERBICIDA",
+    "KCl",
+    "Nitrozim",
+    "Ureia"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 891.5,
+     "volumeL": 31171.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 7,
+     "area": 956.4,
+     "volumeL": 0.0,
+     "volumeKg": 192635.4
+    }
+   }
+  },
+  {
+   "talhao": "NSA10",
+   "nAplic": 10,
+   "area": 1152.4,
+   "volumeL": 37911.2,
+   "volumeKg": 49564.8,
+   "produtos": [
+    "Fungicida",
+    "HERBICIDA",
+    "KCl",
+    "Ureia"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 977.0,
+     "volumeL": 37911.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 175.4,
+     "volumeL": 0.0,
+     "volumeKg": 49564.8
+    }
+   }
+  },
+  {
+   "talhao": "NSA05",
+   "nAplic": 9,
+   "area": 1919.4,
+   "volumeL": 24524.4,
+   "volumeKg": 260751.7,
+   "produtos": [
+    "Equilíbrio",
+    "FOLIA",
+    "Fungicida",
+    "HERBICIDA",
+    "KCl",
+    "Ureia"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 712.5,
+     "volumeL": 24524.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 1206.9,
+     "volumeL": 0.0,
+     "volumeKg": 260751.7
+    }
+   }
+  },
+  {
+   "talhao": "NSA13",
+   "nAplic": 7,
+   "area": 1110.3,
+   "volumeL": 2160.9,
+   "volumeKg": 148785.7,
+   "produtos": [
+    "05-35-00",
+    "ATRASINA",
+    "Equilíbrio",
+    "KCl",
+    "NPK"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 61.9,
+     "volumeL": 2160.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 1048.4,
+     "volumeL": 0.0,
+     "volumeKg": 148785.7
+    }
+   }
+  },
+  {
+   "talhao": "NSA01",
+   "nAplic": 6,
+   "area": 886.7,
+   "volumeL": 8494.8,
+   "volumeKg": 140918.3,
+   "produtos": [
+    "Equilíbrio",
+    "Fungicida",
+    "KCl",
+    "Ureia"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 710.0,
+     "volumeL": 0.0,
+     "volumeKg": 140918.3
+    },
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 176.7,
+     "volumeL": 8494.8,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA07",
+   "nAplic": 6,
+   "area": 465.0,
+   "volumeL": 0.0,
+   "volumeKg": 69712.4,
+   "produtos": [
+    "Equilíbrio",
+    "KCl",
+    "Ureia"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 465.0,
+     "volumeL": 0.0,
+     "volumeKg": 69712.4
+    }
+   }
+  },
+  {
+   "talhao": "SGD37",
+   "nAplic": 6,
+   "area": 444.1,
+   "volumeL": 0.0,
+   "volumeKg": 58665.7,
+   "produtos": [
+    "Brachiária",
+    "KCl",
+    "NPK"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 334.1,
+     "volumeL": 0.0,
+     "volumeKg": 57572.9
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 110.0,
+     "volumeL": 0.0,
+     "volumeKg": 1092.8
+    }
+   }
+  },
+  {
+   "talhao": "SGD31",
+   "nAplic": 4,
+   "area": 184.6,
+   "volumeL": 0.0,
+   "volumeKg": 32429.3,
+   "produtos": [
+    "KCl",
+    "NPK"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 184.6,
+     "volumeL": 0.0,
+     "volumeKg": 32429.3
+    }
+   }
+  },
+  {
+   "talhao": "SGD36",
+   "nAplic": 3,
+   "area": 216.6,
+   "volumeL": 0.0,
+   "volumeKg": 36170.7,
+   "produtos": [
+    "KCl",
+    "NPK"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 216.6,
+     "volumeL": 0.0,
+     "volumeKg": 36170.7
+    }
+   }
+  }
+ ],
+ "maquinas": [
+  {
+   "maq": "PV M4040 01",
+   "vin": "1NW4040MHPF240235",
+   "operador": "victor",
+   "operadores": [
+    "victor",
+    "Erivaldo",
+    "@MATHEUS(;;)",
+    "JOÃO PAULO",
+    "Matheus~1",
+    "Matheus~",
+    "Victor.Sousa",
+    "Joao paulo",
+    "Matheus"
+   ],
+   "ops": 230,
+   "ha": 27229.9,
+   "haHr": 63.8,
+   "lha": 0.4,
+   "lh": 26.1,
+   "velocidade": 19.4
+  },
+  {
+   "maq": "DN M4040 03",
+   "vin": "1NW4040DCN0210235",
+   "operador": "Victor <3",
+   "operadores": [
+    "Victor <3",
+    "SAVIO PARRIAO",
+    "SAVIO PARRIAO~1",
+    "Franklin~1",
+    "Romario~2",
+    "Romario RBS",
+    "victor",
+    "Victor.Sousa",
+    "Franklin",
+    "Guilherme",
+    "Luccas",
+    "Operador Desconhecido",
+    "JOÃO PAULO",
+    "RAIMUNDO VIEIRA~1",
+    "Raimundo vieira~4",
+    "Alexandre",
+    "Fernando martins",
+    "Alexandre Rodrigues",
+    "Juscelino-Martins"
+   ],
+   "ops": 163,
+   "ha": 19280.1,
+   "haHr": 66.2,
+   "lha": 0.5,
+   "lh": 30.0,
+   "velocidade": 19.4
+  },
+  {
+   "maq": "SEM USO",
+   "vin": "1NW4730XTH0055529",
+   "operador": "Raimundo",
+   "operadores": [
+    "Raimundo",
+    "RAIMUNDO VIEIRA"
+   ],
+   "ops": 66,
+   "ha": 7989.3,
+   "haHr": 35.8,
+   "lha": 0.8,
+   "lh": 27.3,
+   "velocidade": 15.7
+  },
+  {
+   "maq": "TR 8R 02",
+   "vin": "1BM8400RCNS101031",
+   "operador": "Wuarderson Ferreira",
+   "operadores": [
+    "Wuarderson Ferreira"
+   ],
+   "ops": 1,
+   "ha": 20.2,
+   "haHr": 4.8,
+   "lha": 6.2,
+   "lh": 29.8,
+   "velocidade": 4.7
+  }
+ ]
+}

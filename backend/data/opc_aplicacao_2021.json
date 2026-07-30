@@ -1,0 +1,1098 @@
+{
+ "nAplicacoes": 392,
+ "areaTratada": 31472.1,
+ "volumeTotalL": 1504696.7,
+ "volumeTotalKg": 0,
+ "periodo": {
+  "ini": "2021-10-25",
+  "fim": "2022-05-20"
+ },
+ "culturas": {},
+ "produtos": [
+  {
+   "nome": "FOX",
+   "categoria": "Pulverização",
+   "area": 3323.9,
+   "volumeL": 155785.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 46.9,
+   "n": 43
+  },
+  {
+   "nome": "cropvit-complex",
+   "categoria": "Pulverização",
+   "area": 2109.7,
+   "volumeL": 102025.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.4,
+   "n": 22
+  },
+  {
+   "nome": "DUAL GOLD",
+   "categoria": "Pulverização",
+   "area": 1922.1,
+   "volumeL": 93393.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.6,
+   "n": 22
+  },
+  {
+   "nome": "ativum",
+   "categoria": "Pulverização",
+   "area": 1744.2,
+   "volumeL": 84078.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.2,
+   "n": 15
+  },
+  {
+   "nome": "COMPLEX",
+   "categoria": "Pulverização",
+   "area": 1536.2,
+   "volumeL": 70929.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 46.2,
+   "n": 17
+  },
+  {
+   "nome": "OKESTRA",
+   "categoria": "Pulverização",
+   "area": 1515.2,
+   "volumeL": 68391.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 45.1,
+   "n": 22
+  },
+  {
+   "nome": "CROPVIT",
+   "categoria": "Pulverização",
+   "area": 1480.7,
+   "volumeL": 72096.8,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.7,
+   "n": 17
+  },
+  {
+   "nome": "Diquait",
+   "categoria": "Pulverização",
+   "area": 1470.9,
+   "volumeL": 72703.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 49.4,
+   "n": 15
+  },
+  {
+   "nome": "cab + magnesio",
+   "categoria": "Pulverização",
+   "area": 1393.6,
+   "volumeL": 67717.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.6,
+   "n": 15
+  },
+  {
+   "nome": "abacus",
+   "categoria": "Pulverização",
+   "area": 1265.7,
+   "volumeL": 61189.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.3,
+   "n": 13
+  },
+  {
+   "nome": "orkestra",
+   "categoria": "Pulverização",
+   "area": 1224.5,
+   "volumeL": 59176.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.3,
+   "n": 14
+  },
+  {
+   "nome": "orkestra unizeb fosf",
+   "categoria": "Pulverização",
+   "area": 1147.2,
+   "volumeL": 55657.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.5,
+   "n": 14
+  },
+  {
+   "nome": "KARGA",
+   "categoria": "Pulverização",
+   "area": 1113.1,
+   "volumeL": 49839.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 44.8,
+   "n": 12
+  },
+  {
+   "nome": "DIQUART",
+   "categoria": "Pulverização",
+   "area": 1090.3,
+   "volumeL": 51754.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 47.5,
+   "n": 13
+  },
+  {
+   "nome": "fox evo unizab",
+   "categoria": "Pulverização",
+   "area": 1004.0,
+   "volumeL": 48486.8,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.3,
+   "n": 11
+  },
+  {
+   "nome": "facero",
+   "categoria": "Pulverização",
+   "area": 976.5,
+   "volumeL": 47440.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.6,
+   "n": 12
+  },
+  {
+   "nome": "GLIPHOTAL",
+   "categoria": "Pulverização",
+   "area": 763.4,
+   "volumeL": 38009.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 49.8,
+   "n": 10
+  },
+  {
+   "nome": "FARCERO",
+   "categoria": "Pulverização",
+   "area": 653.4,
+   "volumeL": 31769.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.6,
+   "n": 11
+  },
+  {
+   "nome": "imida",
+   "categoria": "Pulverização",
+   "area": 554.9,
+   "volumeL": 27076.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.8,
+   "n": 9
+  },
+  {
+   "nome": "Glifosato",
+   "categoria": "Pulverização",
+   "area": 551.0,
+   "volumeL": 26950.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.9,
+   "n": 10
+  },
+  {
+   "nome": "ativum unizeb",
+   "categoria": "Pulverização",
+   "area": 543.1,
+   "volumeL": 26528.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.8,
+   "n": 9
+  },
+  {
+   "nome": "esperto",
+   "categoria": "Pulverização",
+   "area": 541.7,
+   "volumeL": 26461.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.8,
+   "n": 8
+  },
+  {
+   "nome": "MAGNESIO",
+   "categoria": "Pulverização",
+   "area": 474.3,
+   "volumeL": 19787.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 41.7,
+   "n": 5
+  },
+  {
+   "nome": "VIANCE",
+   "categoria": "Pulverização",
+   "area": 412.9,
+   "volumeL": 19448.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 47.1,
+   "n": 8
+  },
+  {
+   "nome": "nitromax cropvit",
+   "categoria": "Pulverização",
+   "area": 366.5,
+   "volumeL": 17738.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.4,
+   "n": 5
+  },
+  {
+   "nome": "CYPPrESS",
+   "categoria": "Pulverização",
+   "area": 324.1,
+   "volumeL": 15555.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.0,
+   "n": 3
+  },
+  {
+   "nome": "Fungicida",
+   "categoria": "Pulverização",
+   "area": 291.6,
+   "volumeL": 13508.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 46.3,
+   "n": 6
+  },
+  {
+   "nome": "viance fulzio",
+   "categoria": "Pulverização",
+   "area": 283.7,
+   "volumeL": 13825.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.7,
+   "n": 5
+  },
+  {
+   "nome": "fox fulzio",
+   "categoria": "Pulverização",
+   "area": 265.8,
+   "volumeL": 12875.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.4,
+   "n": 4
+  },
+  {
+   "nome": "IMUNIT",
+   "categoria": "Pulverização",
+   "area": 198.0,
+   "volumeL": 9605.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.5,
+   "n": 3
+  },
+  {
+   "nome": "MAXIZATO",
+   "categoria": "Pulverização",
+   "area": 195.6,
+   "volumeL": 9472.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.4,
+   "n": 4
+  },
+  {
+   "nome": "HERBICIDA",
+   "categoria": "Pulverização",
+   "area": 136.6,
+   "volumeL": 6656.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.7,
+   "n": 1
+  },
+  {
+   "nome": "MAP",
+   "categoria": "Adubação",
+   "area": 103.9,
+   "volumeL": 4768.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 45.9,
+   "n": 1
+  },
+  {
+   "nome": "BORO",
+   "categoria": "Pulverização",
+   "area": 87.7,
+   "volumeL": 4246.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.4,
+   "n": 1
+  },
+  {
+   "nome": "Inseticida",
+   "categoria": "Pulverização",
+   "area": 86.6,
+   "volumeL": 4212.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.6,
+   "n": 2
+  },
+  {
+   "nome": "fox unizeb",
+   "categoria": "Pulverização",
+   "area": 60.6,
+   "volumeL": 2927.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.3,
+   "n": 2
+  },
+  {
+   "nome": "cropvit fulzuo",
+   "categoria": "Pulverização",
+   "area": 57.2,
+   "volumeL": 2798.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.9,
+   "n": 1
+  },
+  {
+   "nome": "estimulos evo & cabe",
+   "categoria": "Pulverização",
+   "area": 57.1,
+   "volumeL": 2782.9,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.8,
+   "n": 2
+  },
+  {
+   "nome": "unizeb gold e glopho",
+   "categoria": "Pulverização",
+   "area": 55.7,
+   "volumeL": 2696.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.4,
+   "n": 1
+  },
+  {
+   "nome": "karg",
+   "categoria": "Pulverização",
+   "area": 50.2,
+   "volumeL": 2445.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.8,
+   "n": 2
+  },
+  {
+   "nome": "FUSION",
+   "categoria": "Pulverização",
+   "area": 38.7,
+   "volumeL": 1882.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.6,
+   "n": 1
+  },
+  {
+   "nome": "EVO",
+   "categoria": "Pulverização",
+   "area": 0.0,
+   "volumeL": 1.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 119.3,
+   "n": 1
+  }
+ ],
+ "talhoes": [
+  {
+   "talhao": "NSA19",
+   "nAplic": 27,
+   "area": 5174.4,
+   "volumeL": 244425.5,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DIQUART",
+    "DUAL GOLD",
+    "Diquait",
+    "FARCERO",
+    "FOX",
+    "Glifosato",
+    "KARGA",
+    "MAGNESIO",
+    "OKESTRA",
+    "VIANCE",
+    "abacus",
+    "ativum",
+    "cab + magnesio",
+    "cropvit-complex",
+    "facero",
+    "fox evo unizab",
+    "fox fulzio",
+    "imida",
+    "orkestra unizeb fosf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 27,
+     "area": 5174.4,
+     "volumeL": 244425.5,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA24",
+   "nAplic": 26,
+   "area": 1668.5,
+   "volumeL": 81410.1,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DUAL GOLD",
+    "Diquait",
+    "FOX",
+    "KARGA",
+    "OKESTRA",
+    "VIANCE",
+    "abacus",
+    "ativum",
+    "ativum unizeb",
+    "cab + magnesio",
+    "cropvit-complex",
+    "facero",
+    "fox evo unizab",
+    "nitromax cropvit",
+    "orkestra",
+    "orkestra unizeb fosf",
+    "viance fulzio"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 26,
+     "area": 1668.5,
+     "volumeL": 81410.1,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA20",
+   "nAplic": 25,
+   "area": 2047.6,
+   "volumeL": 98227.2,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DIQUART",
+    "DUAL GOLD",
+    "Diquait",
+    "FARCERO",
+    "FOX",
+    "GLIPHOTAL",
+    "KARGA",
+    "MAGNESIO",
+    "OKESTRA",
+    "VIANCE",
+    "ativum",
+    "cab + magnesio",
+    "cropvit-complex",
+    "facero",
+    "fox evo unizab",
+    "fox fulzio",
+    "orkestra unizeb fosf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 25,
+     "area": 2047.6,
+     "volumeL": 98227.2,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA28",
+   "nAplic": 25,
+   "area": 1506.8,
+   "volumeL": 71254.1,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DIQUART",
+    "Diquait",
+    "FOX",
+    "GLIPHOTAL",
+    "Glifosato",
+    "KARGA",
+    "OKESTRA",
+    "VIANCE",
+    "abacus",
+    "ativum",
+    "cab + magnesio",
+    "esperto",
+    "facero",
+    "fox evo unizab",
+    "imida",
+    "orkestra"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 25,
+     "area": 1506.8,
+     "volumeL": 71254.1,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA18",
+   "nAplic": 24,
+   "area": 1454.8,
+   "volumeL": 69667.3,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "DIQUART",
+    "DUAL GOLD",
+    "Diquait",
+    "FARCERO",
+    "FOX",
+    "Glifosato",
+    "KARGA",
+    "MAGNESIO",
+    "OKESTRA",
+    "abacus",
+    "ativum",
+    "cab + magnesio",
+    "cropvit-complex",
+    "facero",
+    "fox evo unizab",
+    "fox fulzio",
+    "imida",
+    "orkestra unizeb fosf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 24,
+     "area": 1454.8,
+     "volumeL": 69667.3,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA23",
+   "nAplic": 24,
+   "area": 2176.3,
+   "volumeL": 104884.6,
+   "volumeKg": 0.0,
+   "produtos": [
+    "BORO",
+    "COMPLEX",
+    "CROPVIT",
+    "Diquait",
+    "FOX",
+    "GLIPHOTAL",
+    "KARGA",
+    "OKESTRA",
+    "VIANCE",
+    "abacus",
+    "ativum",
+    "ativum unizeb",
+    "cab + magnesio",
+    "cropvit-complex",
+    "esperto",
+    "fox evo unizab",
+    "imida",
+    "nitromax cropvit",
+    "orkestra unizeb fosf",
+    "viance fulzio"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 24,
+     "area": 2176.3,
+     "volumeL": 104884.6,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA11",
+   "nAplic": 23,
+   "area": 1719.2,
+   "volumeL": 82850.1,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "CYPPrESS",
+    "DUAL GOLD",
+    "Diquait",
+    "FOX",
+    "Glifosato",
+    "MAGNESIO",
+    "MAXIZATO",
+    "OKESTRA",
+    "abacus",
+    "ativum",
+    "cab + magnesio",
+    "cropvit-complex",
+    "esperto",
+    "facero",
+    "orkestra",
+    "orkestra unizeb fosf",
+    "unizeb gold e glopho",
+    "viance fulzio"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 23,
+     "area": 1719.2,
+     "volumeL": 82850.1,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA16",
+   "nAplic": 22,
+   "area": 855.6,
+   "volumeL": 41404.8,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "CYPPrESS",
+    "DIQUART",
+    "DUAL GOLD",
+    "FARCERO",
+    "FOX",
+    "Glifosato",
+    "KARGA",
+    "OKESTRA",
+    "ativum",
+    "ativum unizeb",
+    "cropvit-complex",
+    "esperto",
+    "estimulos evo & cabe",
+    "facero",
+    "karg",
+    "orkestra",
+    "orkestra unizeb fosf",
+    "viance fulzio"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 22,
+     "area": 855.6,
+     "volumeL": 41404.8,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA25",
+   "nAplic": 22,
+   "area": 1641.7,
+   "volumeL": 77661.6,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DIQUART",
+    "DUAL GOLD",
+    "Diquait",
+    "FOX",
+    "GLIPHOTAL",
+    "KARGA",
+    "OKESTRA",
+    "VIANCE",
+    "abacus",
+    "ativum",
+    "cab + magnesio",
+    "cropvit-complex",
+    "fox evo unizab",
+    "nitromax cropvit",
+    "orkestra unizeb fosf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 22,
+     "area": 1641.7,
+     "volumeL": 77661.6,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA27",
+   "nAplic": 22,
+   "area": 2119.6,
+   "volumeL": 100881.2,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "CYPPrESS",
+    "DIQUART",
+    "Diquait",
+    "FARCERO",
+    "FOX",
+    "GLIPHOTAL",
+    "Glifosato",
+    "KARGA",
+    "OKESTRA",
+    "abacus",
+    "ativum unizeb",
+    "cab + magnesio",
+    "cropvit-complex",
+    "fox evo unizab",
+    "imida",
+    "orkestra unizeb fosf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 22,
+     "area": 2119.6,
+     "volumeL": 100881.2,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA26",
+   "nAplic": 21,
+   "area": 2489.7,
+   "volumeL": 119036.1,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DUAL GOLD",
+    "Diquait",
+    "FOX",
+    "GLIPHOTAL",
+    "OKESTRA",
+    "abacus",
+    "ativum",
+    "ativum unizeb",
+    "cab + magnesio",
+    "cropvit-complex",
+    "esperto",
+    "facero",
+    "fox evo unizab",
+    "nitromax cropvit",
+    "orkestra",
+    "orkestra unizeb fosf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 21,
+     "area": 2489.7,
+     "volumeL": 119036.1,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA10",
+   "nAplic": 20,
+   "area": 1069.7,
+   "volumeL": 51315.7,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "DUAL GOLD",
+    "FOX",
+    "FUSION",
+    "Fungicida",
+    "HERBICIDA",
+    "IMUNIT",
+    "Inseticida",
+    "cropvit fulzuo",
+    "cropvit-complex",
+    "imida"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 20,
+     "area": 1069.7,
+     "volumeL": 51315.7,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA17",
+   "nAplic": 20,
+   "area": 1125.3,
+   "volumeL": 53435.8,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DIQUART",
+    "DUAL GOLD",
+    "FARCERO",
+    "FOX",
+    "Glifosato",
+    "KARGA",
+    "MAGNESIO",
+    "OKESTRA",
+    "ativum",
+    "cab + magnesio",
+    "cropvit-complex",
+    "facero",
+    "fox evo unizab",
+    "fox fulzio",
+    "orkestra unizeb fosf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 20,
+     "area": 1125.3,
+     "volumeL": 53435.8,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA29",
+   "nAplic": 20,
+   "area": 2718.6,
+   "volumeL": 129712.6,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DIQUART",
+    "DUAL GOLD",
+    "FARCERO",
+    "FOX",
+    "GLIPHOTAL",
+    "Glifosato",
+    "KARGA",
+    "OKESTRA",
+    "ativum",
+    "ativum unizeb",
+    "cab + magnesio",
+    "cropvit-complex",
+    "facero",
+    "fox evo unizab",
+    "orkestra",
+    "orkestra unizeb fosf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 20,
+     "area": 2718.6,
+     "volumeL": 129712.6,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA12",
+   "nAplic": 18,
+   "area": 1059.5,
+   "volumeL": 51265.7,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DIQUART",
+    "DUAL GOLD",
+    "FOX",
+    "Glifosato",
+    "MAXIZATO",
+    "OKESTRA",
+    "ativum",
+    "ativum unizeb",
+    "cropvit-complex",
+    "esperto",
+    "fox unizeb",
+    "nitromax cropvit",
+    "orkestra",
+    "orkestra unizeb fosf"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 18,
+     "area": 1059.5,
+     "volumeL": 51265.7,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA15",
+   "nAplic": 16,
+   "area": 520.5,
+   "volumeL": 25506.9,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DUAL GOLD",
+    "Diquait",
+    "FARCERO",
+    "FOX",
+    "ativum unizeb",
+    "esperto",
+    "estimulos evo & cabe",
+    "facero",
+    "karg",
+    "orkestra",
+    "orkestra unizeb fosf",
+    "viance fulzio"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 16,
+     "area": 520.5,
+     "volumeL": 25506.9,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA14",
+   "nAplic": 14,
+   "area": 1423.5,
+   "volumeL": 67894.9,
+   "volumeKg": 0.0,
+   "produtos": [
+    "COMPLEX",
+    "CROPVIT",
+    "DUAL GOLD",
+    "FARCERO",
+    "FOX",
+    "IMUNIT",
+    "KARGA",
+    "MAP",
+    "MAXIZATO",
+    "OKESTRA",
+    "ativum",
+    "facero"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 1319.6,
+     "volumeL": 63126.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 1,
+     "area": 103.9,
+     "volumeL": 4768.7,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA09",
+   "nAplic": 3,
+   "area": 336.5,
+   "volumeL": 15979.0,
+   "volumeKg": 0.0,
+   "produtos": [
+    "DUAL GOLD",
+    "FOX"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 336.5,
+     "volumeL": 15979.0,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA13",
+   "nAplic": 2,
+   "area": 238.2,
+   "volumeL": 11557.7,
+   "volumeKg": 0.0,
+   "produtos": [
+    "Glifosato",
+    "orkestra"
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 238.2,
+     "volumeL": 11557.7,
+     "volumeKg": 0.0
+    }
+   }
+  }
+ ],
+ "maquinas": [
+  {
+   "maq": "SEM USO",
+   "vin": "1NW4730XTH0055529",
+   "operador": "ERIVALDO DOS SANTOS",
+   "operadores": [
+    "ERIVALDO DOS SANTOS",
+    "MACIEL PEREIRA",
+    "ERIVALDO",
+    "maciel sales"
+   ],
+   "ops": 391,
+   "ha": 31444.3,
+   "haHr": 53.3,
+   "lha": 0.5,
+   "lh": 24.8,
+   "velocidade": 18.6
+  },
+  {
+   "maq": "DN/PV 4730 05",
+   "vin": "1NW4730XAJ0056484",
+   "operador": "maciel sales",
+   "operadores": [
+    "maciel sales"
+   ],
+   "ops": 1,
+   "ha": 27.8,
+   "haHr": 65.7,
+   "lha": 0.4,
+   "lh": 27.6,
+   "velocidade": 20.0
+  }
+ ]
+}

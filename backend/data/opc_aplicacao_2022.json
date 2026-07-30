@@ -1,0 +1,978 @@
+{
+ "nAplicacoes": 262,
+ "areaTratada": 25954.4,
+ "volumeTotalL": 833412.6,
+ "volumeTotalKg": 3664144.8,
+ "periodo": {
+  "ini": "2022-08-31",
+  "fim": "2023-07-18"
+ },
+ "culturas": {
+  "Cultura não especificada": 2037.0
+ },
+ "produtos": [
+  {
+   "nome": "Fungicida",
+   "categoria": "Pulverização",
+   "area": 3690.5,
+   "volumeL": 170150.7,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 46.1,
+   "n": 34
+  },
+  {
+   "nome": "KCl",
+   "categoria": "Adubação",
+   "area": 3302.1,
+   "volumeL": 0,
+   "volumeKg": 447334.3,
+   "unidade": "kg",
+   "taxaMedia": 135.1,
+   "n": 22
+  },
+  {
+   "nome": "Map",
+   "categoria": "Adubação",
+   "area": 2672.8,
+   "volumeL": 0,
+   "volumeKg": 858010.0,
+   "unidade": "kg",
+   "taxaMedia": 320.3,
+   "n": 18
+  },
+  {
+   "nome": "COMPLEX",
+   "categoria": "Pulverização",
+   "area": 2669.5,
+   "volumeL": 127341.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 47.7,
+   "n": 31
+  },
+  {
+   "nome": "RONDUP",
+   "categoria": "Pulverização",
+   "area": 2042.1,
+   "volumeL": 99557.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.8,
+   "n": 21
+  },
+  {
+   "nome": "UNIZEB GOLD",
+   "categoria": "Pulverização",
+   "area": 1420.0,
+   "volumeL": 71676.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 50.5,
+   "n": 16
+  },
+  {
+   "nome": "REGLONE",
+   "categoria": "Pulverização",
+   "area": 1307.8,
+   "volumeL": 63636.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.7,
+   "n": 10
+  },
+  {
+   "nome": "Glifosato",
+   "categoria": "Pulverização",
+   "area": 1276.9,
+   "volumeL": 59463.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 46.6,
+   "n": 18
+  },
+  {
+   "nome": "GESSO",
+   "categoria": "Adubação",
+   "area": 1203.5,
+   "volumeL": 0,
+   "volumeKg": 713875.6,
+   "unidade": "kg",
+   "taxaMedia": 593.2,
+   "n": 12
+  },
+  {
+   "nome": "FOX",
+   "categoria": "Pulverização",
+   "area": 1155.0,
+   "volumeL": 58624.5,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 50.8,
+   "n": 15
+  },
+  {
+   "nome": "BLINDADO TOV",
+   "categoria": "Pulverização",
+   "area": 986.7,
+   "volumeL": 50070.6,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 50.7,
+   "n": 12
+  },
+  {
+   "nome": "Calcário",
+   "categoria": "Adubação",
+   "area": 880.5,
+   "volumeL": 0,
+   "volumeKg": 1490034.3,
+   "unidade": "kg",
+   "taxaMedia": 1692.3,
+   "n": 12
+  },
+  {
+   "nome": "ZETTAMAX",
+   "categoria": "Pulverização",
+   "area": 866.2,
+   "volumeL": 42007.1,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.5,
+   "n": 13
+  },
+  {
+   "nome": "ATIVUM",
+   "categoria": "Pulverização",
+   "area": 766.0,
+   "volumeL": 38892.4,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 50.8,
+   "n": 9
+  },
+  {
+   "nome": "f0liar",
+   "categoria": "Pulverização",
+   "area": 475.7,
+   "volumeL": 21576.0,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 45.4,
+   "n": 4
+  },
+  {
+   "nome": "MAP_11_52_00",
+   "categoria": "Adubação",
+   "area": 346.3,
+   "volumeL": 0,
+   "volumeKg": 41081.7,
+   "unidade": "kg",
+   "taxaMedia": 118.2,
+   "n": 3
+  },
+  {
+   "nome": "MAP APULRIFICADO",
+   "categoria": "Adubação",
+   "area": 202.4,
+   "volumeL": 10369.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 51.2,
+   "n": 3
+  },
+  {
+   "nome": "Super Simples",
+   "categoria": "Adubação",
+   "area": 191.8,
+   "volumeL": 0,
+   "volumeKg": 39145.4,
+   "unidade": "kg",
+   "taxaMedia": 204.1,
+   "n": 2
+  },
+  {
+   "nome": "CIPRESS",
+   "categoria": "Pulverização",
+   "area": 144.8,
+   "volumeL": 7176.8,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 49.6,
+   "n": 2
+  },
+  {
+   "nome": "HERBICIDA",
+   "categoria": "Pulverização",
+   "area": 144.2,
+   "volumeL": 7279.3,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 50.5,
+   "n": 1
+  },
+  {
+   "nome": "ORKESTRA",
+   "categoria": "Pulverização",
+   "area": 116.1,
+   "volumeL": 5591.2,
+   "volumeKg": 0,
+   "unidade": "l",
+   "taxaMedia": 48.2,
+   "n": 1
+  },
+  {
+   "nome": "GESSO AGRICOLA",
+   "categoria": "Adubação",
+   "area": 88.6,
+   "volumeL": 0,
+   "volumeKg": 71442.5,
+   "unidade": "kg",
+   "taxaMedia": 806.0,
+   "n": 2
+  },
+  {
+   "nome": "22102101",
+   "categoria": "Adubação",
+   "area": 4.9,
+   "volumeL": 0,
+   "volumeKg": 3221.0,
+   "unidade": "kg",
+   "taxaMedia": 662.7,
+   "n": 1
+  }
+ ],
+ "talhoes": [
+  {
+   "talhao": "NSA24",
+   "nAplic": 20,
+   "area": 1401.3,
+   "volumeL": 49122.6,
+   "volumeKg": 158989.5,
+   "produtos": [
+    "ATIVUM",
+    "BLINDADO TOV",
+    "COMPLEX",
+    "FOX",
+    "Fungicida",
+    "GESSO",
+    "Glifosato",
+    "KCl",
+    "MAP APULRIFICADO",
+    "Map",
+    "REGLONE",
+    "RONDUP",
+    "UNIZEB GOLD",
+    "ZETTAMAX",
+    "f0liar"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 438.7,
+     "volumeL": 1569.7,
+     "volumeKg": 158989.5
+    },
+    "Pulverização": {
+     "nAplic": 16,
+     "area": 962.7,
+     "volumeL": 47552.9,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA27",
+   "nAplic": 20,
+   "area": 2197.6,
+   "volumeL": 68985.7,
+   "volumeKg": 246049.1,
+   "produtos": [
+    "ATIVUM",
+    "CIPRESS",
+    "COMPLEX",
+    "FOX",
+    "Fungicida",
+    "GESSO",
+    "Glifosato",
+    "KCl",
+    "MAP_11_52_00",
+    "Map",
+    "REGLONE",
+    "RONDUP",
+    "UNIZEB GOLD",
+    "f0liar"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 766.6,
+     "volumeL": 0.0,
+     "volumeKg": 246049.1
+    },
+    "Pulverização": {
+     "nAplic": 16,
+     "area": 1430.9,
+     "volumeL": 68985.7,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA11",
+   "nAplic": 18,
+   "area": 1335.6,
+   "volumeL": 47253.8,
+   "volumeKg": 121622.7,
+   "produtos": [
+    "BLINDADO TOV",
+    "COMPLEX",
+    "Calcário",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP_11_52_00",
+    "Map",
+    "ORKESTRA",
+    "REGLONE",
+    "RONDUP",
+    "UNIZEB GOLD",
+    "ZETTAMAX"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 387.9,
+     "volumeL": 0.0,
+     "volumeKg": 121622.7
+    },
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 947.8,
+     "volumeL": 47253.8,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA28",
+   "nAplic": 17,
+   "area": 1470.7,
+   "volumeL": 52795.5,
+   "volumeKg": 129277.6,
+   "produtos": [
+    "BLINDADO TOV",
+    "COMPLEX",
+    "FOX",
+    "Fungicida",
+    "GESSO",
+    "Glifosato",
+    "KCl",
+    "Map",
+    "REGLONE",
+    "RONDUP",
+    "ZETTAMAX"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 374.9,
+     "volumeL": 0.0,
+     "volumeKg": 129277.6
+    },
+    "Pulverização": {
+     "nAplic": 14,
+     "area": 1095.8,
+     "volumeL": 52795.5,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA29",
+   "nAplic": 17,
+   "area": 2348.2,
+   "volumeL": 74625.0,
+   "volumeKg": 479983.6,
+   "produtos": [
+    "BLINDADO TOV",
+    "COMPLEX",
+    "Calcário",
+    "FOX",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "MAP_11_52_00",
+    "Map",
+    "RONDUP",
+    "ZETTAMAX",
+    "f0liar"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 769.8,
+     "volumeL": 0.0,
+     "volumeKg": 479983.6
+    },
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 1578.4,
+     "volumeL": 74625.0,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA19",
+   "nAplic": 16,
+   "area": 3574.8,
+   "volumeL": 115323.0,
+   "volumeKg": 635483.6,
+   "produtos": [
+    "ATIVUM",
+    "COMPLEX",
+    "Calcário",
+    "FOX",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "Map",
+    "REGLONE",
+    "RONDUP",
+    "UNIZEB GOLD",
+    "ZETTAMAX"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 1098.5,
+     "volumeL": 0.0,
+     "volumeKg": 635483.6
+    },
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 2476.2,
+     "volumeL": 115323.0,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA20",
+   "nAplic": 16,
+   "area": 1241.6,
+   "volumeL": 37498.0,
+   "volumeKg": 350770.5,
+   "produtos": [
+    "BLINDADO TOV",
+    "COMPLEX",
+    "Calcário",
+    "FOX",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "Map",
+    "RONDUP",
+    "UNIZEB GOLD",
+    "ZETTAMAX"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 462.5,
+     "volumeL": 0.0,
+     "volumeKg": 350770.5
+    },
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 779.1,
+     "volumeL": 37498.0,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA26",
+   "nAplic": 16,
+   "area": 2338.7,
+   "volumeL": 82898.1,
+   "volumeKg": 422489.8,
+   "produtos": [
+    "ATIVUM",
+    "CIPRESS",
+    "COMPLEX",
+    "Calcário",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "Map",
+    "REGLONE",
+    "RONDUP",
+    "UNIZEB GOLD",
+    "ZETTAMAX",
+    "f0liar"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 625.8,
+     "volumeL": 0.0,
+     "volumeKg": 422489.8
+    },
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 1712.9,
+     "volumeL": 82898.1,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA23",
+   "nAplic": 14,
+   "area": 1650.4,
+   "volumeL": 54079.2,
+   "volumeKg": 181667.9,
+   "produtos": [
+    "ATIVUM",
+    "BLINDADO TOV",
+    "COMPLEX",
+    "FOX",
+    "Fungicida",
+    "GESSO",
+    "GESSO AGRICOLA",
+    "KCl",
+    "Map",
+    "RONDUP",
+    "UNIZEB GOLD",
+    "ZETTAMAX"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 532.5,
+     "volumeL": 0.0,
+     "volumeKg": 181667.9
+    },
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 1117.9,
+     "volumeL": 54079.2,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA25",
+   "nAplic": 14,
+   "area": 1304.1,
+   "volumeL": 41536.0,
+   "volumeKg": 156011.3,
+   "produtos": [
+    "ATIVUM",
+    "BLINDADO TOV",
+    "COMPLEX",
+    "FOX",
+    "Fungicida",
+    "GESSO",
+    "KCl",
+    "Map",
+    "RONDUP",
+    "UNIZEB GOLD",
+    "ZETTAMAX"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 431.7,
+     "volumeL": 0.0,
+     "volumeKg": 156011.3
+    },
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 872.5,
+     "volumeL": 41536.0,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA18",
+   "nAplic": 13,
+   "area": 996.1,
+   "volumeL": 36988.4,
+   "volumeKg": 45918.6,
+   "produtos": [
+    "COMPLEX",
+    "Calcário",
+    "FOX",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "Map",
+    "REGLONE",
+    "RONDUP",
+    "ZETTAMAX"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 222.7,
+     "volumeL": 0.0,
+     "volumeKg": 45918.6
+    },
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 773.4,
+     "volumeL": 36988.4,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA14",
+   "nAplic": 11,
+   "area": 933.0,
+   "volumeL": 35989.9,
+   "volumeKg": 73585.8,
+   "produtos": [
+    "22102101",
+    "ATIVUM",
+    "COMPLEX",
+    "FOX",
+    "GESSO",
+    "Glifosato",
+    "KCl",
+    "MAP APULRIFICADO",
+    "RONDUP",
+    "UNIZEB GOLD"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 319.5,
+     "volumeL": 5293.1,
+     "volumeKg": 73585.8
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 613.6,
+     "volumeL": 30696.7,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA16",
+   "nAplic": 11,
+   "area": 720.7,
+   "volumeL": 24229.1,
+   "volumeKg": 88556.5,
+   "produtos": [
+    "ATIVUM",
+    "COMPLEX",
+    "FOX",
+    "GESSO",
+    "KCl",
+    "MAP APULRIFICADO",
+    "Map",
+    "RONDUP",
+    "UNIZEB GOLD"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 309.5,
+     "volumeL": 3506.4,
+     "volumeKg": 88556.5
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 411.1,
+     "volumeL": 20722.7,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA17",
+   "nAplic": 11,
+   "area": 1023.2,
+   "volumeL": 34096.5,
+   "volumeKg": 140741.7,
+   "produtos": [
+    "ATIVUM",
+    "BLINDADO TOV",
+    "COMPLEX",
+    "FOX",
+    "GESSO",
+    "GESSO AGRICOLA",
+    "KCl",
+    "Map",
+    "REGLONE",
+    "RONDUP",
+    "UNIZEB GOLD"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 340.5,
+     "volumeL": 0.0,
+     "volumeKg": 140741.7
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 682.7,
+     "volumeL": 34096.5,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA15",
+   "nAplic": 10,
+   "area": 373.9,
+   "volumeL": 14183.9,
+   "volumeKg": 18956.4,
+   "produtos": [
+    "BLINDADO TOV",
+    "COMPLEX",
+    "FOX",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "Map",
+    "RONDUP"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 82.6,
+     "volumeL": 0.0,
+     "volumeKg": 18956.4
+    },
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 291.4,
+     "volumeL": 14183.9,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA12",
+   "nAplic": 9,
+   "area": 550.8,
+   "volumeL": 18312.6,
+   "volumeKg": 41624.6,
+   "produtos": [
+    "BLINDADO TOV",
+    "COMPLEX",
+    "FOX",
+    "Fungicida",
+    "Glifosato",
+    "KCl",
+    "Map",
+    "UNIZEB GOLD"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 183.2,
+     "volumeL": 0.0,
+     "volumeKg": 41624.6
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 367.7,
+     "volumeL": 18312.6,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA10",
+   "nAplic": 7,
+   "area": 400.2,
+   "volumeL": 9518.0,
+   "volumeKg": 40330.9,
+   "produtos": [
+    "Fungicida",
+    "KCl",
+    "Super Simples"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 200.3,
+     "volumeL": 0.0,
+     "volumeKg": 40330.9
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 199.9,
+     "volumeL": 9518.0,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA09",
+   "nAplic": 6,
+   "area": 816.7,
+   "volumeL": 23195.0,
+   "volumeKg": 146183.0,
+   "produtos": [
+    "COMPLEX",
+    "GESSO",
+    "HERBICIDA",
+    "Map",
+    "RONDUP"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 338.6,
+     "volumeL": 0.0,
+     "volumeKg": 146183.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 478.2,
+     "volumeL": 23195.0,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA13",
+   "nAplic": 3,
+   "area": 285.5,
+   "volumeL": 0.0,
+   "volumeKg": 81663.8,
+   "produtos": [
+    "Calcário",
+    "KCl",
+    "Map"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 285.5,
+     "volumeL": 0.0,
+     "volumeKg": 81663.8
+    }
+   }
+  },
+  {
+   "talhao": "NSA08",
+   "nAplic": 2,
+   "area": 371.7,
+   "volumeL": 11661.2,
+   "volumeKg": 17243.5,
+   "produtos": [
+    "Fungicida",
+    "KCl"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 1,
+     "area": 123.6,
+     "volumeL": 0.0,
+     "volumeKg": 17243.5
+    },
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 248.1,
+     "volumeL": 11661.2,
+     "volumeKg": 0.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA01",
+   "nAplic": 1,
+   "area": 266.0,
+   "volumeL": 0.0,
+   "volumeKg": 40747.1,
+   "produtos": [
+    "KCl"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 1,
+     "area": 266.0,
+     "volumeL": 0.0,
+     "volumeKg": 40747.1
+    }
+   }
+  },
+  {
+   "talhao": "NSA05",
+   "nAplic": 1,
+   "area": 240.9,
+   "volumeL": 0.0,
+   "volumeKg": 34474.0,
+   "produtos": [
+    "KCl"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 1,
+     "area": 240.9,
+     "volumeL": 0.0,
+     "volumeKg": 34474.0
+    }
+   }
+  },
+  {
+   "talhao": "NSA07",
+   "nAplic": 1,
+   "area": 91.2,
+   "volumeL": 0.0,
+   "volumeKg": 11738.7,
+   "produtos": [
+    "KCl"
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 1,
+     "area": 91.2,
+     "volumeL": 0.0,
+     "volumeKg": 11738.7
+    }
+   }
+  }
+ ],
+ "maquinas": [
+  {
+   "maq": "DN M4040 03",
+   "vin": "1NW4040DCN0210235",
+   "operador": "MACIEL PEREIRA",
+   "operadores": [
+    "MACIEL PEREIRA"
+   ],
+   "ops": 45,
+   "ha": 6513.1,
+   "haHr": 64.6,
+   "lha": 0.4,
+   "lh": 28.7,
+   "velocidade": 21.6
+  },
+  {
+   "maq": "DN/PV 4730 05",
+   "vin": "1NW4730XAJ0056484",
+   "operador": "Raimudo",
+   "operadores": [
+    "Raimudo"
+   ],
+   "ops": 12,
+   "ha": 1513.7,
+   "haHr": 47.5,
+   "lha": 0.5,
+   "lh": 25.3,
+   "velocidade": 17.2
+  }
+ ]
+}
