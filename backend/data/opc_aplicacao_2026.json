@@ -16,6 +16,7 @@
  "produtos": [
   {
    "nome": "Dessecação",
+   "categoria": "Pulverização",
    "area": 24741.0,
    "volumeL": 1002918.8,
    "volumeKg": 0,
@@ -25,6 +26,7 @@
   },
   {
    "nome": "Ureia",
+   "categoria": "Adubação",
    "area": 16241.5,
    "volumeL": 0,
    "volumeKg": 3414806.2,
@@ -34,6 +36,7 @@
   },
   {
    "nome": "Pré-emergente",
+   "categoria": "Pulverização",
    "area": 13504.9,
    "volumeL": 631493.3,
    "volumeKg": 0,
@@ -43,6 +46,7 @@
   },
   {
    "nome": "Fungicida",
+   "categoria": "Pulverização",
    "area": 13299.9,
    "volumeL": 575819.9,
    "volumeKg": 0,
@@ -52,6 +56,7 @@
   },
   {
    "nome": "Pós-emergente",
+   "categoria": "Pulverização",
    "area": 11946.8,
    "volumeL": 575427.7,
    "volumeKg": 0,
@@ -61,6 +66,7 @@
   },
   {
    "nome": "Inseticida",
+   "categoria": "Pulverização",
    "area": 5551.9,
    "volumeL": 236623.0,
    "volumeKg": 0,
@@ -70,6 +76,7 @@
   },
   {
    "nome": "KCl",
+   "categoria": "Adubação",
    "area": 1955.5,
    "volumeL": 0,
    "volumeKg": 172506.1,
@@ -79,6 +86,7 @@
   },
   {
    "nome": "Cata de herbicida",
+   "categoria": "Pulverização",
    "area": 1535.5,
    "volumeL": 66926.3,
    "volumeKg": 0,
@@ -88,6 +96,7 @@
   },
   {
    "nome": "Foliar",
+   "categoria": "Pulverização",
    "area": 707.4,
    "volumeL": 36660.3,
    "volumeKg": 0,
@@ -97,6 +106,7 @@
   },
   {
    "nome": "Glifosato",
+   "categoria": "Pulverização",
    "area": 158.4,
    "volumeL": 6202.7,
    "volumeKg": 0,
@@ -117,7 +127,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 17,
+     "area": 3082.2,
+     "volumeL": 124575.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 13,
+     "area": 2501.4,
+     "volumeL": 0.0,
+     "volumeKg": 444437.7
+    }
+   }
   },
   {
    "talhao": "BKB020_021",
@@ -131,7 +155,21 @@
     "Inseticida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 19,
+     "area": 1119.9,
+     "volumeL": 48118.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 171.6,
+     "volumeL": 0.0,
+     "volumeKg": 63055.3
+    }
+   }
   },
   {
    "talhao": "BKB040",
@@ -147,7 +185,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 18,
+     "area": 968.0,
+     "volumeL": 48475.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 36.4,
+     "volumeL": 0.0,
+     "volumeKg": 3287.2
+    }
+   }
   },
   {
    "talhao": "BKB010_012_017",
@@ -160,7 +212,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 1233.9,
+     "volumeL": 49471.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 850.1,
+     "volumeL": 0.0,
+     "volumeKg": 186634.5
+    }
+   }
   },
   {
    "talhao": "BKB026_027",
@@ -174,7 +240,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 1123.8,
+     "volumeL": 44544.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 299.8,
+     "volumeL": 0.0,
+     "volumeKg": 109377.4
+    }
+   }
   },
   {
    "talhao": "BKB041",
@@ -189,7 +269,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 15,
+     "area": 1080.8,
+     "volumeL": 49261.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 152.2,
+     "volumeL": 0.0,
+     "volumeKg": 12968.3
+    }
+   }
   },
   {
    "talhao": "BKB116",
@@ -200,7 +294,15 @@
    "produtos": [
     "Dessecação",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 17,
+     "area": 1042.0,
+     "volumeL": 43630.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB120",
@@ -212,7 +314,15 @@
     "Cata de herbicida",
     "Dessecação",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 17,
+     "area": 1373.5,
+     "volumeL": 62208.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB126",
@@ -228,7 +338,21 @@
     "Inseticida",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 14,
+     "area": 1556.1,
+     "volumeL": 69517.0,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 197.4,
+     "volumeL": 0.0,
+     "volumeKg": 17069.8
+    }
+   }
   },
   {
    "talhao": "BKB061",
@@ -241,7 +365,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 405.0,
+     "volumeL": 17748.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 205.5,
+     "volumeL": 0.0,
+     "volumeKg": 38865.4
+    }
+   }
   },
   {
    "talhao": "BKB104",
@@ -256,7 +394,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 2207.5,
+     "volumeL": 100666.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 384.6,
+     "volumeL": 0.0,
+     "volumeKg": 30617.8
+    }
+   }
   },
   {
    "talhao": "BKB032",
@@ -272,7 +424,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 510.2,
+     "volumeL": 24500.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 77.6,
+     "volumeL": 0.0,
+     "volumeKg": 15406.9
+    }
+   }
   },
   {
    "talhao": "BKB051_052_053_054",
@@ -286,7 +452,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 2284.5,
+     "volumeL": 106502.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 547.0,
+     "volumeL": 0.0,
+     "volumeKg": 54442.1
+    }
+   }
   },
   {
    "talhao": "BKB102",
@@ -301,7 +481,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 1320.7,
+     "volumeL": 61678.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 319.4,
+     "volumeL": 0.0,
+     "volumeKg": 25431.5
+    }
+   }
   },
   {
    "talhao": "BKB106",
@@ -316,7 +510,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 957.1,
+     "volumeL": 38690.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 193.9,
+     "volumeL": 0.0,
+     "volumeKg": 57585.8
+    }
+   }
   },
   {
    "talhao": "BKB107",
@@ -330,7 +538,21 @@
     "Fungicida",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 899.2,
+     "volumeL": 38573.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 119.3,
+     "volumeL": 0.0,
+     "volumeKg": 41584.4
+    }
+   }
   },
   {
    "talhao": "BKB109",
@@ -345,7 +567,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 695.0,
+     "volumeL": 27817.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 72.7,
+     "volumeL": 0.0,
+     "volumeKg": 25021.5
+    }
+   }
   },
   {
    "talhao": "BKB114",
@@ -357,7 +593,15 @@
     "Cata de herbicida",
     "Dessecação",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 15,
+     "area": 1153.1,
+     "volumeL": 47008.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB046",
@@ -370,7 +614,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 429.8,
+     "volumeL": 20432.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 112.6,
+     "volumeL": 0.0,
+     "volumeKg": 38351.0
+    }
+   }
   },
   {
    "talhao": "BKB110",
@@ -386,7 +644,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 577.9,
+     "volumeL": 26202.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 86.8,
+     "volumeL": 0.0,
+     "volumeKg": 29248.3
+    }
+   }
   },
   {
    "talhao": "BKB112",
@@ -401,7 +673,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 692.5,
+     "volumeL": 32132.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 160.0,
+     "volumeL": 0.0,
+     "volumeKg": 12772.8
+    }
+   }
   },
   {
    "talhao": "BKB115",
@@ -413,7 +699,15 @@
     "Cata de herbicida",
     "Dessecação",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 14,
+     "area": 1288.5,
+     "volumeL": 53145.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB118",
@@ -426,7 +720,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 950.0,
+     "volumeL": 41475.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 295.3,
+     "volumeL": 0.0,
+     "volumeKg": 88106.3
+    }
+   }
   },
   {
    "talhao": "BKB121",
@@ -443,7 +751,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 949.4,
+     "volumeL": 47918.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 157.3,
+     "volumeL": 0.0,
+     "volumeKg": 12576.7
+    }
+   }
   },
   {
    "talhao": "BKB123",
@@ -458,7 +780,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 737.5,
+     "volumeL": 32376.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 1,
+     "area": 121.3,
+     "volumeL": 0.0,
+     "volumeKg": 9781.9
+    }
+   }
   },
   {
    "talhao": "BKB124",
@@ -472,7 +808,21 @@
     "Inseticida",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 521.2,
+     "volumeL": 31772.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 62.3,
+     "volumeL": 0.0,
+     "volumeKg": 4985.0
+    }
+   }
   },
   {
    "talhao": "BKB128",
@@ -487,7 +837,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 1049.3,
+     "volumeL": 46527.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 114.0,
+     "volumeL": 0.0,
+     "volumeKg": 11363.2
+    }
+   }
   },
   {
    "talhao": "NSA18",
@@ -503,7 +867,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 700.3,
+     "volumeL": 37366.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 117.5,
+     "volumeL": 0.0,
+     "volumeKg": 11718.5
+    }
+   }
   },
   {
    "talhao": "BKB018_023",
@@ -515,7 +893,21 @@
     "Dessecação",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 286.0,
+     "volumeL": 11240.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 8,
+     "area": 197.6,
+     "volumeL": 0.0,
+     "volumeKg": 43297.7
+    }
+   }
   },
   {
    "talhao": "BKB030",
@@ -529,7 +921,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 872.7,
+     "volumeL": 46913.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 182.7,
+     "volumeL": 0.0,
+     "volumeKg": 66984.6
+    }
+   }
   },
   {
    "talhao": "BKB031",
@@ -544,7 +950,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 389.5,
+     "volumeL": 17049.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 78.2,
+     "volumeL": 0.0,
+     "volumeKg": 7631.1
+    }
+   }
   },
   {
    "talhao": "BKB033",
@@ -558,7 +978,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 740.1,
+     "volumeL": 32789.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 144.9,
+     "volumeL": 0.0,
+     "volumeKg": 53120.2
+    }
+   }
   },
   {
    "talhao": "BKB038",
@@ -574,7 +1008,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 817.8,
+     "volumeL": 35119.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 148.9,
+     "volumeL": 0.0,
+     "volumeKg": 14846.9
+    }
+   }
   },
   {
    "talhao": "BKB044",
@@ -588,7 +1036,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 928.9,
+     "volumeL": 44122.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 187.0,
+     "volumeL": 0.0,
+     "volumeKg": 16875.4
+    }
+   }
   },
   {
    "talhao": "BKB047",
@@ -602,7 +1064,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 534.4,
+     "volumeL": 24518.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 212.8,
+     "volumeL": 0.0,
+     "volumeKg": 64626.0
+    }
+   }
   },
   {
    "talhao": "BKB063",
@@ -616,7 +1092,21 @@
     "KCl",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 458.3,
+     "volumeL": 19731.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 128.8,
+     "volumeL": 0.0,
+     "volumeKg": 29396.2
+    }
+   }
   },
   {
    "talhao": "BKB111",
@@ -631,7 +1121,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 537.5,
+     "volumeL": 26760.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 134.0,
+     "volumeL": 0.0,
+     "volumeKg": 39849.2
+    }
+   }
   },
   {
    "talhao": "BKB113",
@@ -646,7 +1150,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 537.5,
+     "volumeL": 22178.0,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 99.3,
+     "volumeL": 0.0,
+     "volumeKg": 39891.8
+    }
+   }
   },
   {
    "talhao": "NSA05",
@@ -660,7 +1178,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 1104.9,
+     "volumeL": 47541.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 199.0,
+     "volumeL": 0.0,
+     "volumeKg": 19859.5
+    }
+   }
   },
   {
    "talhao": "NSA13",
@@ -675,7 +1207,21 @@
     "Inseticida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 618.9,
+     "volumeL": 26558.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 124.7,
+     "volumeL": 0.0,
+     "volumeKg": 12451.3
+    }
+   }
   },
   {
    "talhao": "NSA14",
@@ -690,7 +1236,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 619.8,
+     "volumeL": 27016.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 1,
+     "area": 46.7,
+     "volumeL": 0.0,
+     "volumeKg": 4644.2
+    }
+   }
   },
   {
    "talhao": "NSA20",
@@ -705,7 +1265,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 827.0,
+     "volumeL": 40311.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 161.4,
+     "volumeL": 0.0,
+     "volumeKg": 16074.5
+    }
+   }
   },
   {
    "talhao": "BKB002",
@@ -719,7 +1293,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 414.2,
+     "volumeL": 16539.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 151.5,
+     "volumeL": 0.0,
+     "volumeKg": 55699.8
+    }
+   }
   },
   {
    "talhao": "BKB003",
@@ -732,7 +1320,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 505.7,
+     "volumeL": 22592.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 339.9,
+     "volumeL": 0.0,
+     "volumeKg": 74556.7
+    }
+   }
   },
   {
    "talhao": "BKB005_011",
@@ -744,7 +1346,21 @@
     "Dessecação",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 455.6,
+     "volumeL": 17793.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 398.4,
+     "volumeL": 0.0,
+     "volumeKg": 91714.3
+    }
+   }
   },
   {
    "talhao": "BKB008_014",
@@ -757,7 +1373,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 405.5,
+     "volumeL": 16212.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 263.8,
+     "volumeL": 0.0,
+     "volumeKg": 34219.2
+    }
+   }
   },
   {
    "talhao": "BKB024",
@@ -770,7 +1400,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 236.7,
+     "volumeL": 11205.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 163.2,
+     "volumeL": 0.0,
+     "volumeKg": 32881.6
+    }
+   }
   },
   {
    "talhao": "BKB035",
@@ -785,7 +1429,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 759.6,
+     "volumeL": 35493.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 154.2,
+     "volumeL": 0.0,
+     "volumeKg": 15406.8
+    }
+   }
   },
   {
    "talhao": "BKB067",
@@ -798,7 +1456,21 @@
     "Dessecação",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 473.0,
+     "volumeL": 18783.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 91.4,
+     "volumeL": 0.0,
+     "volumeKg": 31622.2
+    }
+   }
   },
   {
    "talhao": "BKB101",
@@ -812,7 +1484,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 673.2,
+     "volumeL": 26806.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 148.3,
+     "volumeL": 0.0,
+     "volumeKg": 44573.1
+    }
+   }
   },
   {
    "talhao": "BKB113A",
@@ -826,7 +1512,21 @@
     "Inseticida",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 509.5,
+     "volumeL": 22817.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 86.8,
+     "volumeL": 0.0,
+     "volumeKg": 6925.8
+    }
+   }
   },
   {
    "talhao": "BKB129",
@@ -839,7 +1539,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 673.9,
+     "volumeL": 27715.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 134.7,
+     "volumeL": 0.0,
+     "volumeKg": 40178.2
+    }
+   }
   },
   {
    "talhao": "NSA10",
@@ -853,7 +1567,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 328.1,
+     "volumeL": 13317.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 202.4,
+     "volumeL": 0.0,
+     "volumeKg": 43355.5
+    }
+   }
   },
   {
    "talhao": "NSA15",
@@ -868,7 +1596,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 231.9,
+     "volumeL": 10704.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 40.6,
+     "volumeL": 0.0,
+     "volumeKg": 4092.9
+    }
+   }
   },
   {
    "talhao": "BKB001",
@@ -883,7 +1625,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 603.2,
+     "volumeL": 25056.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 124.2,
+     "volumeL": 0.0,
+     "volumeKg": 45704.9
+    }
+   }
   },
   {
    "talhao": "BKB006",
@@ -897,7 +1653,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 456.3,
+     "volumeL": 19432.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 309.6,
+     "volumeL": 0.0,
+     "volumeKg": 67516.5
+    }
+   }
   },
   {
    "talhao": "BKB066",
@@ -909,7 +1679,15 @@
     "Cata de herbicida",
     "Dessecação",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 613.6,
+     "volumeL": 25126.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB105",
@@ -923,7 +1701,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 727.7,
+     "volumeL": 36184.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 209.5,
+     "volumeL": 0.0,
+     "volumeKg": 79552.0
+    }
+   }
   },
   {
    "talhao": "BKB108",
@@ -936,7 +1728,15 @@
     "Dessecação",
     "Foliar",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 670.9,
+     "volumeL": 27127.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB125",
@@ -951,7 +1751,21 @@
     "Inseticida",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 1334.0,
+     "volumeL": 59311.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 172.8,
+     "volumeL": 0.0,
+     "volumeKg": 17155.0
+    }
+   }
   },
   {
    "talhao": "NSA08",
@@ -964,7 +1778,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 468.5,
+     "volumeL": 19402.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 328.9,
+     "volumeL": 0.0,
+     "volumeKg": 70387.4
+    }
+   }
   },
   {
    "talhao": "NSA16",
@@ -978,7 +1806,15 @@
     "Inseticida",
     "Pré-emergente",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 419.1,
+     "volumeL": 18361.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA17",
@@ -994,7 +1830,15 @@
     "Inseticida",
     "Pré-emergente",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 524.7,
+     "volumeL": 22533.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB036",
@@ -1008,7 +1852,15 @@
     "Inseticida",
     "Pré-emergente",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 700.5,
+     "volumeL": 39619.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB050A",
@@ -1022,7 +1874,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 298.1,
+     "volumeL": 12274.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 114.0,
+     "volumeL": 0.0,
+     "volumeKg": 28733.5
+    }
+   }
   },
   {
    "talhao": "BKB055",
@@ -1037,7 +1903,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 774.9,
+     "volumeL": 34626.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 1,
+     "area": 1.4,
+     "volumeL": 0.0,
+     "volumeKg": 142.5
+    }
+   }
   },
   {
    "talhao": "BKB057",
@@ -1051,7 +1931,21 @@
     "Glifosato",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 527.3,
+     "volumeL": 19944.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 107.3,
+     "volumeL": 0.0,
+     "volumeKg": 37009.5
+    }
+   }
   },
   {
    "talhao": "BKB060",
@@ -1064,7 +1958,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 328.3,
+     "volumeL": 12437.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 118.2,
+     "volumeL": 0.0,
+     "volumeKg": 40593.0
+    }
+   }
   },
   {
    "talhao": "BKB061A",
@@ -1077,7 +1985,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 274.2,
+     "volumeL": 11231.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 57.3,
+     "volumeL": 0.0,
+     "volumeKg": 19852.0
+    }
+   }
   },
   {
    "talhao": "BKB062A",
@@ -1090,7 +2012,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 163.2,
+     "volumeL": 6529.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 78.4,
+     "volumeL": 0.0,
+     "volumeKg": 18568.7
+    }
+   }
   },
   {
    "talhao": "BKB111A",
@@ -1105,7 +2041,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 262.6,
+     "volumeL": 12517.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 44.5,
+     "volumeL": 0.0,
+     "volumeKg": 3535.4
+    }
+   }
   },
   {
    "talhao": "BKB122",
@@ -1119,7 +2069,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 685.6,
+     "volumeL": 39473.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 136.2,
+     "volumeL": 0.0,
+     "volumeKg": 10954.4
+    }
+   }
   },
   {
    "talhao": "BKB127",
@@ -1134,7 +2098,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 882.8,
+     "volumeL": 39587.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 175.4,
+     "volumeL": 0.0,
+     "volumeKg": 17515.2
+    }
+   }
   },
   {
    "talhao": "NSA09",
@@ -1147,7 +2125,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 495.4,
+     "volumeL": 19192.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 348.7,
+     "volumeL": 0.0,
+     "volumeKg": 74519.9
+    }
+   }
   },
   {
    "talhao": "BKB028",
@@ -1160,7 +2152,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 331.8,
+     "volumeL": 13543.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 117.1,
+     "volumeL": 0.0,
+     "volumeKg": 42807.3
+    }
+   }
   },
   {
    "talhao": "BKB049",
@@ -1173,7 +2179,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 519.3,
+     "volumeL": 20317.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 117.4,
+     "volumeL": 0.0,
+     "volumeKg": 40656.3
+    }
+   }
   },
   {
    "talhao": "BKB050",
@@ -1186,7 +2206,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 297.3,
+     "volumeL": 11862.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 88.5,
+     "volumeL": 0.0,
+     "volumeKg": 30614.7
+    }
+   }
   },
   {
    "talhao": "BKB058",
@@ -1199,7 +2233,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 619.0,
+     "volumeL": 23255.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 217.3,
+     "volumeL": 0.0,
+     "volumeKg": 67464.8
+    }
+   }
   },
   {
    "talhao": "BKB100",
@@ -1213,7 +2261,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 672.1,
+     "volumeL": 26582.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 156.6,
+     "volumeL": 0.0,
+     "volumeKg": 46832.2
+    }
+   }
   },
   {
    "talhao": "NSA01",
@@ -1225,7 +2287,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 348.2,
+     "volumeL": 14190.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 246.8,
+     "volumeL": 0.0,
+     "volumeKg": 52707.4
+    }
+   }
   },
   {
    "talhao": "NSA03_04",
@@ -1238,7 +2314,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 612.6,
+     "volumeL": 23954.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 315.9,
+     "volumeL": 0.0,
+     "volumeKg": 62936.7
+    }
+   }
   },
   {
    "talhao": "NSA19",
@@ -1250,7 +2340,15 @@
     "Dessecação",
     "Fungicida",
     "Pré-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 868.1,
+     "volumeL": 36347.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB007",
@@ -1263,7 +2361,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 360.0,
+     "volumeL": 14722.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 261.7,
+     "volumeL": 0.0,
+     "volumeKg": 55296.3
+    }
+   }
   },
   {
    "talhao": "BKB039",
@@ -1278,7 +2390,21 @@
     "Pré-emergente",
     "Pós-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 215.3,
+     "volumeL": 9444.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 44.4,
+     "volumeL": 0.0,
+     "volumeKg": 4448.1
+    }
+   }
   },
   {
    "talhao": "BKB064",
@@ -1289,7 +2415,15 @@
    "produtos": [
     "Cata de herbicida",
     "Dessecação"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 353.7,
+     "volumeL": 22597.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB117",
@@ -1302,7 +2436,15 @@
     "Dessecação",
     "Foliar",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 516.1,
+     "volumeL": 20387.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB130",
@@ -1315,7 +2457,21 @@
     "Fungicida",
     "KCl",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 409.0,
+     "volumeL": 16914.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 312.5,
+     "volumeL": 0.0,
+     "volumeKg": 30960.5
+    }
+   }
   },
   {
    "talhao": "NSA07",
@@ -1327,7 +2483,21 @@
     "KCl",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 189.2,
+     "volumeL": 0.0,
+     "volumeKg": 18868.5
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 90.0,
+     "volumeL": 4639.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA24",
@@ -1339,7 +2509,21 @@
     "Cata de herbicida",
     "Dessecação",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 143.7,
+     "volumeL": 5950.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 40.8,
+     "volumeL": 0.0,
+     "volumeKg": 11927.5
+    }
+   }
   },
   {
    "talhao": "BKB015",
@@ -1352,7 +2536,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 284.4,
+     "volumeL": 11432.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 71.9,
+     "volumeL": 0.0,
+     "volumeKg": 26482.3
+    }
+   }
   },
   {
    "talhao": "BKB059",
@@ -1365,7 +2563,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 399.4,
+     "volumeL": 15341.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 27.7,
+     "volumeL": 0.0,
+     "volumeKg": 9657.7
+    }
+   }
   },
   {
    "talhao": "BKB062",
@@ -1377,7 +2589,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 181.8,
+     "volumeL": 7384.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 177.2,
+     "volumeL": 0.0,
+     "volumeKg": 32933.6
+    }
+   }
   },
   {
    "talhao": "BKB065",
@@ -1388,7 +2614,15 @@
    "produtos": [
     "Cata de herbicida",
     "Dessecação"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 245.6,
+     "volumeL": 13881.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB069",
@@ -1401,7 +2635,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 231.2,
+     "volumeL": 9228.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 66.3,
+     "volumeL": 0.0,
+     "volumeKg": 23024.3
+    }
+   }
   },
   {
    "talhao": "BKB070",
@@ -1414,7 +2662,21 @@
     "Dessecação",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 271.8,
+     "volumeL": 10493.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 113.3,
+     "volumeL": 0.0,
+     "volumeKg": 39371.8
+    }
+   }
   },
   {
    "talhao": "BKB151",
@@ -1425,7 +2687,15 @@
    "produtos": [
     "Dessecação",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 328.5,
+     "volumeL": 13785.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD30",
@@ -1438,7 +2708,21 @@
     "Dessecação",
     "KCl",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 450.2,
+     "volumeL": 18881.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 220.5,
+     "volumeL": 0.0,
+     "volumeKg": 20462.0
+    }
+   }
   },
   {
    "talhao": "SGD31",
@@ -1450,7 +2734,21 @@
     "Dessecação",
     "KCl",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 117.2,
+     "volumeL": 5497.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 60.8,
+     "volumeL": 0.0,
+     "volumeKg": 5184.5
+    }
+   }
   },
   {
    "talhao": "BKB071",
@@ -1463,7 +2761,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 352.4,
+     "volumeL": 14008.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 33.8,
+     "volumeL": 0.0,
+     "volumeKg": 10556.3
+    }
+   }
   },
   {
    "talhao": "BKB119",
@@ -1473,7 +2785,15 @@
    "volumeKg": 0.0,
    "produtos": [
     "Dessecação"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 732.3,
+     "volumeL": 28440.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD32",
@@ -1485,7 +2805,21 @@
     "Dessecação",
     "KCl",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 276.9,
+     "volumeL": 11527.4,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 136.9,
+     "volumeL": 0.0,
+     "volumeKg": 10738.3
+    }
+   }
   },
   {
    "talhao": "BKB029",
@@ -1497,7 +2831,15 @@
     "Dessecação",
     "Fungicida",
     "Pré-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 237.1,
+     "volumeL": 9407.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB034",
@@ -1509,7 +2851,15 @@
     "Dessecação",
     "Fungicida",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 287.4,
+     "volumeL": 11355.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB048",
@@ -1522,7 +2872,21 @@
     "Fungicida",
     "Pré-emergente",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 292.6,
+     "volumeL": 11204.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 1,
+     "area": 51.6,
+     "volumeL": 0.0,
+     "volumeKg": 17913.0
+    }
+   }
   },
   {
    "talhao": "NSA11",
@@ -1534,7 +2898,21 @@
     "Dessecação",
     "Glifosato",
     "KCl"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 120.8,
+     "volumeL": 0.0,
+     "volumeKg": 8474.2
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 234.8,
+     "volumeL": 10033.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA25",
@@ -1546,7 +2924,21 @@
     "Cata de herbicida",
     "Dessecação",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 158.1,
+     "volumeL": 5760.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 86.0,
+     "volumeL": 0.0,
+     "volumeKg": 30047.9
+    }
+   }
   },
   {
    "talhao": "NSA26",
@@ -1557,7 +2949,15 @@
    "produtos": [
     "Cata de herbicida",
     "Dessecação"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 208.0,
+     "volumeL": 9485.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA29",
@@ -1568,7 +2968,15 @@
    "produtos": [
     "Cata de herbicida",
     "Dessecação"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 250.9,
+     "volumeL": 10879.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD33",
@@ -1580,7 +2988,21 @@
     "Dessecação",
     "KCl",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 201.8,
+     "volumeL": 8626.5,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 104.9,
+     "volumeL": 0.0,
+     "volumeKg": 10993.3
+    }
+   }
   },
   {
    "talhao": "BKB037",
@@ -1592,7 +3014,15 @@
     "Cata de herbicida",
     "Dessecação",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 150.0,
+     "volumeL": 6255.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB056",
@@ -1603,7 +3033,15 @@
    "produtos": [
     "Dessecação",
     "Fungicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 194.7,
+     "volumeL": 7969.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB068",
@@ -1615,7 +3053,21 @@
     "Cata de herbicida",
     "Dessecação",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 87.2,
+     "volumeL": 3328.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 29.2,
+     "volumeL": 0.0,
+     "volumeKg": 10163.6
+    }
+   }
   },
   {
    "talhao": "NSA12",
@@ -1626,7 +3078,21 @@
    "produtos": [
     "Dessecação",
     "KCl"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 96.4,
+     "volumeL": 0.0,
+     "volumeKg": 8180.3
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 89.1,
+     "volumeL": 3847.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD37",
@@ -1638,7 +3104,21 @@
     "Cata de herbicida",
     "Dessecação",
     "KCl"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 112.5,
+     "volumeL": 0.0,
+     "volumeKg": 9524.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 110.2,
+     "volumeL": 4763.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD38",
@@ -1649,7 +3129,21 @@
    "produtos": [
     "Dessecação",
     "KCl"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 159.7,
+     "volumeL": 0.0,
+     "volumeKg": 15121.6
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 152.6,
+     "volumeL": 6659.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD40",
@@ -1660,7 +3154,21 @@
    "produtos": [
     "KCl",
     "Pré-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 92.2,
+     "volumeL": 0.0,
+     "volumeKg": 7317.8
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 65.9,
+     "volumeL": 2844.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB045",
@@ -1670,7 +3178,15 @@
    "volumeKg": 0.0,
    "produtos": [
     "Dessecação"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 182.6,
+     "volumeL": 7971.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB150",
@@ -1682,7 +3198,15 @@
     "Dessecação",
     "Fungicida",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 152.7,
+     "volumeL": 6459.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA23",
@@ -1693,7 +3217,21 @@
    "produtos": [
     "Dessecação",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 170.1,
+     "volumeL": 6054.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 1,
+     "area": 39.1,
+     "volumeL": 0.0,
+     "volumeKg": 13512.4
+    }
+   }
   },
   {
    "talhao": "NSA27",
@@ -1704,7 +3242,15 @@
    "produtos": [
     "Cata de herbicida",
     "Dessecação"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 189.5,
+     "volumeL": 8897.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA28",
@@ -1714,7 +3260,15 @@
    "volumeKg": 0.0,
    "produtos": [
     "Dessecação"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 119.6,
+     "volumeL": 5071.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD35",
@@ -1725,7 +3279,21 @@
    "produtos": [
     "Dessecação",
     "KCl"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 147.1,
+     "volumeL": 0.0,
+     "volumeKg": 11636.9
+    },
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 144.1,
+     "volumeL": 6018.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD36",
@@ -1736,7 +3304,21 @@
    "produtos": [
     "Dessecação",
     "KCl"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 2,
+     "area": 72.0,
+     "volumeL": 0.0,
+     "volumeKg": 6104.6
+    },
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 70.4,
+     "volumeL": 3235.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD39",
@@ -1747,7 +3329,21 @@
    "produtos": [
     "Dessecação",
     "KCl"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 1,
+     "area": 165.2,
+     "volumeL": 0.0,
+     "volumeKg": 13187.8
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 158.9,
+     "volumeL": 6661.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB043",
@@ -1757,7 +3353,15 @@
    "volumeKg": 0.0,
    "produtos": [
     "Dessecação"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 216.2,
+     "volumeL": 9147.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB103",
@@ -1767,7 +3371,15 @@
    "volumeKg": 0.0,
    "produtos": [
     "Cata de herbicida"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 22.7,
+     "volumeL": 928.9,
+     "volumeKg": 0.0
+    }
+   }
   }
  ],
  "maquinas": [

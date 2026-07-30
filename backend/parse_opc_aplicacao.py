@@ -56,6 +56,28 @@ def produto_canon(nome):
     return PRODUTO_ALIAS.get(k, str(nome).strip())
 
 
+# Categoria da aplicação (definida pelo Juliano). Chave = nome canônico normalizado.
+# Produto fora do mapa fica 'Outro' (aparece só em "Todas") até ser classificado.
+CATEGORIA = {
+    'dessecacao': 'Pulverização', 'pre-emergente': 'Pulverização', 'pos-emergente': 'Pulverização',
+    'inseticida': 'Pulverização', 'cata de herbicida': 'Pulverização', 'foliar': 'Pulverização',
+    'glifosato': 'Pulverização', 'fungicida': 'Pulverização',
+    'ureia': 'Adubação', 'kcl': 'Adubação', 'super simples': 'Adubação',
+    '30-00-20': 'Adubação', 'equilibrio': 'Adubação', 'calcario': 'Adubação',
+}
+
+
+def categoria(nome_canon):
+    k = norm(nome_canon)
+    if k in CATEGORIA:
+        return CATEGORIA[k]
+    # famílias por prefixo (variantes: KCL~21, CALCARIO DOLOMITICO, Super Simples (1)...)
+    for pref in ('kcl', 'calcario', 'super simples', 'ureia', 'ss'):
+        if k.startswith(pref):
+            return 'Adubação'
+    return 'Outro'
+
+
 def nome_maquina(ap):
     """PV/DN/M/TR mantêm o apelido (ex.: 'PV M4040 02'); não force prefixo."""
     return str(ap or '').strip() or None
@@ -84,7 +106,8 @@ def parse(xlsx_path):
     num = lambda v: float(v) if isinstance(v, (int, float)) else 0.0
 
     produtos = defaultdict(lambda: {'area': 0.0, 'vol_l': 0.0, 'vol_kg': 0.0, 'taxa_x_area': 0.0, 'n': 0})
-    talhoes = defaultdict(lambda: {'n': 0, 'area': 0.0, 'vol_l': 0.0, 'vol_kg': 0.0, 'prods': set()})
+    talhoes = defaultdict(lambda: {'n': 0, 'area': 0.0, 'vol_l': 0.0, 'vol_kg': 0.0, 'prods': set(),
+                                   'cat': defaultdict(lambda: {'n': 0, 'area': 0.0, 'vol_l': 0.0, 'vol_kg': 0.0})})
     maq = defaultdict(lambda: {'area': 0.0, 'tempo': 0.0, 'comb': 0.0, 'vel_x_t': 0.0, 't_vel': 0.0,
                                'n': 0, 'op_area': defaultdict(float), 'vins': set(), 'apelido': None})
     culturas = defaultdict(float)
@@ -126,12 +149,19 @@ def parse(xlsx_path):
             t = talhoes[talnome]
             t['n'] += 1
             t['area'] += area
-            if unid == 'kg':
+            iskg = unid == 'kg'
+            if iskg:
                 t['vol_kg'] += vol
             else:
                 t['vol_l'] += vol
             if prod:
                 t['prods'].add(prod)
+                c = t['cat'][categoria(prod)]
+                c['n'] += 1; c['area'] += area
+                if iskg:
+                    c['vol_kg'] += vol
+                else:
+                    c['vol_l'] += vol
 
         vin = d.get('vin')
         apelido = str(d.get('apelido') or '').strip()
@@ -154,7 +184,7 @@ def parse(xlsx_path):
     prod_list = []
     for nome, v in produtos.items():
         prod_list.append({
-            'nome': nome, 'area': round(v['area'], 1),
+            'nome': nome, 'categoria': categoria(nome), 'area': round(v['area'], 1),
             'volumeL': round(v['vol_l'], 1) if v['vol_l'] else 0,
             'volumeKg': round(v['vol_kg'], 1) if v['vol_kg'] else 0,
             'unidade': 'kg' if v['vol_kg'] > v['vol_l'] else 'l',
@@ -165,9 +195,12 @@ def parse(xlsx_path):
 
     tal_list = []
     for nome, v in talhoes.items():
+        porCat = {c: {'nAplic': d['n'], 'area': round(d['area'], 1),
+                      'volumeL': round(d['vol_l'], 1), 'volumeKg': round(d['vol_kg'], 1)}
+                  for c, d in v['cat'].items()}
         tal_list.append({'talhao': nome, 'nAplic': v['n'], 'area': round(v['area'], 1),
                          'volumeL': round(v['vol_l'], 1), 'volumeKg': round(v['vol_kg'], 1),
-                         'produtos': sorted(v['prods'])})
+                         'produtos': sorted(v['prods']), 'porCat': porCat})
     tal_list.sort(key=lambda x: -x['nAplic'])
 
     maq_list = []

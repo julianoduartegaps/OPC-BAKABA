@@ -501,11 +501,15 @@ function buildAplicacao() {
       const mesclado = comps.length > 1 ? nome : null;
       return comps.map(c => {
         const frac = mesclado ? ((ref[c]?.ha || 0) / somaHa) : 1;
+        const porCat = {};
+        for (const [cat, d] of Object.entries(t.porCat || {}))
+          porCat[cat] = { nAplic: d.nAplic, area: Number((d.area * frac).toFixed(1)),
+            volumeL: Number((d.volumeL * frac).toFixed(1)), volumeKg: Number((d.volumeKg * frac).toFixed(1)) };
         return {
           talhao: c, farm: ref[c]?.farm || 'Bakaba', nAplic: t.nAplic,
           area: Number((t.area * frac).toFixed(1)),
           volumeL: Number((t.volumeL * frac).toFixed(1)), volumeKg: Number((t.volumeKg * frac).toFixed(1)),
-          produtos: t.produtos, mesclado,
+          produtos: t.produtos, porCat, mesclado,
         };
       });
     });

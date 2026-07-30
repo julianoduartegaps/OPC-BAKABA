@@ -14,6 +14,7 @@
  "produtos": [
   {
    "nome": "KCl",
+   "categoria": "Adubação",
    "area": 40802.5,
    "volumeL": 0,
    "volumeKg": 4489730.7,
@@ -23,6 +24,7 @@
   },
   {
    "nome": "Plante Aplique",
+   "categoria": "Outro",
    "area": 24927.0,
    "volumeL": 1091765.4,
    "volumeKg": 0,
@@ -32,6 +34,7 @@
   },
   {
    "nome": "Pós-emergente",
+   "categoria": "Pulverização",
    "area": 23376.6,
    "volumeL": 966092.9,
    "volumeKg": 0,
@@ -41,6 +44,7 @@
   },
   {
    "nome": "Super Simples",
+   "categoria": "Adubação",
    "area": 19781.9,
    "volumeL": 6632.7,
    "volumeKg": 15265291.7,
@@ -50,6 +54,7 @@
   },
   {
    "nome": "Equilíbrio",
+   "categoria": "Adubação",
    "area": 15129.3,
    "volumeL": 0,
    "volumeKg": 508544.0,
@@ -59,6 +64,7 @@
   },
   {
    "nome": "Aplique Plante",
+   "categoria": "Outro",
    "area": 12039.6,
    "volumeL": 489397.5,
    "volumeKg": 0,
@@ -68,6 +74,7 @@
   },
   {
    "nome": "Foliar",
+   "categoria": "Pulverização",
    "area": 9750.0,
    "volumeL": 395467.6,
    "volumeKg": 0,
@@ -77,6 +84,7 @@
   },
   {
    "nome": "Glifosato",
+   "categoria": "Pulverização",
    "area": 7036.4,
    "volumeL": 252979.6,
    "volumeKg": 411477.9,
@@ -86,6 +94,7 @@
   },
   {
    "nome": "Fungicida",
+   "categoria": "Pulverização",
    "area": 4312.5,
    "volumeL": 169227.3,
    "volumeKg": 0,
@@ -95,6 +104,7 @@
   },
   {
    "nome": "30-00-20",
+   "categoria": "Adubação",
    "area": 2572.6,
    "volumeL": 0,
    "volumeKg": 477930.0,
@@ -104,6 +114,7 @@
   },
   {
    "nome": "Inseticida",
+   "categoria": "Pulverização",
    "area": 1563.3,
    "volumeL": 77178.1,
    "volumeKg": 0,
@@ -113,6 +124,7 @@
   },
   {
    "nome": "Brachiária",
+   "categoria": "Outro",
    "area": 648.6,
    "volumeL": 0,
    "volumeKg": 6189.8,
@@ -122,6 +134,7 @@
   },
   {
    "nome": "Dessecação",
+   "categoria": "Pulverização",
    "area": 262.8,
    "volumeL": 11980.7,
    "volumeKg": 0,
@@ -131,6 +144,7 @@
   },
   {
    "nome": "KCL~21",
+   "categoria": "Adubação",
    "area": 88.4,
    "volumeL": 0,
    "volumeKg": 12558.0,
@@ -140,6 +154,7 @@
   },
   {
    "nome": "CALCARIO DOLOMITICO",
+   "categoria": "Adubação",
    "area": 11.5,
    "volumeL": 0,
    "volumeKg": 7816.4,
@@ -149,6 +164,7 @@
   },
   {
    "nome": "Ureia",
+   "categoria": "Adubação",
    "area": 2.3,
    "volumeL": 0,
    "volumeKg": 898.8,
@@ -175,7 +191,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 13,
+     "area": 1438.3,
+     "volumeL": 55224.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 28,
+     "area": 2069.1,
+     "volumeL": 0.0,
+     "volumeKg": 545473.1
+    },
+    "Outro": {
+     "nAplic": 8,
+     "area": 1058.0,
+     "volumeL": 34153.2,
+     "volumeKg": 2051.2
+    }
+   }
   },
   {
    "talhao": "BKB051_052_053_054",
@@ -191,7 +227,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 26,
+     "area": 2971.3,
+     "volumeL": 0.0,
+     "volumeKg": 879649.8
+    },
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 1635.6,
+     "volumeL": 63160.1,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 13,
+     "area": 1628.5,
+     "volumeL": 78508.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB009_013_016_019_022_025",
@@ -206,7 +262,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 26,
+     "area": 3478.0,
+     "volumeL": 0.0,
+     "volumeKg": 897309.6
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 1025.0,
+     "volumeL": 41390.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 14,
+     "area": 2117.1,
+     "volumeL": 89017.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB104",
@@ -222,7 +298,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 21,
+     "area": 1993.3,
+     "volumeL": 0.0,
+     "volumeKg": 477413.6
+    },
+    "Outro": {
+     "nAplic": 10,
+     "area": 1041.0,
+     "volumeL": 41848.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 1057.4,
+     "volumeL": 43288.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB105",
@@ -238,7 +334,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 1508.4,
+     "volumeL": 0.0,
+     "volumeKg": 430514.6
+    },
+    "Outro": {
+     "nAplic": 13,
+     "area": 876.4,
+     "volumeL": 35856.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 782.2,
+     "volumeL": 31363.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB125",
@@ -254,7 +370,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 16,
+     "area": 1413.3,
+     "volumeL": 40630.5,
+     "volumeKg": 411477.9
+    },
+    "Adubação": {
+     "nAplic": 10,
+     "area": 1104.8,
+     "volumeL": 0.0,
+     "volumeKg": 102905.3
+    },
+    "Outro": {
+     "nAplic": 7,
+     "area": 641.7,
+     "volumeL": 29117.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB119",
@@ -271,7 +407,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 12,
+     "area": 1465.9,
+     "volumeL": 0.0,
+     "volumeKg": 397762.1
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 742.7,
+     "volumeL": 29000.4,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 12,
+     "area": 725.8,
+     "volumeL": 29626.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB102",
@@ -288,7 +444,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 1372.8,
+     "volumeL": 0.0,
+     "volumeKg": 312548.0
+    },
+    "Outro": {
+     "nAplic": 8,
+     "area": 639.6,
+     "volumeL": 26219.9,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 676.3,
+     "volumeL": 27746.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB010_012_017",
@@ -302,7 +478,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 20,
+     "area": 1564.9,
+     "volumeL": 0.0,
+     "volumeKg": 465672.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 410.0,
+     "volumeL": 16651.8,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 412.3,
+     "volumeL": 17532.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB043",
@@ -318,7 +514,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 877.4,
+     "volumeL": 0.0,
+     "volumeKg": 257772.5
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 424.4,
+     "volumeL": 16430.6,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 11,
+     "area": 422.1,
+     "volumeL": 46390.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB103",
@@ -334,7 +550,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 16,
+     "area": 1576.9,
+     "volumeL": 0.0,
+     "volumeKg": 374495.1
+    },
+    "Outro": {
+     "nAplic": 6,
+     "area": 845.3,
+     "volumeL": 34079.2,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 807.3,
+     "volumeL": 31151.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB120",
@@ -351,7 +587,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 14,
+     "area": 1421.0,
+     "volumeL": 0.0,
+     "volumeKg": 406586.1
+    },
+    "Pulverização": {
+     "nAplic": 11,
+     "area": 1158.7,
+     "volumeL": 45824.1,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 677.9,
+     "volumeL": 27604.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA26",
@@ -370,7 +626,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 12,
+     "area": 837.0,
+     "volumeL": 30614.7,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 426.7,
+     "volumeL": 16418.3,
+     "volumeKg": 185.3
+    },
+    "Adubação": {
+     "nAplic": 12,
+     "area": 670.1,
+     "volumeL": 0.0,
+     "volumeKg": 106856.7
+    }
+   }
   },
   {
    "talhao": "NSA25",
@@ -389,7 +665,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 527.0,
+     "volumeL": 19368.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 17,
+     "area": 831.5,
+     "volumeL": 0.0,
+     "volumeKg": 204268.1
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 329.1,
+     "volumeL": 13314.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB044",
@@ -404,7 +700,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 16,
+     "area": 961.8,
+     "volumeL": 0.0,
+     "volumeKg": 242818.3
+    },
+    "Outro": {
+     "nAplic": 8,
+     "area": 549.3,
+     "volumeL": 20874.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 329.1,
+     "volumeL": 13439.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD30",
@@ -417,7 +733,21 @@
     "KCl",
     "Plante Aplique",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 24,
+     "area": 1138.2,
+     "volumeL": 0.0,
+     "volumeKg": 378426.4
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 219.1,
+     "volumeL": 18300.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB020_021",
@@ -432,7 +762,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 12,
+     "area": 857.8,
+     "volumeL": 0.0,
+     "volumeKg": 209663.2
+    },
+    "Outro": {
+     "nAplic": 6,
+     "area": 451.8,
+     "volumeL": 18418.7,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 451.4,
+     "volumeL": 19041.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB129",
@@ -447,7 +797,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 15,
+     "area": 945.8,
+     "volumeL": 0.0,
+     "volumeKg": 253244.8
+    },
+    "Outro": {
+     "nAplic": 7,
+     "area": 456.5,
+     "volumeL": 18538.6,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 247.0,
+     "volumeL": 10033.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA13",
@@ -463,7 +833,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 17,
+     "area": 802.9,
+     "volumeL": 0.0,
+     "volumeKg": 135612.8
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 225.8,
+     "volumeL": 8613.7,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 244.6,
+     "volumeL": 10262.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB101",
@@ -478,7 +868,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 735.6,
+     "volumeL": 0.0,
+     "volumeKg": 305664.5
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 446.6,
+     "volumeL": 18155.7,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 456.8,
+     "volumeL": 18493.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB108",
@@ -493,7 +903,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 16,
+     "area": 584.3,
+     "volumeL": 0.0,
+     "volumeKg": 197542.0
+    },
+    "Outro": {
+     "nAplic": 6,
+     "area": 268.6,
+     "volumeL": 10983.2,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 139.1,
+     "volumeL": 5634.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB114",
@@ -510,7 +940,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 597.5,
+     "volumeL": 0.0,
+     "volumeKg": 279294.1
+    },
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 777.5,
+     "volumeL": 30245.3,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 10,
+     "area": 458.1,
+     "volumeL": 18717.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB118",
@@ -526,7 +976,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 10,
+     "area": 1304.6,
+     "volumeL": 0.0,
+     "volumeKg": 395465.4
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 664.3,
+     "volumeL": 25745.5,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 8,
+     "area": 660.8,
+     "volumeL": 26605.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB064",
@@ -541,7 +1011,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 656.8,
+     "volumeL": 0.0,
+     "volumeKg": 165919.4
+    },
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 388.5,
+     "volumeL": 15146.2,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 319.9,
+     "volumeL": 13235.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB107",
@@ -556,7 +1046,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 14,
+     "area": 742.0,
+     "volumeL": 0.0,
+     "volumeKg": 179484.2
+    },
+    "Outro": {
+     "nAplic": 6,
+     "area": 354.6,
+     "volumeL": 14518.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 194.1,
+     "volumeL": 7879.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB115",
@@ -573,7 +1083,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 8,
+     "area": 720.2,
+     "volumeL": 0.0,
+     "volumeKg": 253543.6
+    },
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 640.5,
+     "volumeL": 24765.1,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 8,
+     "area": 429.4,
+     "volumeL": 17344.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB128",
@@ -589,7 +1119,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 641.5,
+     "volumeL": 0.0,
+     "volumeKg": 231155.7
+    },
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 451.0,
+     "volumeL": 17199.8,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 431.4,
+     "volumeL": 17449.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA05",
@@ -605,7 +1155,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 1114.5,
+     "volumeL": 0.0,
+     "volumeKg": 354522.6
+    },
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 712.4,
+     "volumeL": 26325.4,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 475.0,
+     "volumeL": 19150.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB006",
@@ -619,7 +1189,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 570.1,
+     "volumeL": 0.0,
+     "volumeKg": 153835.3
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 141.7,
+     "volumeL": 5733.9,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 430.2,
+     "volumeL": 19756.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB122",
@@ -636,7 +1226,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 581.9,
+     "volumeL": 0.0,
+     "volumeKg": 208768.3
+    },
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 429.7,
+     "volumeL": 17582.4,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 275.0,
+     "volumeL": 10727.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB040",
@@ -652,7 +1262,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 10,
+     "area": 569.7,
+     "volumeL": 0.0,
+     "volumeKg": 124439.9
+    },
+    "Outro": {
+     "nAplic": 6,
+     "area": 273.8,
+     "volumeL": 10683.2,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 319.3,
+     "volumeL": 13086.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB041",
@@ -667,7 +1297,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 10,
+     "area": 490.6,
+     "volumeL": 0.0,
+     "volumeKg": 163491.6
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 316.4,
+     "volumeL": 12055.8,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 366.8,
+     "volumeL": 15019.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB055",
@@ -683,7 +1333,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 10,
+     "area": 845.7,
+     "volumeL": 0.0,
+     "volumeKg": 259827.0
+    },
+    "Outro": {
+     "nAplic": 7,
+     "area": 340.3,
+     "volumeL": 12879.5,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 310.7,
+     "volumeL": 12081.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB100",
@@ -698,7 +1368,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 8,
+     "area": 674.9,
+     "volumeL": 0.0,
+     "volumeKg": 199881.8
+    },
+    "Outro": {
+     "nAplic": 9,
+     "area": 452.0,
+     "volumeL": 18199.0,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 460.1,
+     "volumeL": 17780.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA23",
@@ -714,7 +1404,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 495.2,
+     "volumeL": 18011.3,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 11,
+     "area": 865.9,
+     "volumeL": 0.0,
+     "volumeKg": 226646.4
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 347.7,
+     "volumeL": 14174.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA27",
@@ -731,7 +1441,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 873.2,
+     "volumeL": 32086.4,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 7,
+     "area": 405.9,
+     "volumeL": 15414.7,
+     "volumeKg": 276.6
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 342.9,
+     "volumeL": 0.0,
+     "volumeKg": 45140.7
+    }
+   }
   },
   {
    "talhao": "BKB045",
@@ -746,7 +1476,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 486.7,
+     "volumeL": 0.0,
+     "volumeKg": 154248.7
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 367.3,
+     "volumeL": 14190.5,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 349.5,
+     "volumeL": 13395.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB106",
@@ -761,7 +1511,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 14,
+     "area": 816.8,
+     "volumeL": 6632.7,
+     "volumeKg": 173653.0
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 380.4,
+     "volumeL": 15286.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 207.7,
+     "volumeL": 8600.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB111",
@@ -776,7 +1546,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 521.5,
+     "volumeL": 0.0,
+     "volumeKg": 136915.8
+    },
+    "Outro": {
+     "nAplic": 7,
+     "area": 258.2,
+     "volumeL": 10914.6,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 147.0,
+     "volumeL": 6013.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB116",
@@ -793,7 +1583,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 842.0,
+     "volumeL": 0.0,
+     "volumeKg": 267383.4
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 616.1,
+     "volumeL": 24108.8,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 421.5,
+     "volumeL": 16990.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA17",
@@ -812,7 +1622,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 393.0,
+     "volumeL": 14862.2,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 12,
+     "area": 622.3,
+     "volumeL": 0.0,
+     "volumeKg": 142250.1
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 203.6,
+     "volumeL": 8191.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA20",
@@ -829,7 +1659,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 651.0,
+     "volumeL": 24753.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 9,
+     "area": 499.4,
+     "volumeL": 0.0,
+     "volumeKg": 147481.2
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 262.6,
+     "volumeL": 10550.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA28",
@@ -846,7 +1696,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 376.0,
+     "volumeL": 0.0,
+     "volumeKg": 43443.1
+    },
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 622.7,
+     "volumeL": 25015.2,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 246.2,
+     "volumeL": 10302.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA29",
@@ -864,7 +1734,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 516.1,
+     "volumeL": 19259.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 12,
+     "area": 1124.9,
+     "volumeL": 0.0,
+     "volumeKg": 131079.4
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 455.3,
+     "volumeL": 18268.4,
+     "volumeKg": 31.2
+    }
+   }
   },
   {
    "talhao": "BKB047",
@@ -878,7 +1768,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 10,
+     "area": 754.9,
+     "volumeL": 0.0,
+     "volumeKg": 202601.2
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 365.0,
+     "volumeL": 18936.6,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 186.7,
+     "volumeL": 7872.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB058",
@@ -892,7 +1802,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 14,
+     "area": 705.5,
+     "volumeL": 0.0,
+     "volumeKg": 197047.6
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 263.7,
+     "volumeL": 10640.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 216.9,
+     "volumeL": 8709.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB066",
@@ -907,7 +1837,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 762.9,
+     "volumeL": 0.0,
+     "volumeKg": 187273.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 388.4,
+     "volumeL": 15077.5,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 194.8,
+     "volumeL": 7839.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB067",
@@ -922,7 +1872,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 685.7,
+     "volumeL": 0.0,
+     "volumeKg": 188032.3
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 351.1,
+     "volumeL": 13562.7,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 170.4,
+     "volumeL": 6943.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB113",
@@ -937,7 +1907,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 534.4,
+     "volumeL": 0.0,
+     "volumeKg": 145200.0
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 267.5,
+     "volumeL": 10890.6,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 164.3,
+     "volumeL": 6727.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB121",
@@ -953,7 +1943,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 506.9,
+     "volumeL": 0.0,
+     "volumeKg": 201252.1
+    },
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 495.2,
+     "volumeL": 20161.9,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 315.3,
+     "volumeL": 12486.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA18",
@@ -969,7 +1979,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 452.1,
+     "volumeL": 16862.0,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 9,
+     "area": 336.7,
+     "volumeL": 0.0,
+     "volumeKg": 100290.9
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 227.4,
+     "volumeL": 9320.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA24",
@@ -986,7 +2016,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 410.9,
+     "volumeL": 15574.7,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 8,
+     "area": 438.3,
+     "volumeL": 0.0,
+     "volumeKg": 147769.3
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 287.7,
+     "volumeL": 11802.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB026_027",
@@ -1000,7 +2050,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 15,
+     "area": 897.0,
+     "volumeL": 0.0,
+     "volumeKg": 286406.7
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 283.2,
+     "volumeL": 11464.6,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 310.7,
+     "volumeL": 12805.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB036",
@@ -1014,7 +2084,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 289.0,
+     "volumeL": 0.0,
+     "volumeKg": 32769.3
+    },
+    "Outro": {
+     "nAplic": 8,
+     "area": 474.2,
+     "volumeL": 19254.6,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 285.4,
+     "volumeL": 12287.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB038",
@@ -1029,7 +2119,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 10,
+     "area": 696.0,
+     "volumeL": 0.0,
+     "volumeKg": 210054.4
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 326.8,
+     "volumeL": 13370.7,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 346.5,
+     "volumeL": 14434.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB061",
@@ -1042,7 +2152,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 433.1,
+     "volumeL": 0.0,
+     "volumeKg": 42231.7
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 306.2,
+     "volumeL": 12543.5,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 260.5,
+     "volumeL": 10986.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB070",
@@ -1057,7 +2187,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 774.9,
+     "volumeL": 0.0,
+     "volumeKg": 245633.8
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 387.6,
+     "volumeL": 15585.1,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 187.4,
+     "volumeL": 8162.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB123",
@@ -1074,7 +2224,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 697.4,
+     "volumeL": 0.0,
+     "volumeKg": 253391.8
+    },
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 509.7,
+     "volumeL": 22480.7,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 338.0,
+     "volumeL": 17117.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB126",
@@ -1089,7 +2259,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 580.0,
+     "volumeL": 0.0,
+     "volumeKg": 203250.3
+    },
+    "Outro": {
+     "nAplic": 7,
+     "area": 530.6,
+     "volumeL": 24286.9,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 531.5,
+     "volumeL": 21640.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB151",
@@ -1103,7 +2293,27 @@
     "Foliar",
     "KCl",
     "Plante Aplique"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 8,
+     "area": 346.7,
+     "volumeL": 0.0,
+     "volumeKg": 24988.7
+    },
+    "Outro": {
+     "nAplic": 7,
+     "area": 216.7,
+     "volumeL": 8907.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 162.3,
+     "volumeL": 6810.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD37",
@@ -1118,7 +2328,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 563.4,
+     "volumeL": 41079.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 9,
+     "area": 399.8,
+     "volumeL": 0.0,
+     "volumeKg": 147611.5
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 110.8,
+     "volumeL": 5546.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB005_011",
@@ -1132,7 +2362,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 12,
+     "area": 810.6,
+     "volumeL": 0.0,
+     "volumeKg": 228082.8
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 247.5,
+     "volumeL": 11583.0,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 229.9,
+     "volumeL": 9131.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB056",
@@ -1149,7 +2399,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 390.7,
+     "volumeL": 0.0,
+     "volumeKg": 105045.3
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 294.6,
+     "volumeL": 11793.7,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 200.3,
+     "volumeL": 8287.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB057",
@@ -1162,7 +2432,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 12,
+     "area": 560.5,
+     "volumeL": 0.0,
+     "volumeKg": 179113.1
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 204.6,
+     "volumeL": 8350.4,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 169.2,
+     "volumeL": 7058.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB065",
@@ -1176,7 +2466,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 202.0,
+     "volumeL": 0.0,
+     "volumeKg": 89765.2
+    },
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 220.5,
+     "volumeL": 9028.2,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 131.8,
+     "volumeL": 5357.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB069",
@@ -1190,7 +2500,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 440.2,
+     "volumeL": 0.0,
+     "volumeKg": 185899.6
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 266.5,
+     "volumeL": 11154.3,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 222.7,
+     "volumeL": 9662.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB109",
@@ -1206,7 +2536,27 @@
     "Pós-emergente",
     "Super Simples",
     "Ureia"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 12,
+     "area": 545.9,
+     "volumeL": 0.0,
+     "volumeKg": 110673.0
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 261.2,
+     "volumeL": 10636.9,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 151.1,
+     "volumeL": 6085.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA15",
@@ -1223,7 +2573,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 153.6,
+     "volumeL": 5793.0,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 7,
+     "area": 132.1,
+     "volumeL": 0.0,
+     "volumeKg": 42850.3
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 77.0,
+     "volumeL": 3654.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD35",
@@ -1237,7 +2607,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Outro": {
+     "nAplic": 3,
+     "area": 294.0,
+     "volumeL": 7047.5,
+     "volumeKg": 1224.2
+    },
+    "Adubação": {
+     "nAplic": 12,
+     "area": 595.7,
+     "volumeL": 0.0,
+     "volumeKg": 226311.8
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 147.1,
+     "volumeL": 5947.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB046",
@@ -1250,7 +2640,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 456.3,
+     "volumeL": 0.0,
+     "volumeKg": 123957.3
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 210.2,
+     "volumeL": 8561.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 150.3,
+     "volumeL": 6189.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB049",
@@ -1264,7 +2674,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 10,
+     "area": 692.8,
+     "volumeL": 0.0,
+     "volumeKg": 176156.5
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 340.1,
+     "volumeL": 14517.5,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 170.0,
+     "volumeL": 6924.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB062",
@@ -1277,7 +2707,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 230.7,
+     "volumeL": 0.0,
+     "volumeKg": 29933.9
+    },
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 224.9,
+     "volumeL": 8759.8,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 221.5,
+     "volumeL": 9080.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB063",
@@ -1292,7 +2742,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 249.9,
+     "volumeL": 0.0,
+     "volumeKg": 30312.6
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 282.4,
+     "volumeL": 11524.6,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 312.0,
+     "volumeL": 16117.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB068",
@@ -1306,7 +2776,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 10,
+     "area": 236.6,
+     "volumeL": 0.0,
+     "volumeKg": 121838.7
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 171.9,
+     "volumeL": 7177.4,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 166.6,
+     "volumeL": 6768.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB110",
@@ -1321,7 +2811,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 450.8,
+     "volumeL": 0.0,
+     "volumeKg": 126810.1
+    },
+    "Outro": {
+     "nAplic": 6,
+     "area": 219.8,
+     "volumeL": 9010.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 124.2,
+     "volumeL": 5075.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB111A",
@@ -1335,7 +2845,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 139.6,
+     "volumeL": 0.0,
+     "volumeKg": 24023.7
+    },
+    "Outro": {
+     "nAplic": 7,
+     "area": 89.6,
+     "volumeL": 3732.0,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 57.3,
+     "volumeL": 2480.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA10",
@@ -1351,7 +2881,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 9,
+     "area": 509.9,
+     "volumeL": 19369.6,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 153.8,
+     "volumeL": 0.0,
+     "volumeKg": 27044.8
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 95.1,
+     "volumeL": 3860.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB002",
@@ -1365,7 +2915,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 582.3,
+     "volumeL": 0.0,
+     "volumeKg": 169486.5
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 141.4,
+     "volumeL": 5832.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 155.9,
+     "volumeL": 6797.9,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB003",
@@ -1378,7 +2948,21 @@
     "KCl",
     "Plante Aplique",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 13,
+     "area": 638.2,
+     "volumeL": 0.0,
+     "volumeKg": 160120.8
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 164.3,
+     "volumeL": 6795.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB030",
@@ -1392,7 +2976,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 791.1,
+     "volumeL": 0.0,
+     "volumeKg": 193736.4
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 220.8,
+     "volumeL": 8995.7,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 229.5,
+     "volumeL": 9521.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB048",
@@ -1406,7 +3010,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 477.7,
+     "volumeL": 0.0,
+     "volumeKg": 114949.1
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 262.7,
+     "volumeL": 10975.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 114.5,
+     "volumeL": 4710.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA08",
@@ -1420,7 +3044,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 467.2,
+     "volumeL": 19477.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 8,
+     "area": 477.7,
+     "volumeL": 0.0,
+     "volumeKg": 143104.3
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 156.0,
+     "volumeL": 6300.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA11",
@@ -1437,7 +3081,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 10,
+     "area": 583.6,
+     "volumeL": 21922.1,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 2,
+     "area": 242.9,
+     "volumeL": 0.0,
+     "volumeKg": 18515.0
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 231.3,
+     "volumeL": 8793.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD38",
@@ -1450,7 +3114,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 524.4,
+     "volumeL": 0.0,
+     "volumeKg": 176481.3
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 165.4,
+     "volumeL": 8327.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 158.2,
+     "volumeL": 6505.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD40",
@@ -1464,7 +3148,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 12,
+     "area": 466.1,
+     "volumeL": 0.0,
+     "volumeKg": 142790.9
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 92.4,
+     "volumeL": 4313.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 183.6,
+     "volumeL": 7512.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB033",
@@ -1479,7 +3183,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 336.3,
+     "volumeL": 0.0,
+     "volumeKg": 32263.3
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 110.3,
+     "volumeL": 4542.4,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 230.4,
+     "volumeL": 9399.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB034",
@@ -1494,7 +3218,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 302.9,
+     "volumeL": 0.0,
+     "volumeKg": 29301.2
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 94.3,
+     "volumeL": 3817.7,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 188.8,
+     "volumeL": 10486.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB059",
@@ -1508,7 +3252,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 563.5,
+     "volumeL": 0.0,
+     "volumeKg": 121549.8
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 174.3,
+     "volumeL": 7318.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 137.9,
+     "volumeL": 5802.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB127",
@@ -1523,7 +3287,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 288.9,
+     "volumeL": 0.0,
+     "volumeKg": 66486.7
+    },
+    "Outro": {
+     "nAplic": 7,
+     "area": 439.7,
+     "volumeL": 17837.2,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 358.9,
+     "volumeL": 14660.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA14",
@@ -1539,7 +3323,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 425.0,
+     "volumeL": 15707.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 212.5,
+     "volumeL": 0.0,
+     "volumeKg": 63587.2
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 206.3,
+     "volumeL": 8386.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD31",
@@ -1555,7 +3359,27 @@
     "KCl",
     "Plante Aplique",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 300.4,
+     "volumeL": 24599.9,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 119.0,
+     "volumeL": 3025.3,
+     "volumeKg": 605.5
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 232.9,
+     "volumeL": 0.0,
+     "volumeKg": 92057.1
+    }
+   }
   },
   {
    "talhao": "SGD39",
@@ -1568,7 +3392,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 674.4,
+     "volumeL": 0.0,
+     "volumeKg": 258695.4
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 158.2,
+     "volumeL": 7944.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 162.1,
+     "volumeL": 6530.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB001",
@@ -1581,7 +3425,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 8,
+     "area": 472.2,
+     "volumeL": 0.0,
+     "volumeKg": 45285.9
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 295.8,
+     "volumeL": 11949.5,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 163.7,
+     "volumeL": 6969.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB037",
@@ -1595,7 +3459,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 200.0,
+     "volumeL": 0.0,
+     "volumeKg": 81390.3
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 128.0,
+     "volumeL": 5182.0,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 140.3,
+     "volumeL": 6274.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB112",
@@ -1611,7 +3495,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 458.6,
+     "volumeL": 0.0,
+     "volumeKg": 37601.6
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 365.4,
+     "volumeL": 14697.9,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 320.3,
+     "volumeL": 12297.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB117",
@@ -1627,7 +3531,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 6,
+     "area": 360.6,
+     "volumeL": 13839.8,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 5,
+     "area": 358.4,
+     "volumeL": 0.0,
+     "volumeKg": 33922.3
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 230.4,
+     "volumeL": 9336.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB124",
@@ -1644,7 +3568,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 457.3,
+     "volumeL": 0.0,
+     "volumeKg": 177431.1
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 319.0,
+     "volumeL": 13351.2,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 215.4,
+     "volumeL": 8438.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA16",
@@ -1661,7 +3605,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 8,
+     "area": 350.4,
+     "volumeL": 12702.9,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 219.8,
+     "volumeL": 0.0,
+     "volumeKg": 15592.2
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 139.5,
+     "volumeL": 5850.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "SGD32",
@@ -1674,7 +3638,21 @@
     "KCl",
     "Plante Aplique",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Outro": {
+     "nAplic": 4,
+     "area": 247.4,
+     "volumeL": 6837.9,
+     "volumeKg": 1102.9
+    },
+    "Adubação": {
+     "nAplic": 10,
+     "area": 484.0,
+     "volumeL": 0.0,
+     "volumeKg": 232493.3
+    }
+   }
   },
   {
    "talhao": "SGD33",
@@ -1686,7 +3664,21 @@
     "KCl",
     "Plante Aplique",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 11,
+     "area": 407.7,
+     "volumeL": 0.0,
+     "volumeKg": 195374.7
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 114.0,
+     "volumeL": 10794.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB008_014",
@@ -1699,7 +3691,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 342.6,
+     "volumeL": 0.0,
+     "volumeKg": 31060.7
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 130.9,
+     "volumeL": 5305.8,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 134.9,
+     "volumeL": 5851.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB018_023",
@@ -1713,7 +3725,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 230.3,
+     "volumeL": 0.0,
+     "volumeKg": 108291.0
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 94.5,
+     "volumeL": 3846.0,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 105.4,
+     "volumeL": 4529.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB024",
@@ -1727,7 +3759,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 320.5,
+     "volumeL": 0.0,
+     "volumeKg": 77298.4
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 77.1,
+     "volumeL": 3232.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 134.7,
+     "volumeL": 5646.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB029",
@@ -1741,7 +3793,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 298.8,
+     "volumeL": 0.0,
+     "volumeKg": 74034.9
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 78.9,
+     "volumeL": 3219.7,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 78.8,
+     "volumeL": 3246.2,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB035",
@@ -1757,7 +3829,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 488.4,
+     "volumeL": 0.0,
+     "volumeKg": 44115.4
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 231.5,
+     "volumeL": 9325.0,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 322.2,
+     "volumeL": 13394.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB050A",
@@ -1770,7 +3862,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 203.2,
+     "volumeL": 0.0,
+     "volumeKg": 20239.3
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 123.8,
+     "volumeL": 5024.9,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 77.7,
+     "volumeL": 3174.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB071",
@@ -1782,7 +3894,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 236.1,
+     "volumeL": 0.0,
+     "volumeKg": 30867.2
+    },
+    "Outro": {
+     "nAplic": 5,
+     "area": 232.9,
+     "volumeL": 9390.4,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 117.1,
+     "volumeL": 4809.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA07",
@@ -1796,7 +3928,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 9,
+     "area": 373.3,
+     "volumeL": 0.0,
+     "volumeKg": 103360.7
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 90.5,
+     "volumeL": 3719.8,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 91.3,
+     "volumeL": 3779.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB015",
@@ -1810,7 +3962,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 201.0,
+     "volumeL": 0.0,
+     "volumeKg": 73737.3
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 140.1,
+     "volumeL": 5787.4,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 140.0,
+     "volumeL": 5789.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB028",
@@ -1823,7 +3995,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 335.1,
+     "volumeL": 0.0,
+     "volumeKg": 119829.2
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 109.4,
+     "volumeL": 4427.8,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 175.6,
+     "volumeL": 7306.7,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA01",
@@ -1838,7 +4030,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 7,
+     "area": 726.5,
+     "volumeL": 0.0,
+     "volumeKg": 95989.8
+    },
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 518.9,
+     "volumeL": 20033.3,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 1,
+     "area": 174.8,
+     "volumeL": 6931.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA09",
@@ -1854,7 +4066,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 7,
+     "area": 766.4,
+     "volumeL": 29273.4,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 166.6,
+     "volumeL": 6760.0,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 3,
+     "area": 343.5,
+     "volumeL": 0.0,
+     "volumeKg": 23689.9
+    }
+   }
   },
   {
    "talhao": "SGD36",
@@ -1869,7 +4101,27 @@
     "KCl",
     "Plante Aplique",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 207.4,
+     "volumeL": 18685.2,
+     "volumeKg": 0.0
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 141.6,
+     "volumeL": 3542.2,
+     "volumeKg": 712.8
+    },
+    "Adubação": {
+     "nAplic": 6,
+     "area": 223.8,
+     "volumeL": 0.0,
+     "volumeKg": 86600.6
+    }
+   }
   },
   {
    "talhao": "BKB032",
@@ -1882,7 +4134,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 204.3,
+     "volumeL": 0.0,
+     "volumeKg": 19890.2
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 63.1,
+     "volumeL": 2630.2,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 5,
+     "area": 136.6,
+     "volumeL": 5609.5,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB050",
@@ -1896,7 +4168,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 314.8,
+     "volumeL": 0.0,
+     "volumeKg": 25892.3
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 197.7,
+     "volumeL": 8026.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 100.6,
+     "volumeL": 4092.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB060",
@@ -1910,7 +4202,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 8,
+     "area": 448.4,
+     "volumeL": 0.0,
+     "volumeKg": 111363.2
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 127.8,
+     "volumeL": 5222.9,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 108.5,
+     "volumeL": 4444.6,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB061A",
@@ -1923,7 +4235,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 293.8,
+     "volumeL": 0.0,
+     "volumeKg": 25001.1
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 286.9,
+     "volumeL": 11687.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 92.3,
+     "volumeL": 3905.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB113A",
@@ -1938,7 +4270,27 @@
     "Plante Aplique",
     "Pós-emergente",
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 6,
+     "area": 351.8,
+     "volumeL": 0.0,
+     "volumeKg": 108055.9
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 170.1,
+     "volumeL": 6974.1,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 99.4,
+     "volumeL": 4052.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA12",
@@ -1952,7 +4304,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 180.0,
+     "volumeL": 6924.0,
+     "volumeKg": 0.0
+    },
+    "Adubação": {
+     "nAplic": 4,
+     "area": 265.4,
+     "volumeL": 0.0,
+     "volumeKg": 40956.2
+    },
+    "Outro": {
+     "nAplic": 3,
+     "area": 180.3,
+     "volumeL": 7289.8,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB007",
@@ -1965,7 +4337,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 375.6,
+     "volumeL": 0.0,
+     "volumeKg": 26284.2
+    },
+    "Outro": {
+     "nAplic": 4,
+     "area": 118.6,
+     "volumeL": 4840.4,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 136.4,
+     "volumeL": 5257.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB031",
@@ -1980,7 +4372,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 5,
+     "area": 284.7,
+     "volumeL": 0.0,
+     "volumeKg": 20312.8
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 143.2,
+     "volumeL": 7200.9,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 3,
+     "area": 173.8,
+     "volumeL": 7220.1,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB039",
@@ -1994,7 +4406,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 4,
+     "area": 139.1,
+     "volumeL": 0.0,
+     "volumeKg": 14641.7
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 84.7,
+     "volumeL": 3398.3,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 85.2,
+     "volumeL": 3546.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB150",
@@ -2008,7 +4440,27 @@
     "Foliar",
     "KCl",
     "Plante Aplique"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 155.1,
+     "volumeL": 0.0,
+     "volumeKg": 10639.4
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 103.1,
+     "volumeL": 4235.8,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 2,
+     "area": 102.7,
+     "volumeL": 4438.3,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB062A",
@@ -2020,7 +4472,27 @@
     "KCl",
     "Plante Aplique",
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 101.0,
+     "volumeL": 0.0,
+     "volumeKg": 13179.3
+    },
+    "Outro": {
+     "nAplic": 2,
+     "area": 101.6,
+     "volumeL": 4206.0,
+     "volumeKg": 0.0
+    },
+    "Pulverização": {
+     "nAplic": 1,
+     "area": 50.5,
+     "volumeL": 2049.0,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "NSA03_04",
@@ -2030,7 +4502,15 @@
    "volumeKg": 0.0,
    "produtos": [
     "Pós-emergente"
-   ]
+   ],
+   "porCat": {
+    "Pulverização": {
+     "nAplic": 4,
+     "area": 524.6,
+     "volumeL": 20930.4,
+     "volumeKg": 0.0
+    }
+   }
   },
   {
    "talhao": "BKB130",
@@ -2040,7 +4520,15 @@
    "volumeKg": 150675.9,
    "produtos": [
     "Super Simples"
-   ]
+   ],
+   "porCat": {
+    "Adubação": {
+     "nAplic": 3,
+     "area": 151.8,
+     "volumeL": 0.0,
+     "volumeKg": 150675.9
+    }
+   }
   }
  ],
  "maquinas": [
