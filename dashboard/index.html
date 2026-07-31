@@ -900,7 +900,8 @@ function aplColor(n){ if(!n||n<=0) return '#141d0c'; return lerpHex('#3a2a0a','#
 // filtro Pulverização/Adubação: produtos e valores por talhão respeitam a categoria escolhida
 function aplProdutos(){ const p=ACTIVE.produtos||[]; return aplCat==='all'?p:p.filter(x=>x.categoria===aplCat); }
 function aplTal(t){ if(aplCat==='all') return t; const c=(t.porCat||{})[aplCat]||{nAplic:0,area:0,volumeL:0,volumeKg:0};
-  return {...t, nAplic:c.nAplic, area:c.area, volumeL:c.volumeL, volumeKg:c.volumeKg}; }
+  const prods=(t.produtos||[]).filter(nome=>(ACTIVE.produtos||[]).some(p=>p.nome===nome&&p.categoria===aplCat));
+  return {...t, nAplic:c.nAplic, area:c.area, volumeL:c.volumeL, volumeKg:c.volumeKg, produtos:prods}; }
 function aplResumo(){ const r=ACTIVE.resumo, p=aplProdutos();
   if(aplCat==='all') return {n:r.nAplicacoes, area:r.areaTratada, nProd:r.nProdutos, l:r.volumeTotalL, kg:r.volumeTotalKg};
   return {n:p.reduce((s,x)=>s+x.n,0), area:p.reduce((s,x)=>s+x.area,0), nProd:p.length,
