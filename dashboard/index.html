@@ -896,7 +896,9 @@ const fmtVol=p=>p.unidade==='kg'?(fmt0(p.volumeKg)+' kg'):(fmt0(p.volumeL)+' l')
 function lerpHex(a,b,t){const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));const A=p(a),B=p(b);
   return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');}
 let aplMax=1, aplCat='all';
-function aplColor(n){ if(!n||n<=0) return '#141d0c'; return lerpHex('#3a2a0a','#a8d05a',Math.min(1,n/(aplMax||1))); }
+// qualquer talhão com aplicação fica visível (piso de cor); raiz espalha os valores baixos,
+// senão os poucos talhões com muitas passadas escurecem todo o resto.
+function aplColor(n){ if(!n||n<=0) return '#141d0c'; const r=0.3+0.7*Math.sqrt(Math.min(1,n/(aplMax||1))); return lerpHex('#4a3a12','#a8d05a',r); }
 // filtro Pulverização/Adubação: produtos e valores por talhão respeitam a categoria escolhida
 function aplProdutos(){ const p=ACTIVE.produtos||[]; return aplCat==='all'?p:p.filter(x=>x.categoria===aplCat); }
 function aplTal(t){ if(aplCat==='all') return t; const c=(t.porCat||{})[aplCat]||{nAplic:0,area:0,volumeL:0,volumeKg:0};
