@@ -467,6 +467,9 @@ footer{padding:44px 0 60px;color:var(--ink-dim);font-size:12px;font-family:'JetB
 </div>
 
 <script>
+// Se este arquivo for aberto direto do PC (file://), redireciona para o painel publicado.
+// (No servidor de dev http://localhost e no GitHub Pages https:// não redireciona.)
+try{ if(location.protocol==='file:') location.replace('https://ciagaps.github.io/OPC-BAKABA/'); }catch(e){}
 const fmt=(n,d=1)=>(n==null||isNaN(n)?'—':Number(n).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d}));
 const fmt0=n=>(n==null?'—':Number(n).toLocaleString('pt-BR',{maximumFractionDigits:0}));
 const yAnt=y=>(y&&y!=='—')?String(Number(y)-1):'anterior';
